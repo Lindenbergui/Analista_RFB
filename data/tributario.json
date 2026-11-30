@@ -2103,6 +2103,1203 @@
         "efeito-cascata"
       ],
       "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0093",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre a competência tributária e sua disciplina na Constituição Federal e no Código Tributário Nacional, assinale a afirmativa correta.",
+      "alternativas": [
+        "A Constituição Federal institui diretamente os impostos federais, cabendo à lei ordinária apenas fixar-lhes as alíquotas.",
+        "A competência tributária é delegável mediante convênio celebrado entre pessoas jurídicas de direito público, desde que haja autorização legislativa específica.",
+        "O não exercício da competência tributária por prazo prolongado acarreta a sua caducidade, transferindo-se o poder de tributar ao ente de maior amplitude territorial.",
+        "A competência tributária é indelegável, admitindo-se, porém, a atribuição das funções de arrecadar ou fiscalizar tributos de uma pessoa jurídica de direito público a outra.",
+        "A competência tributária, por decorrer diretamente do texto constitucional, é de exercício obrigatório, não se admitindo que o ente deixe de instituir tributo que lhe foi atribuído."
+      ],
+      "correta": 3,
+      "comentario": "A competência tributária é indelegável, mas o art. 7º do CTN ressalva expressamente a atribuição das funções de arrecadar ou fiscalizar tributos de uma pessoa jurídica de direito público a outra — a capacidade tributária ativa. Nenhuma autorização legislativa ou convênio torna a competência delegável. A Constituição não institui tributos, apenas outorga competência: prova disso é o IGF, previsto no art. 153, VII, e inexistente por falta de lei complementar. A competência é ainda incaducável, não se perdendo pelo desuso, e facultativa — a única consequência da inércia é a vedação a transferências voluntárias quanto aos impostos (LRF, art. 11).",
+      "fundamento": "CTN, arts. 6º a 8º; CF/1988, arts. 145 a 156; LC nº 101/2000, art. 11.",
+      "dificuldade": "facil",
+      "tags": [
+        "competencia",
+        "caracteristicas",
+        "capacidade-tributaria-ativa",
+        "uniao"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0094",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "O Município de Rio Claro firmou convênio com a União e passou a fiscalizar e cobrar o Imposto sobre a Propriedade Territorial Rural (ITR) relativo aos imóveis situados em seu território, nos termos do art. 153, §4º, III, da Constituição Federal, ficando com a totalidade da arrecadação.\n\nDiante dessa situação, é correto afirmar que:",
+      "alternativas": [
+        "houve delegação de competência tributária, de modo que o ITR passou a ser imposto de competência municipal naquele território.",
+        "o Município poderá, por lei municipal, alterar as alíquotas do ITR incidente sobre os imóveis nele situados, já que detém a integralidade da receita.",
+        "houve delegação de capacidade tributária ativa, permanecendo a competência tributária com a União, única legitimada a legislar sobre o imposto.",
+        "a delegação é inconstitucional, pois o art. 7º do CTN veda qualquer transferência de atribuições em matéria tributária entre entes federativos.",
+        "o Município passou a ser titular da competência tributária, mas não da capacidade tributária ativa, que continua sendo exercida pela Receita Federal do Brasil."
+      ],
+      "correta": 2,
+      "comentario": "A opção do Município transfere apenas as funções de fiscalizar e arrecadar — capacidade tributária ativa, delegável por força da ressalva do art. 7º do CTN. A competência segue integralmente com a União, de modo que alíquotas, base de cálculo e isenções do ITR só podem ser alteradas por lei federal; o próprio art. 153, §4º, III, condiciona a opção a que ela não implique redução do imposto ou qualquer outra forma de renúncia fiscal. Quanto ao destino do dinheiro: o Município que opta pela fiscalização fica com 100% do ITR dos imóveis nele situados; se não optar, recebe 50% (art. 158, II).",
+      "fundamento": "CF/1988, arts. 153, §4º, III, e 158, II; CTN, art. 7º.",
+      "dificuldade": "media",
+      "tags": [
+        "itr",
+        "capacidade-tributaria-ativa",
+        "municipios",
+        "uniao"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0095",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "A respeito das modalidades de competência tributária previstas na Constituição Federal de 1988, assinale a afirmativa correta.",
+      "alternativas": [
+        "A competência para instituir taxas e contribuições de melhoria é privativa da União, que poderá delegá-la aos demais entes mediante lei complementar.",
+        "A competência residual para a instituição de impostos não previstos expressamente na Constituição pertence à União, aos Estados e ao Distrito Federal.",
+        "A competência extraordinária, exercitável na iminência ou no caso de guerra externa, é atribuída exclusivamente à União.",
+        "A competência cumulativa consiste na possibilidade de dois entes federativos instituírem o mesmo tributo sobre idêntico fato gerador, em caráter permanente.",
+        "A competência para instituir empréstimos compulsórios é comum à União, aos Estados, ao Distrito Federal e aos Municípios, desde que haja situação de calamidade pública."
+      ],
+      "correta": 2,
+      "comentario": "O Imposto Extraordinário de Guerra (art. 154, II) é exclusivo da União, assim como a competência residual (art. 154, I) e a competência especial para empréstimos compulsórios (art. 148) e contribuições do art. 149. Taxas e contribuição de melhoria são de competência comum (art. 145, II e III), exercida por cada ente no âmbito de suas atribuições, sem qualquer delegação. Competência cumulativa não é bitributação: é a do art. 147, pela qual a União acumula os impostos estaduais em Território Federal, e também os municipais se o Território não for dividido em Municípios, e o DF acumula impostos estaduais e municipais.",
+      "fundamento": "CF/1988, arts. 145, II e III, 147, 148, 149 e 154.",
+      "dificuldade": "facil",
+      "tags": [
+        "competencia",
+        "modalidades",
+        "competencia-residual",
+        "imposto-extraordinario"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0096",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "A sociedade empresária Delta Participações Ltda. apurou lucro no exercício de 2026 e, sobre essa mesma grandeza econômica, foi exigida ao recolhimento do Imposto sobre a Renda da Pessoa Jurídica (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL), ambos de titularidade da União. Inconformada, sustenta a existência de dupla tributação inconstitucional.\n\nSobre o caso, assinale a afirmativa correta.",
+      "alternativas": [
+        "Trata-se de bitributação, vedada pela Constituição Federal, devendo ser afastada a exigência da CSLL.",
+        "Trata-se de bis in idem, fenômeno constitucionalmente admitido quando autorizado pelo próprio texto constitucional, como no caso.",
+        "Trata-se de bis in idem, vedado de forma absoluta pelo ordenamento, sendo inconstitucional a cobrança cumulativa.",
+        "Trata-se de bitributação, excepcionalmente admitida por se tratar de tributos de competência da União.",
+        "Não há dupla tributação, pois o IRPJ e a CSLL possuem o mesmo fato gerador, mas bases de cálculo necessariamente distintas por determinação constitucional."
+      ],
+      "correta": 1,
+      "comentario": "A chave é contar os entes: um só ente cobrando duas vezes configura bis in idem; dois entes diferentes, bitributação. Como aqui só a União exige, trata-se de bis in idem, admitido porque a própria Constituição prevê as duas incidências — IRPJ no art. 153, III, e CSLL no art. 195, I, 'c'. Não há vedação absoluta ao bis in idem: o que não se admite é a incidência dupla sem autorização constitucional, como seria criar nova contribuição sobre o lucro com base na competência residual do art. 195, §4º. A EC 132/2023 trouxe um caso de autorização expressa no art. 153, §6º, V, que permite ao Imposto Seletivo ter o mesmo fato gerador e base de cálculo de outros tributos.",
+      "fundamento": "CF/1988, arts. 153, III e §6º, V, 154, II, e 195, I, 'c'.",
+      "dificuldade": "media",
+      "tags": [
+        "bis-in-idem",
+        "bitributacao",
+        "irpj",
+        "csll"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0097",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "O Imposto sobre Grandes Fortunas, previsto no art. 153, VII, da Constituição Federal, jamais foi instituído pela União.\n\nConsiderando essa circunstância e o regime jurídico da competência tributária, assinale a afirmativa correta.",
+      "alternativas": [
+        "A inércia da União por mais de três décadas acarretou a decadência da competência, que somente poderá ser reavivada por emenda constitucional.",
+        "Diante da omissão federal, os Estados e o Distrito Federal poderão instituir o imposto, com fundamento na competência residual.",
+        "A competência permanece íntegra, podendo ser exercida a qualquer tempo mediante lei complementar, uma vez que é incaducável e irrenunciável.",
+        "A competência permanece íntegra e poderá ser exercida por lei ordinária, pois a exigência de lei complementar alcança apenas os impostos residuais.",
+        "A ausência de instituição do imposto impede a União de receber transferências voluntárias, por força do art. 11 da Lei de Responsabilidade Fiscal."
+      ],
+      "correta": 2,
+      "comentario": "A competência tributária é incaducável e irrenunciável, e o art. 153, VII, exige lei complementar para o IGF. A competência residual é exclusiva da União e, de todo modo, não se presta a instituir imposto expressamente previsto na Constituição, pois o art. 154, I, reclama fato gerador e base de cálculo diversos dos já discriminados. Entre os tributos federais que exigem lei complementar estão o IGF, os impostos residuais, os empréstimos compulsórios, as contribuições residuais de seguridade e, após a EC 132/2023, o Imposto Seletivo e a CBS.",
+      "fundamento": "CF/1988, arts. 153, VII, 154, I, e 195, §4º; CTN, art. 8º.",
+      "dificuldade": "facil",
+      "tags": [
+        "igf",
+        "competencia",
+        "lei-complementar",
+        "incaducabilidade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0098",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Assinale a opção que apresenta apenas tributos de competência da União.",
+      "alternativas": [
+        "Imposto sobre Produtos Industrializados, Imposto sobre Operações Financeiras e Imposto sobre Transmissão Causa Mortis e Doação.",
+        "Imposto de Exportação, Imposto sobre a Propriedade Territorial Rural e Contribuição Social sobre Bens e Serviços.",
+        "Imposto sobre Bens e Serviços, Imposto Seletivo e Imposto sobre a Renda.",
+        "Imposto de Importação, Contribuição para o Custeio dos Serviços de Iluminação Pública e Contribuição Social sobre o Lucro Líquido.",
+        "Imposto sobre Grandes Fortunas, Imposto sobre Serviços de Qualquer Natureza e Empréstimo Compulsório."
+      ],
+      "correta": 1,
+      "comentario": "IE (art. 153, II), ITR (art. 153, VI) e CBS (art. 195, V) são todos federais. Os distratores trazem tributos alheios à União: o ITCMD é de Estados e DF (art. 155, I); o IBS é de competência compartilhada entre Estados, DF e Municípios (art. 156-A), e não da União; a COSIP é de Municípios e DF (art. 149-A); e o ISS é municipal e distrital (art. 156, III). Separe sempre as duas criações da reforma do consumo: CBS é da União, IBS é subnacional.",
+      "fundamento": "CF/1988, arts. 149-A, 153, 155, 156, 156-A e 195, V.",
+      "dificuldade": "media",
+      "tags": [
+        "tributos-federais",
+        "reparticao-de-competencias",
+        "cbs",
+        "ibs"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0099",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "A União pretende instituir, por medida provisória, nova contribuição destinada ao financiamento da seguridade social, incidente sobre a receita bruta das pessoas jurídicas, com alíquota de 0,8% e regime cumulativo.\n\nSobre a pretensão, assinale a afirmativa correta.",
+      "alternativas": [
+        "É válida, pois a União detém competência para instituir contribuições sociais por lei ordinária, instrumento ao qual se equipara a medida provisória.",
+        "É inválida apenas quanto ao instrumento normativo, podendo ser convalidada se convertida em lei ordinária pelo Congresso Nacional.",
+        "É inválida, pois a contribuição residual de seguridade social exige lei complementar, não cumulatividade e base de cálculo diversa das já existentes.",
+        "É válida, pois a exigência de lei complementar prevista no art. 195, §4º, da Constituição aplica-se somente às contribuições de intervenção no domínio econômico.",
+        "É inválida, pois a competência para instituir contribuições sobre a receita das pessoas jurídicas foi transferida aos Estados pela Emenda Constitucional nº 132/2023."
+      ],
+      "correta": 2,
+      "comentario": "Como a base pretendida já é utilizada pela Cofins, a União estaria exercendo a competência residual do art. 195, §4º, que remete ao art. 154, I, impondo três exigências cumulativas: lei complementar, não cumulatividade e fato gerador e base de cálculo novos. A proposta viola as três, e o vício não se resolve pela conversão em lei ordinária. Além disso, matéria reservada a lei complementar não pode ser veiculada por medida provisória (art. 62, §1º, III). A EC 132/2023 não transferiu competência de contribuições sociais aos Estados: criou a CBS para a União e o IBS para Estados, DF e Municípios.",
+      "fundamento": "CF/1988, arts. 62, §1º, III, 154, I, e 195, §4º.",
+      "dificuldade": "media",
+      "tags": [
+        "contribuicoes-sociais",
+        "competencia-residual",
+        "medida-provisoria",
+        "lei-complementar"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0100",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Considerando a exigência de lei complementar em matéria tributária, assinale a opção que indica tributo federal que pode ser instituído por lei ordinária.",
+      "alternativas": [
+        "Empréstimo compulsório destinado a atender despesas extraordinárias decorrentes de calamidade pública.",
+        "Imposto sobre Grandes Fortunas.",
+        "Imposto Extraordinário de Guerra.",
+        "Imposto residual previsto no art. 154, I, da Constituição Federal.",
+        "Contribuição social de seguridade instituída com fundamento na competência residual."
+      ],
+      "correta": 2,
+      "comentario": "O IEG (art. 154, II) é instituído por lei ordinária e, dada a urgência que o justifica, admite até medida provisória. Os demais itens são os clássicos casos de lei complementar: empréstimo compulsório (art. 148), IGF (art. 153, VII), imposto residual (art. 154, I) e contribuição residual de seguridade (art. 195, §4º). Atenção ao par IEG e empréstimo compulsório: ambos podem nascer de guerra externa e ambos são exceção às duas anterioridades, mas o IEG é lei ordinária e o empréstimo compulsório é lei complementar. Com a reforma, somam-se aos casos de lei complementar o Imposto Seletivo e a CBS.",
+      "fundamento": "CF/1988, arts. 148, 153, VII e VIII, 154, I e II, e 195, V e §4º.",
+      "dificuldade": "media",
+      "tags": [
+        "lei-complementar",
+        "lei-ordinaria",
+        "imposto-extraordinario",
+        "instrumento-normativo"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0101",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "A sociedade Importadora Atlântico Ltda. celebrou, em 5 de agosto de 2026, contrato de importação de equipamentos eletrônicos. A mercadoria foi embarcada no exterior em 20 de agosto e chegou ao porto de Paranaguá em 12 de setembro, tendo a declaração de importação sido registrada em 18 de setembro. Em 1º de setembro de 2026, resolução do órgão competente do Poder Executivo majorou a alíquota do Imposto de Importação aplicável àqueles produtos.\n\nSobre a situação, assinale a afirmativa correta.",
+      "alternativas": [
+        "Aplica-se a alíquota vigente na data da celebração do contrato, em respeito ao direito adquirido da importadora.",
+        "Aplica-se a alíquota majorada, pois o fato gerador se considera ocorrido na data do registro da declaração de importação, sendo o Imposto de Importação exceção à legalidade estrita e às duas anterioridades.",
+        "Aplica-se a alíquota anterior, pois a majoração por ato do Poder Executivo somente produz efeitos após noventa dias de sua publicação.",
+        "Aplica-se a alíquota anterior, pois a majoração do Imposto de Importação depende de lei em sentido formal.",
+        "Aplica-se a alíquota majorada somente a partir de 1º de janeiro de 2027, em observância à anterioridade do exercício financeiro."
+      ],
+      "correta": 1,
+      "comentario": "Três pontos se somam: o fato gerador do II considera-se ocorrido no registro da declaração de importação, posterior à majoração; o II é exceção à legalidade quanto a alíquotas (art. 153, §1º), admitindo o STF as resoluções do órgão de comércio exterior; e é exceção às duas anterioridades (art. 150, §1º), o que autoriza a eficácia imediata. Não há direito adquirido a regime tributário, e as datas de contrato, embarque e atracação são juridicamente irrelevantes. Cuidado para não confundir com o IPI, que é exceção apenas à anterioridade anual e se submete à noventena.",
+      "fundamento": "CF/1988, arts. 150, §1º, e 153, I e §1º; CTN, art. 19.",
+      "dificuldade": "media",
+      "tags": [
+        "imposto-de-importacao",
+        "anterioridade",
+        "legalidade",
+        "fato-gerador"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0102",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "A respeito do Imposto de Exportação, assinale a afirmativa correta.",
+      "alternativas": [
+        "Incide sobre a exportação de produtos nacionais, não alcançando os produtos nacionalizados.",
+        "Em razão da imunidade constitucional das operações destinadas ao exterior, não pode ser exigido sobre produtos remetidos a outros países.",
+        "Suas alíquotas podem ser alteradas por ato do Poder Executivo, nos limites estabelecidos em lei, e sua majoração produz efeitos imediatos.",
+        "Vinte por cento do produto de sua arrecadação pertencem aos Estados e ao Distrito Federal, proporcionalmente ao valor das respectivas exportações.",
+        "Sujeita-se à anterioridade nonagesimal, embora seja exceção à anterioridade do exercício financeiro."
+      ],
+      "correta": 2,
+      "comentario": "O IE reúne dupla excepcionalidade: alíquotas alteráveis por ato do Executivo, nos limites da lei (art. 153, §1º), e dispensa das duas anterioridades (art. 150, §1º), o que permite eficácia imediata. O art. 153, II, alcança produtos nacionais ou nacionalizados. Não há imunidade quanto ao próprio IE — seria contraditório, já que sua materialidade é a exportação; as desonerações de exportação atingem IPI, ICMS, contribuições sociais, CIDE, IBS e CBS. Quanto à repartição, o IE não é repartido: os 20% são dos impostos residuais (art. 157, II) e os 10% proporcionais às exportações referem-se ao IPI e ao Imposto Seletivo (art. 159, II).",
+      "fundamento": "CF/1988, arts. 150, §1º, 153, II e §1º, 157, II, e 159, II.",
+      "dificuldade": "media",
+      "tags": [
+        "imposto-de-exportacao",
+        "anterioridade",
+        "reparticao-de-receitas",
+        "imunidade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0103",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre os limites da atuação do Poder Executivo em relação aos impostos referidos no art. 153, §1º, da Constituição Federal, assinale a afirmativa correta.",
+      "alternativas": [
+        "O Poder Executivo pode alterar, por decreto, as alíquotas e as bases de cálculo do Imposto de Importação, do Imposto de Exportação, do IPI e do IOF.",
+        "A faculdade conferida ao Poder Executivo abrange exclusivamente a alteração de alíquotas, observados os limites e as condições estabelecidos em lei.",
+        "A faculdade constitucional alcança também a definição dos contribuintes dos referidos impostos, dada a natureza extrafiscal dessas exações.",
+        "A alteração de alíquotas pelo Poder Executivo somente é admitida em relação ao Imposto de Importação e ao Imposto de Exportação.",
+        "A faculdade é privativa do Presidente da República, sendo inconstitucional sua delegação a órgão colegiado do Poder Executivo."
+      ],
+      "correta": 1,
+      "comentario": "O art. 153, §1º, autoriza o Executivo a alterar apenas as alíquotas, nos limites e condições fixados em lei — trata-se de legalidade mitigada, não de dispensa de lei. Base de cálculo, fato gerador e sujeito passivo permanecem sob reserva legal (art. 150, I, da CF, e art. 97 do CTN). São quatro os impostos do dispositivo: II, IE, IPI e IOF. O STF admite o exercício dessa competência por órgãos colegiados do Executivo, por se tratar de competência do Poder, e não pessoalmente do Presidente. Há ainda uma quinta mitigação fora desse rol: a redução e o restabelecimento da alíquota da CIDE-Combustíveis por decreto (art. 177, §4º, I, 'b').",
+      "fundamento": "CF/1988, arts. 150, I, 153, §1º, e 177, §4º, I, 'b'; CTN, art. 97.",
+      "dificuldade": "facil",
+      "tags": [
+        "legalidade",
+        "excecoes",
+        "extrafiscalidade",
+        "aliquotas"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0104",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Lei ordinária federal publicada no Diário Oficial da União em 30 de dezembro de 2026 majorou as alíquotas do Imposto sobre a Renda da Pessoa Jurídica, prevendo sua aplicação aos fatos geradores ocorridos a partir de 1º de janeiro de 2027.\n\nSobre a validade dessa previsão, assinale a afirmativa correta.",
+      "alternativas": [
+        "É inválida, pois o Imposto de Renda submete-se à anterioridade nonagesimal, de modo que a exigência só poderia ocorrer após noventa dias da publicação.",
+        "É inválida, pois a majoração de alíquotas do Imposto de Renda depende de lei complementar.",
+        "É válida, pois o Imposto de Renda é exceção à anterioridade nonagesimal, bastando a observância da anterioridade do exercício financeiro.",
+        "É válida, pois o Imposto de Renda é exceção a ambas as anterioridades, podendo ser exigido imediatamente após a publicação da lei.",
+        "É inválida, pois a majoração de alíquotas do Imposto de Renda somente pode ocorrer por ato do Poder Executivo, nos limites fixados em lei."
+      ],
+      "correta": 2,
+      "comentario": "O IR respeita a anterioridade anual e é exceção à nonagesimal (art. 150, §1º): publicada a lei em 30/12/2026, a cobrança em 1º/1/2027 cumpre o requisito do exercício seguinte, bastando dois dias de intervalo. O IR é instituído e majorado por lei ordinária e não integra o rol do art. 153, §1º, de modo que suas alíquotas só se alteram por lei. Exceção às duas anterioridades são II, IE, IOF, IEG e o empréstimo compulsório de calamidade ou guerra. Memorize o par espelhado: o IR respeita a anual e dispensa a noventena; o IPI dispensa a anual e respeita a noventena.",
+      "fundamento": "CF/1988, arts. 150, III, 'b' e 'c', e §1º, e 153, III.",
+      "dificuldade": "facil",
+      "tags": [
+        "imposto-de-renda",
+        "anterioridade",
+        "noventena",
+        "legalidade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0105",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Os critérios da generalidade, da universalidade e da progressividade, previstos no art. 153, §2º, I, da Constituição Federal, informam o Imposto sobre a Renda.\n\nSobre eles, assinale a afirmativa correta.",
+      "alternativas": [
+        "A generalidade determina que o imposto alcance todas as espécies de rendimentos, independentemente de sua origem ou denominação.",
+        "A universalidade impõe que todas as pessoas que auferem renda sejam alcançadas pelo imposto, vedando privilégios de natureza pessoal.",
+        "A progressividade impõe que a alíquota aplicável seja única, de modo a assegurar tratamento isonômico entre os contribuintes.",
+        "A generalidade refere-se às pessoas e a universalidade às rendas, enquanto a progressividade exige que a alíquota se eleve conforme aumente a base de cálculo.",
+        "A progressividade do Imposto de Renda é meramente facultativa, podendo a lei instituir alíquota proporcional única sem ofensa à Constituição."
+      ],
+      "correta": 3,
+      "comentario": "Generalidade é critério subjetivo e alcança as pessoas; universalidade é objetivo e alcança as rendas; progressividade impõe alíquotas crescentes conforme aumenta a base. As opções A e B trocam as duas primeiras definições, que é o truque padrão nesse tema. Alíquota única é proporcionalidade, não progressividade, e esta é obrigatória no IR, pois o texto diz que o imposto 'será informado' por esses critérios. A Lei nº 15.270/2025, ao isentar rendimentos até R$ 5.000,00 mensais e criar o IRPFM de até 10% para altas rendas, concretiza progressividade e capacidade contributiva.",
+      "fundamento": "CF/1988, arts. 145, §1º, e 153, §2º, I; Lei nº 15.270/2025.",
+      "dificuldade": "facil",
+      "tags": [
+        "imposto-de-renda",
+        "generalidade",
+        "universalidade",
+        "progressividade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0106",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Mariana, servidora pública, recebeu em 2026 os seguintes valores: (i) R$ 30.000,00 a título de indenização por danos morais, em razão de condenação judicial; (ii) R$ 18.000,00 referentes a horas extras reconhecidas em reclamação trabalhista; e (iii) R$ 12.000,00 de rendimentos de aluguel.\n\nConsiderando a jurisprudência dominante, assinale a afirmativa correta quanto à incidência do Imposto sobre a Renda.",
+      "alternativas": [
+        "Incide o imposto sobre os três valores, em razão do critério da universalidade.",
+        "Incide o imposto apenas sobre os rendimentos de aluguel, pois as verbas de origem judicial têm natureza indenizatória.",
+        "Incide o imposto sobre as horas extras e sobre os aluguéis, não incidindo sobre a indenização por danos morais.",
+        "Não incide o imposto sobre nenhum dos valores, pois ausente acréscimo patrimonial em todos eles.",
+        "Incide o imposto sobre a indenização por danos morais e sobre os aluguéis, não incidindo sobre as horas extras, de natureza indenizatória."
+      ],
+      "correta": 2,
+      "comentario": "A pergunta a fazer é sempre se houve acréscimo patrimonial ou mera recomposição de patrimônio lesado. A indenização por danos morais repara patrimônio imaterial e não é tributada (Súmula 498 do STJ). As horas extras, apesar do rótulo, têm natureza remuneratória, pois substituem salário devido, e sofrem incidência (Súmula 463 do STJ). Os aluguéis são produto do capital, hipótese clássica do art. 43, I, do CTN. A universalidade alcança rendas de qualquer origem, mas pressupõe que exista renda, e o que define a incidência é a natureza da verba, não a origem judicial do pagamento.",
+      "fundamento": "CTN, art. 43; STJ, Súmulas 463 e 498.",
+      "dificuldade": "media",
+      "tags": [
+        "imposto-de-renda",
+        "acrescimo-patrimonial",
+        "indenizacao",
+        "sumulas-stj"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0107",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "A respeito do Imposto sobre a Renda e de seu regime jurídico, assinale a afirmativa INCORRETA.",
+      "alternativas": [
+        "A base de cálculo do imposto é o montante real, arbitrado ou presumido da renda ou dos proventos tributáveis.",
+        "A lei pode atribuir à fonte pagadora a condição de responsável pela retenção e pelo recolhimento do imposto.",
+        "O produto da arrecadação do Imposto de Renda retido na fonte sobre rendimentos pagos pelos Municípios, suas autarquias e fundações pertence integralmente aos Municípios.",
+        "A norma que altera o prazo de recolhimento do Imposto de Renda submete-se à anterioridade do exercício financeiro.",
+        "A Súmula 584 do Supremo Tribunal Federal, que admitia a aplicação da lei vigente no exercício da declaração a fatos do ano-base anterior, foi cancelada."
+      ],
+      "correta": 3,
+      "comentario": "A afirmativa incorreta é a que sujeita a alteração de prazo de recolhimento à anterioridade: pela Súmula Vinculante 50, norma que altera prazo de recolhimento de obrigação tributária não se submete a esse princípio, pois não institui nem majora tributo. As demais estão corretas: o art. 44 do CTN define a base como montante real, arbitrado ou presumido; o art. 45, parágrafo único, autoriza atribuir à fonte pagadora a responsabilidade pela retenção; o art. 158, I, destina integralmente aos Municípios o IRRF sobre o que eles próprios pagam, com regra simétrica para Estados e DF no art. 157, I; e a Súmula 584 foi efetivamente cancelada pelo STF em 2020.",
+      "fundamento": "CTN, arts. 44 e 45; CF/1988, arts. 157, I, e 158, I; STF, Súmula Vinculante 50 e cancelamento da Súmula 584.",
+      "dificuldade": "media",
+      "tags": [
+        "imposto-de-renda",
+        "irrf",
+        "sumula-vinculante-50",
+        "reparticao-de-receitas"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0108",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Em 20 de novembro de 2026, decreto do Poder Executivo federal majorou a alíquota do Imposto sobre Produtos Industrializados incidente sobre determinada linha de eletrodomésticos, dispondo que a nova alíquota se aplicaria às saídas ocorridas a partir de 1º de dezembro de 2026.\n\nSobre a situação, assinale a afirmativa correta.",
+      "alternativas": [
+        "O decreto é inconstitucional, pois a majoração de alíquota do IPI depende de lei em sentido formal.",
+        "O decreto é válido quanto à majoração, mas a nova alíquota só poderá ser exigida após decorridos noventa dias da publicação.",
+        "O decreto é válido e a nova alíquota pode ser exigida a partir de 1º de dezembro de 2026, pois o IPI é exceção a ambas as anterioridades.",
+        "O decreto é válido, mas a nova alíquota somente poderá ser exigida a partir de 1º de janeiro de 2027, em razão da anterioridade do exercício financeiro.",
+        "O decreto é inconstitucional, pois a majoração do IPI exige lei complementar, dada a sua natureza de imposto seletivo."
+      ],
+      "correta": 1,
+      "comentario": "São duas respostas em uma: o decreto pode majorar a alíquota, porque o IPI integra o art. 153, §1º; mas a eficácia fica diferida por noventa dias, já que o IPI é exceção apenas à anterioridade anual, submetendo-se à nonagesimal (art. 150, §1º). O STF confirmou esse entendimento na ADI 4.661. Exceção às duas anterioridades são II, IE, IOF, IEG e empréstimo compulsório de calamidade ou guerra. A seletividade, por fim, nada tem a ver com espécie normativa: o IPI é instituído e majorado por lei ordinária, com alíquotas flexibilizadas por decreto.",
+      "fundamento": "CF/1988, arts. 150, §1º, e 153, §1º; STF, ADI 4.661.",
+      "dificuldade": "media",
+      "tags": [
+        "ipi",
+        "anterioridade",
+        "noventena",
+        "legalidade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0109",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre as características constitucionais do Imposto sobre Produtos Industrializados, assinale a afirmativa correta.",
+      "alternativas": [
+        "A seletividade em função da essencialidade do produto é facultativa, podendo a lei adotar alíquota uniforme.",
+        "A não cumulatividade é facultativa, cabendo à lei definir os setores em que será aplicada.",
+        "O imposto não incide sobre produtos industrializados destinados ao exterior e deve ter reduzido seu impacto sobre a aquisição de bens de capital pelo contribuinte do imposto, na forma da lei.",
+        "O imposto incide sobre produtos industrializados destinados ao exterior, em razão da inexistência de imunidade específica.",
+        "A seletividade do IPI impõe que as alíquotas sejam tanto maiores quanto mais essencial for o produto, de modo a garantir arrecadação sobre bens de consumo popular."
+      ],
+      "correta": 2,
+      "comentario": "A alternativa correta combina os incisos III e IV do art. 153, §3º: imunidade das exportações e redução do impacto do imposto na aquisição de bens de capital, esta incluída pela EC 42/2003. No IPI a seletividade é obrigatória, pois o texto diz que o imposto 'será seletivo', ao passo que no ICMS ela é facultativa ('poderá ser seletivo', art. 155, §2º, III). A não cumulatividade do IPI é imposição constitucional, não opção legislativa. E a lógica da seletividade é inversa à descrita na última opção: quanto mais essencial o produto, menor deve ser a alíquota.",
+      "fundamento": "CF/1988, arts. 153, §3º, e 155, §2º, III.",
+      "dificuldade": "facil",
+      "tags": [
+        "ipi",
+        "seletividade",
+        "nao-cumulatividade",
+        "imunidade-exportacao"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0110",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Considerando as alterações promovidas pela Emenda Constitucional nº 132/2023 e sua regulamentação, assinale a afirmativa correta a respeito do Imposto sobre Produtos Industrializados.",
+      "alternativas": [
+        "O IPI foi extinto a partir de 1º de janeiro de 2027, tendo sido integralmente substituído pelo Imposto Seletivo.",
+        "O IPI terá suas alíquotas reduzidas a zero a partir de 2027, exceto quanto aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar.",
+        "O IPI foi mantido integralmente, sem qualquer alteração, por se tratar de imposto de competência da União não alcançado pela reforma do consumo.",
+        "A competência para instituir o IPI foi transferida aos Estados e ao Distrito Federal, passando a integrar o Imposto sobre Bens e Serviços.",
+        "O IPI passou a ser cumulável com o Imposto Seletivo em todas as hipóteses, de modo a preservar a arrecadação federal durante a transição."
+      ],
+      "correta": 1,
+      "comentario": "É a redação do art. 126, III, 'a', do ADCT, acrescido pela EC 132/2023 e detalhado pela LC nº 214/2025: as alíquotas do IPI são reduzidas a zero a partir de 2027, salvo quanto a produtos com industrialização incentivada na Zona Franca de Manaus, hipótese em que o imposto subsiste como instrumento de proteção do diferencial competitivo da região. O IPI não foi extinto nem transferido a outro ente — quem é extinto são PIS e Cofins, em 2027, e ICMS e ISS, em 2033 —, e a Constituição veda a cumulação do IPI com o Imposto Seletivo sobre o mesmo produto.",
+      "fundamento": "CF/1988, art. 153, IV; ADCT, art. 126, III, 'a' (EC 132/2023); LC nº 214/2025, art. 454.",
+      "dificuldade": "media",
+      "tags": [
+        "ipi",
+        "reforma-tributaria",
+        "zona-franca-de-manaus",
+        "ec-132"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0111",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Decreto do Presidente da República, publicado em 10 de junho de 2026, elevou as alíquotas do Imposto sobre Operações Financeiras incidentes sobre operações de crédito e, no mesmo ato, equiparou determinada modalidade de antecipação de recebíveis a operação de crédito, para fins de incidência do imposto.\n\nÀ luz da Constituição Federal e da jurisprudência do Supremo Tribunal Federal, assinale a afirmativa correta.",
+      "alternativas": [
+        "O decreto é integralmente inconstitucional, pois a alteração de alíquotas do IOF depende de lei em sentido formal.",
+        "O decreto é integralmente constitucional, pois a natureza extrafiscal do IOF autoriza o Poder Executivo a definir tanto as alíquotas quanto as hipóteses de incidência.",
+        "A majoração de alíquotas é válida, mas a equiparação de nova operação à hipótese de incidência extrapola os limites do poder regulamentar, por se tratar de matéria reservada à lei.",
+        "A majoração de alíquotas é inválida por violação à anterioridade nonagesimal, embora a definição de novas hipóteses de incidência seja admissível por decreto.",
+        "O decreto é válido, mas seus efeitos ficam diferidos para o primeiro dia do exercício financeiro seguinte."
+      ],
+      "correta": 2,
+      "comentario": "O caso reproduz o que o STF decidiu em julho de 2025 a respeito dos decretos do IOF: a alteração de alíquota é legítima, por força do art. 153, §1º, mas a criação de nova hipótese de incidência — como equiparar o chamado risco sacado a operação de crédito — é matéria reservada à lei (art. 150, I, da CF, e art. 97 do CTN). A extrafiscalidade flexibiliza a legalidade apenas quanto a alíquotas e nos limites legais. Lembre-se ainda de que o IOF é exceção às duas anterioridades, o que afasta tanto a exigência de noventa dias quanto o diferimento para o exercício seguinte.",
+      "fundamento": "CF/1988, arts. 150, I e §1º, e 153, §1º; CTN, art. 97; STF, decisões de 2025 sobre os decretos do IOF.",
+      "dificuldade": "dificil",
+      "tags": [
+        "iof",
+        "legalidade",
+        "hipotese-de-incidencia",
+        "jurisprudencia"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0112",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Nos termos do art. 153, §5º, da Constituição Federal, o ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do Imposto sobre Operações Financeiras, devido na operação de origem.\n\nSobre a destinação do produto dessa arrecadação, assinale a afirmativa correta.",
+      "alternativas": [
+        "Setenta por cento ao Estado, ao Distrito Federal ou ao Território de origem e trinta por cento ao Município de origem.",
+        "Trinta por cento ao Estado, ao Distrito Federal ou ao Território de origem e setenta por cento ao Município de origem.",
+        "Cinquenta por cento ao Estado de origem e cinquenta por cento ao Município de origem.",
+        "Integralmente à União, por se tratar de imposto federal não sujeito a repartição.",
+        "Vinte e cinco por cento ao Estado de origem, sendo o restante destinado ao Fundo de Participação dos Municípios."
+      ],
+      "correta": 1,
+      "comentario": "O art. 153, §5º, I e II, destina trinta por cento ao Estado, ao DF ou ao Território e setenta por cento ao Município de origem, com alíquota mínima de um por cento. A inversão dos percentuais é o distrator preferido das bancas. Essa é a única hipótese de repartição de receita do IOF. A palavra 'exclusivamente' funciona como imunidade implícita quanto aos demais tributos sobre aquela operação, afastando o ICMS; se o ouro for mercadoria, como joia ou insumo industrial, o regime é outro e incide o ICMS.",
+      "fundamento": "CF/1988, art. 153, §5º.",
+      "dificuldade": "facil",
+      "tags": [
+        "iof",
+        "ouro",
+        "reparticao-de-receitas"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0113",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Considerando as alterações introduzidas pela Emenda Constitucional nº 132/2023 no art. 153, V, da Constituição Federal, assinale a afirmativa correta.",
+      "alternativas": [
+        "As operações de seguro deixaram de integrar o campo de incidência do IOF desde a promulgação da Emenda, em dezembro de 2023.",
+        "As operações de câmbio foram excluídas do campo de incidência do IOF, passando a ser tributadas pelo Imposto Seletivo.",
+        "A partir de 1º de janeiro de 2027, o IOF incidirá apenas sobre operações de crédito e câmbio ou relativas a títulos ou valores mobiliários, deixando as operações de seguro de ser por ele alcançadas.",
+        "O IOF foi integralmente extinto, sendo suas hipóteses de incidência absorvidas pela Contribuição Social sobre Bens e Serviços.",
+        "O IOF passou a ser de competência compartilhada entre a União e os Estados, à semelhança do Imposto sobre Bens e Serviços."
+      ],
+      "correta": 2,
+      "comentario": "A nova redação do art. 153, V, dada pela EC 132/2023, vigora a partir de 1º/1/2027 e suprime o termo seguro, de modo que as operações de seguro passam a ser tributadas por IBS e CBS. O erro mais provável é de data: a Emenda é de dezembro de 2023, mas esse dispositivo tem vigência diferida, e em 2026 o IOF-Seguro ainda é devido. O câmbio permanece no campo do IOF, que não foi extinto nem passou a ser compartilhado — competência compartilhada é característica apenas do IBS (art. 156-A). Em 2027 concentram-se quatro eventos: extinção de PIS e Cofins, início da CBS plena e do Imposto Seletivo, IPI a zero salvo ZFM e fim do IOF-Seguro.",
+      "fundamento": "CF/1988, art. 153, V (redação da EC 132/2023, vigente a partir de 1º/1/2027); ADCT, art. 126.",
+      "dificuldade": "media",
+      "tags": [
+        "iof",
+        "reforma-tributaria",
+        "ec-132",
+        "seguro"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0114",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "João é proprietário de imóvel de 6 hectares situado dentro do perímetro urbano definido por lei do Município de Jaguariúna, no qual desenvolve, de forma comprovada e exclusiva, atividade de pecuária leiteira com fins comerciais. O Município lançou IPTU sobre o imóvel.\n\nConsiderando a jurisprudência do Superior Tribunal de Justiça, assinale a afirmativa correta.",
+      "alternativas": [
+        "O lançamento é correto, pois o critério definidor da incidência do IPTU é exclusivamente a localização do imóvel na zona urbana.",
+        "O lançamento é incorreto, pois o imóvel comprovadamente destinado à exploração pecuária sujeita-se ao ITR, ainda que situado em zona urbana.",
+        "O lançamento é correto, pois a destinação rural somente afasta o IPTU quando o imóvel estiver localizado fora do perímetro urbano.",
+        "Incidem simultaneamente o IPTU e o ITR, caracterizando bitributação constitucionalmente autorizada.",
+        "O lançamento é incorreto, pois imóveis com área inferior a dez hectares são imunes a qualquer imposto sobre a propriedade."
+      ],
+      "correta": 1,
+      "comentario": "O STJ firmou, no REsp 1.112.646 (repetitivo), com base no art. 15 do Decreto-Lei nº 57/1966, que o imóvel situado em zona urbana, porém comprovadamente utilizado em exploração extrativa, agrícola, pecuária ou agroindustrial, sujeita-se ao ITR. A localização é a regra (CTN, art. 32); a destinação rural comprovada é a exceção. Não há incidência simultânea: os campos são excludentes. E não existe imunidade por metragem — a do art. 153, §4º, II, é das pequenas glebas rurais exploradas pelo proprietário que não possua outro imóvel, e alcança apenas o ITR.",
+      "fundamento": "CTN, arts. 29 e 32; Decreto-Lei nº 57/1966, art. 15; STJ, REsp 1.112.646.",
+      "dificuldade": "media",
+      "tags": [
+        "itr",
+        "iptu",
+        "destinacao",
+        "jurisprudencia-stj"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0115",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre o Imposto sobre a Propriedade Territorial Rural, nos termos do art. 153, §4º, da Constituição Federal, assinale a afirmativa correta.",
+      "alternativas": [
+        "Suas alíquotas podem ser alteradas por ato do Poder Executivo, dada a natureza extrafiscal do imposto.",
+        "É progressivo, devendo suas alíquotas ser fixadas de forma a desestimular a manutenção de propriedades improdutivas.",
+        "Não incide sobre pequenas glebas rurais, independentemente de serem exploradas pelo proprietário ou de este possuir outros imóveis.",
+        "A opção do Município pela fiscalização e cobrança do imposto transfere-lhe a competência para reduzir alíquotas e conceder isenções em seu território.",
+        "É exceção à anterioridade nonagesimal, podendo sua majoração produzir efeitos no mesmo exercício financeiro."
+      ],
+      "correta": 1,
+      "comentario": "Literalidade do art. 153, §4º, I: a progressividade do ITR é extrafiscal, voltada a desestimular a propriedade improdutiva, diferentemente da progressividade redistributiva do IR. O ITR não integra o art. 153, §1º — o quarteto da legalidade mitigada é II, IE, IPI e IOF —, de modo que suas alíquotas só se alteram por lei, e também não é exceção a nenhuma das anterioridades. A imunidade do inciso II exige dois requisitos cumulativos: pequena gleba e exploração pelo proprietário que não possua outro imóvel. Por fim, o inciso III veda que a opção municipal implique redução do imposto ou renúncia fiscal, e o Município recebe apenas capacidade tributária ativa.",
+      "fundamento": "CF/1988, arts. 150, §1º, e 153, §1º e §4º.",
+      "dificuldade": "media",
+      "tags": [
+        "itr",
+        "progressividade",
+        "imunidade",
+        "anterioridade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0116",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "A respeito do Imposto sobre Grandes Fortunas, assinale a afirmativa correta.",
+      "alternativas": [
+        "Foi instituído por lei complementar na década de 1990, encontrando-se atualmente com alíquota reduzida a zero.",
+        "Pode ser instituído por lei ordinária federal, uma vez que a exigência de lei complementar se restringe à definição de normas gerais.",
+        "Sua previsão constitucional depende de lei complementar para instituição, a qual até o presente não foi editada, permanecendo a competência da União íntegra.",
+        "Sua competência foi transferida aos Estados e ao Distrito Federal pela Emenda Constitucional nº 132/2023, passando a integrar o campo do ITCMD.",
+        "Deixou de constar do texto constitucional após a reforma tributária, em razão da sobreposição com a tributação do patrimônio pelos Estados."
+      ],
+      "correta": 2,
+      "comentario": "Três informações corretas em sequência: exigência de lei complementar (art. 153, VII), ausência de instituição até hoje e integridade da competência, que é incaducável e irrenunciável. Nunca houve lei instituidora do IGF, de modo que afirmações nesse sentido são sempre falsas. A EC 132/2023 não tocou no IGF: ela alterou o ITCMD, criou IBS, CBS e Imposto Seletivo e modificou IPI e IOF, mas o art. 153, VII, permanece com a redação original. Dos oito impostos do art. 153, o IGF é o único que nunca saiu do papel, e o Imposto Seletivo, o único criado em 2023.",
+      "fundamento": "CF/1988, art. 153, VII; CTN, art. 8º.",
+      "dificuldade": "facil",
+      "tags": [
+        "igf",
+        "lei-complementar",
+        "competencia",
+        "ec-132"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0117",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "O Imposto Seletivo, previsto no art. 153, VIII, da Constituição Federal, foi introduzido pela Emenda Constitucional nº 132/2023.\n\nSobre o seu regime jurídico-constitucional, assinale a afirmativa correta.",
+      "alternativas": [
+        "Suas alíquotas podem ser alteradas por ato do Poder Executivo, nos limites da lei, dada a sua natureza extrafiscal.",
+        "É exceção à anterioridade do exercício financeiro e à anterioridade nonagesimal, à semelhança do Imposto sobre Operações Financeiras.",
+        "Será instituído por lei complementar, mas suas alíquotas serão fixadas por lei ordinária, podendo ser específicas, por unidade de medida, ou ad valorem.",
+        "Incide de forma plurifásica, com direito a crédito das operações anteriores, em observância à não cumulatividade.",
+        "É de competência compartilhada entre a União, os Estados e os Municípios, nos termos do art. 156-A da Constituição Federal."
+      ],
+      "correta": 2,
+      "comentario": "O Imposto Seletivo tem engenharia normativa peculiar: é instituído por lei complementar (art. 153, VIII) e tem alíquotas fixadas por lei ordinária, específicas ou ad valorem (art. 153, §6º, VI). Apesar de extrafiscal, não integra o art. 153, §1º e não foi incluído nas exceções do art. 150, §1º — os dispositivos que mitigariam legalidade e anterioridade foram suprimidos durante a tramitação da PEC 45/2019. Logo, respeita legalidade estrita e as duas anterioridades. É monofásico, incidindo uma única vez (art. 153, §6º, II), sem sistemática de crédito, e é exclusivamente federal: competência compartilhada é do IBS.",
+      "fundamento": "CF/1988, arts. 150, §1º, 153, VIII e §§1º e 6º, e 156-A; LC nº 214/2025.",
+      "dificuldade": "media",
+      "tags": [
+        "imposto-seletivo",
+        "ec-132",
+        "anterioridade",
+        "lei-complementar"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0118",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Nos termos do art. 153, §6º, da Constituição Federal, assinale a opção que indica hipótese sobre a qual o Imposto Seletivo NÃO incidirá.",
+      "alternativas": [
+        "Importação de bebidas alcoólicas.",
+        "Extração de bens minerais destinados ao mercado interno.",
+        "Operações com energia elétrica.",
+        "Comercialização de produtos fumígenos no mercado interno.",
+        "Extração de bens minerais destinados à exportação."
+      ],
+      "correta": 2,
+      "comentario": "O art. 153, §6º, I, afasta o Imposto Seletivo das exportações e das operações com energia elétrica e com telecomunicações — decore essa trinca. Importação e comercialização são verbos do próprio inciso VIII, e bebidas alcoólicas, produtos fumígenos e bens minerais constam da lista taxativa do art. 409 da LC nº 214/2025, que alcança ainda veículos, embarcações e aeronaves, bebidas açucaradas e concursos de prognósticos e fantasy sport. A alternativa mais perigosa é a da extração mineral destinada à exportação: pelo inciso VII, na extração o imposto é cobrado independentemente da destinação, com alíquota máxima de um por cento do valor de mercado — exceção dentro da exceção.",
+      "fundamento": "CF/1988, art. 153, §6º, I e VII; LC nº 214/2025, art. 409.",
+      "dificuldade": "media",
+      "tags": [
+        "imposto-seletivo",
+        "nao-incidencia",
+        "extracao-mineral",
+        "exportacao"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0119",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Lei ordinária federal publicada em 10 de dezembro de 2027 majorou a alíquota do Imposto Seletivo incidente sobre bebidas açucaradas, prevendo a produção de efeitos a partir de 1º de janeiro de 2028.\n\nSobre a validade dessa previsão, assinale a afirmativa correta.",
+      "alternativas": [
+        "É válida, pois o Imposto Seletivo é exceção à anterioridade nonagesimal, bastando a observância da anterioridade do exercício financeiro.",
+        "É inválida, pois o Imposto Seletivo submete-se também à anterioridade nonagesimal, somente podendo a majoração ser exigida após noventa dias da publicação da lei.",
+        "É válida, pois o Imposto Seletivo é exceção a ambas as anterioridades, podendo a majoração ser exigida de imediato.",
+        "É inválida, pois a majoração de alíquotas do Imposto Seletivo exige lei complementar.",
+        "É inválida, pois a alíquota do Imposto Seletivo somente pode ser majorada por ato do Poder Executivo."
+      ],
+      "correta": 1,
+      "comentario": "O Imposto Seletivo respeita as duas anterioridades. Publicada a lei em 10/12/2027, a anterioridade anual estaria satisfeita em 1º/1/2028, mas falta a noventena, de modo que os efeitos só podem iniciar-se por volta de 9 de março de 2028 — quando ambas incidem, prevalece a data mais distante. A instituição do imposto exige lei complementar, mas as alíquotas são fixadas por lei ordinária (art. 153, §6º, VI), e o IS não é exceção à legalidade, de modo que decreto não fixa suas alíquotas. Leis publicadas entre outubro e dezembro são o cenário favorito das bancas justamente porque a noventena atravessa o ano.",
+      "fundamento": "CF/1988, arts. 150, III, 'b' e 'c', e 153, VIII e §6º, VI.",
+      "dificuldade": "media",
+      "tags": [
+        "imposto-seletivo",
+        "anterioridade",
+        "noventena",
+        "legalidade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0120",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre as relações entre o Imposto Seletivo e os demais tributos, nos termos do art. 153, §6º, da Constituição Federal, assinale a afirmativa correta.",
+      "alternativas": [
+        "O Imposto Seletivo integra a sua própria base de cálculo e também a base de cálculo do Imposto sobre Bens e Serviços e da Contribuição Social sobre Bens e Serviços.",
+        "O Imposto Seletivo não integra a sua própria base de cálculo, mas integra a base de cálculo do Imposto sobre Bens e Serviços e da Contribuição Social sobre Bens e Serviços.",
+        "É vedado ao Imposto Seletivo ter o mesmo fato gerador ou a mesma base de cálculo de outros tributos, sob pena de bis in idem inconstitucional.",
+        "O Imposto Seletivo integra a sua própria base de cálculo, mas não a dos demais tributos sobre o consumo.",
+        "O Imposto Seletivo não integra a base de cálculo de nenhum outro tributo, em observância ao princípio da neutralidade."
+      ],
+      "correta": 1,
+      "comentario": "Combinação dos incisos III e IV do art. 153, §6º: o Imposto Seletivo não integra a própria base de cálculo, mas integra a base do ICMS, do ISS, do IBS e da CBS; a partir de 2033, com a extinção de ICMS e ISS, restam IBS e CBS. O inciso V, por sua vez, autoriza expressamente que o IS tenha o mesmo fato gerador e base de cálculo de outros tributos — permissão constitucional de bis in idem, dispositivo raro e por isso muito cobrado. Compare com a CBS, que por força do art. 195, §17, não integra a própria base nem a do IS e do IBS, materializando a neutralidade e o cálculo por fora.",
+      "fundamento": "CF/1988, art. 153, §6º, III, IV e V, e art. 195, §17.",
+      "dificuldade": "dificil",
+      "tags": [
+        "imposto-seletivo",
+        "base-de-calculo",
+        "bis-in-idem",
+        "cbs"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0121",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Diante da iminência de guerra externa, a União edita medida provisória instituindo imposto extraordinário cujo fato gerador coincide com o do Imposto sobre Serviços de Qualquer Natureza, de competência municipal, prevendo cobrança imediata.\n\nSobre a validade da exação, assinale a afirmativa correta.",
+      "alternativas": [
+        "É inconstitucional, pois o imposto extraordinário de guerra exige lei complementar.",
+        "É inconstitucional, pois a União não pode instituir imposto cujo fato gerador seja próprio de tributo municipal, sob pena de bitributação.",
+        "É inconstitucional quanto à cobrança imediata, pois o imposto extraordinário submete-se à anterioridade nonagesimal.",
+        "É constitucional, pois o imposto extraordinário de guerra pode ser instituído por lei ordinária, inclusive medida provisória, pode alcançar fato gerador compreendido ou não na competência da União e é exceção a ambas as anterioridades.",
+        "É constitucional, mas deverá ser necessariamente não cumulativo e ter base de cálculo distinta daquela do imposto municipal."
+      ],
+      "correta": 3,
+      "comentario": "O IEG reúne três marcas: lei ordinária, com cabimento de medida provisória pela urgência; possibilidade de alcançar fato gerador compreendido ou não na competência da União (art. 154, II), sendo a única hipótese de bitributação constitucionalmente admitida no direito interno; e exceção às duas anterioridades (art. 150, §1º). Não cumulatividade e base de cálculo nova são requisitos do imposto residual do art. 154, I, e não do IEG. Em contrapartida à amplitude, o IEG é temporário: deve ser suprimido gradativamente cessadas as causas, no prazo máximo de cinco anos da celebração da paz (CTN, art. 76).",
+      "fundamento": "CF/1988, arts. 150, §1º, e 154, II; CTN, art. 76.",
+      "dificuldade": "media",
+      "tags": [
+        "imposto-extraordinario",
+        "guerra",
+        "bitributacao",
+        "anterioridade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0122",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "A União pretende instituir, no exercício de sua competência residual, novo imposto sobre a transmissão onerosa de criptoativos.\n\nSobre os requisitos constitucionais a serem observados, assinale a afirmativa correta.",
+      "alternativas": [
+        "Basta lei ordinária, desde que o imposto seja cumulativo e tenha fato gerador distinto dos impostos já discriminados.",
+        "Exige-se lei complementar, não cumulatividade e fato gerador e base de cálculo distintos dos impostos discriminados na Constituição, pertencendo aos Estados e ao Distrito Federal vinte por cento do produto da arrecadação.",
+        "Exige-se lei complementar e não cumulatividade, sendo admitida a coincidência de base de cálculo com imposto estadual, desde que o fato gerador seja distinto.",
+        "Exige-se apenas lei complementar, pertencendo aos Municípios cinquenta por cento do produto da arrecadação.",
+        "Exige-se emenda constitucional, pois a criação de novo imposto implica alteração da repartição de competências tributárias."
+      ],
+      "correta": 1,
+      "comentario": "O art. 154, I, impõe três requisitos cumulativos — lei complementar, não cumulatividade e fato gerador e base de cálculo novos —, e o art. 157, II, destina vinte por cento do produto da arrecadação aos Estados e ao DF. A exigência de novidade é dupla: o imposto não pode ter nem fato gerador nem base de cálculo próprios dos já discriminados. Não é necessária emenda constitucional, pois a própria Constituição autoriza a criação. Fixe os percentuais: 20% dos residuais aos Estados e DF; 50% do ITR aos Municípios; 10% do IPI e do Imposto Seletivo aos Estados e DF por exportações; 50% de IR, IPI e IS aos fundos do art. 159, I.",
+      "fundamento": "CF/1988, arts. 154, I, e 157, II.",
+      "dificuldade": "media",
+      "tags": [
+        "competencia-residual",
+        "lei-complementar",
+        "reparticao-de-receitas"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0123",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "A respeito dos empréstimos compulsórios, assinale a afirmativa correta.",
+      "alternativas": [
+        "Podem ser instituídos pela União, pelos Estados e pelo Distrito Federal, mediante lei complementar, em caso de calamidade pública.",
+        "Têm como fato gerador a situação de calamidade pública, de guerra externa ou de investimento público urgente.",
+        "Quando instituídos para atender a despesas extraordinárias decorrentes de calamidade pública, são exceção à anterioridade do exercício financeiro e à anterioridade nonagesimal.",
+        "Quando instituídos para viabilizar investimento público de caráter urgente e relevante interesse nacional, podem ser exigidos imediatamente, em razão da urgência reconhecida pela Constituição.",
+        "A aplicação dos recursos arrecadados é livre, podendo o legislador destiná-los a qualquer finalidade pública, conforme as prioridades orçamentárias."
+      ],
+      "correta": 2,
+      "comentario": "O empréstimo compulsório do art. 148, I, está expressamente ressalvado no art. 150, §1º, sendo exceção às duas anterioridades. Já o do inciso II, para investimento público, observa a anterioridade anual por remissão expressa do próprio dispositivo e também a noventena, por não constar das exceções. A competência é exclusiva da União e o instrumento é sempre lei complementar, o que afasta a medida provisória. Calamidade, guerra e investimento são pressupostos autorizadores, não fatos geradores — estes são definidos pela lei complementar instituidora. Por fim, o parágrafo único vincula a receita à despesa que fundamentou a instituição, e o STF exige restituição em dinheiro (RE 121.336).",
+      "fundamento": "CF/1988, arts. 148 e 150, §1º; STF, RE 121.336.",
+      "dificuldade": "media",
+      "tags": [
+        "emprestimo-compulsorio",
+        "anterioridade",
+        "lei-complementar",
+        "receita-vinculada"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0124",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Lei complementar publicada em 20 de outubro de 2026 majorou a alíquota de contribuição social destinada ao financiamento da seguridade social.\n\nSobre o termo inicial da exigibilidade da majoração, assinale a afirmativa correta.",
+      "alternativas": [
+        "Somente a partir de 1º de janeiro de 2027, em razão da anterioridade do exercício financeiro.",
+        "Somente a partir de 1º de janeiro de 2027, desde que observados, cumulativamente, noventa dias da publicação.",
+        "A partir de noventa dias da data da publicação da lei, não se aplicando a anterioridade do exercício financeiro.",
+        "Imediatamente, pois as contribuições sociais são exceção a ambas as anterioridades.",
+        "Somente após a aprovação da lei orçamentária anual que estimar a respectiva receita."
+      ],
+      "correta": 2,
+      "comentario": "O art. 195, §6º, é expresso: as contribuições de seguridade social só podem ser exigidas após noventa dias da publicação, não se lhes aplicando o art. 150, III, 'b'. O fundamento, portanto, é a noventena, e não a anterioridade anual — distinção que a banca cobra mesmo quando as datas se aproximam. Note a consequência prática: contribuição de seguridade majorada em fevereiro pode ser exigida em maio do mesmo exercício, o que seria impossível para um imposto comum. A anterioridade orçamentária, por sua vez, foi abandonada pela CF/1988 e não condiciona a exigibilidade do tributo.",
+      "fundamento": "CF/1988, art. 195, §6º.",
+      "dificuldade": "facil",
+      "tags": [
+        "contribuicoes-sociais",
+        "anterioridade",
+        "noventena",
+        "seguridade-social"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0125",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "A respeito da Contribuição Social sobre Bens e Serviços (CBS), instituída no âmbito da reforma tributária do consumo, assinale a afirmativa correta.",
+      "alternativas": [
+        "É de competência compartilhada entre a União, os Estados, o Distrito Federal e os Municípios, sendo administrada por comitê gestor.",
+        "É de competência da União, tem fundamento no art. 195, V, da Constituição Federal e substitui a Contribuição para o PIS e a Cofins.",
+        "É de competência da União e substitui o Imposto sobre Produtos Industrializados, que foi extinto a partir de 2027.",
+        "É de competência dos Estados e do Distrito Federal, sendo o Imposto sobre Bens e Serviços de competência da União.",
+        "É imposto de competência da União, submetido às mesmas regras de anterioridade aplicáveis ao Imposto Seletivo."
+      ],
+      "correta": 1,
+      "comentario": "A CBS é federal, funda-se no art. 195, V, foi instituída pela LC nº 214/2025 e substitui PIS e Cofins a partir de 2027, sendo administrada pela Receita Federal do Brasil. Competência compartilhada e Comitê Gestor são características do IBS (art. 156-A). A CBS não substitui o IPI, que tampouco foi extinto — suas alíquotas é que são reduzidas a zero a partir de 2027, salvo quanto a produtos com industrialização incentivada na Zona Franca de Manaus. Atenção ao ponto fino da última alternativa: a CBS é contribuição, não imposto, e, por ser contribuição de seguridade, submete-se apenas à noventena, ao passo que o Imposto Seletivo respeita as duas anterioridades.",
+      "fundamento": "CF/1988, arts. 156-A e 195, V e §6º; LC nº 214/2025; Decreto nº 12.955/2026.",
+      "dificuldade": "media",
+      "tags": [
+        "cbs",
+        "reforma-tributaria",
+        "ibs",
+        "anterioridade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0126",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "A sociedade Exportadora Horizonte S.A. aufere receitas decorrentes exclusivamente de exportação de soja, registrando ainda variação cambial positiva relevante e lucro no exercício.\n\nConsiderando o art. 149, §2º, I, da Constituição Federal e a jurisprudência do Supremo Tribunal Federal, assinale a afirmativa correta.",
+      "alternativas": [
+        "A imunidade alcança tanto as contribuições sobre a receita de exportação quanto a Contribuição Social sobre o Lucro Líquido.",
+        "A imunidade alcança as contribuições sociais incidentes sobre as receitas de exportação, inclusive a variação cambial positiva dela decorrente, mas não alcança a Contribuição Social sobre o Lucro Líquido.",
+        "A imunidade não alcança a variação cambial positiva, por se tratar de receita financeira estranha à operação de exportação.",
+        "A imunidade alcança todos os tributos federais incidentes sobre a atividade exportadora, inclusive o Imposto de Exportação.",
+        "A imunidade somente se aplica às contribuições de intervenção no domínio econômico, não alcançando as contribuições sociais."
+      ],
+      "correta": 1,
+      "comentario": "Dois precedentes se encontram nessa alternativa: no RE 627.815 o STF reconheceu que a imunidade do art. 149, §2º, I, alcança a variação cambial positiva decorrente das exportações; no RE 474.132 assentou que ela não alcança a CSLL, por incidir sobre o lucro, e não sobre a receita de exportação. A imunidade abrange contribuições sociais e CIDE, mas não as corporativas, e jamais o próprio Imposto de Exportação, cuja materialidade é exatamente a exportação. Fixe a fórmula: a exportação é desonerada quanto a receita, não quanto a lucro.",
+      "fundamento": "CF/1988, art. 149, §2º, I; STF, RE 627.815 e RE 474.132.",
+      "dificuldade": "media",
+      "tags": [
+        "contribuicoes",
+        "imunidade-exportacao",
+        "csll",
+        "jurisprudencia-stf"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0127",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre as contribuições sociais previstas no art. 195 da Constituição Federal, assinale a afirmativa INCORRETA.",
+      "alternativas": [
+        "O empregador contribui sobre a folha de salários e demais rendimentos do trabalho, sobre a receita ou o faturamento e sobre o lucro.",
+        "A seguridade social é financiada também por contribuição incidente sobre a receita de concursos de prognósticos e por contribuição do importador de bens ou serviços do exterior.",
+        "A instituição de outras fontes de custeio, além das expressamente previstas, depende de lei complementar e observa os requisitos do art. 154, I, da Constituição.",
+        "A imunidade prevista no art. 195, §7º, em favor das entidades beneficentes de assistência social, aplica-se integralmente à Contribuição Social sobre Bens e Serviços.",
+        "A contribuição incidente sobre bens e serviços, prevista no art. 195, V, foi introduzida pela Emenda Constitucional nº 132/2023."
+      ],
+      "correta": 3,
+      "comentario": "A afirmativa incorreta é a que estende à CBS a imunidade das entidades beneficentes: o art. 149-B, parágrafo único, determina que IBS e CBS observem as imunidades do art. 150, VI, não se aplicando a ambos o disposto no art. 195, §7º. As demais estão corretas: o art. 195, I, traz a tríade do empregador (folha, receita ou faturamento e lucro); os incisos III e IV preveem concursos de prognósticos e importador; o §4º condiciona novas fontes a lei complementar e aos requisitos do art. 154, I; e o inciso V, fundamento da CBS, foi inserido pela EC 132/2023. Note que o §7º fala em isenção, mas o STF o reconhece como imunidade, cujos requisitos devem vir em lei complementar (RE 566.622).",
+      "fundamento": "CF/1988, arts. 149-B, parágrafo único, 154, I, e 195, I a V e §§4º e 7º; STF, RE 566.622.",
+      "dificuldade": "dificil",
+      "tags": [
+        "contribuicoes-sociais",
+        "cbs",
+        "imunidade",
+        "entidades-beneficentes"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0128",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Em 15 de março de 2026, ato do Poder Executivo federal reduziu a zero a alíquota da contribuição de intervenção no domínio econômico relativa à comercialização de combustíveis. Em 10 de agosto do mesmo ano, novo ato restabeleceu a alíquota ao patamar anteriormente fixado em lei, determinando sua exigência a partir de 1º de setembro de 2026.\n\nSobre a situação, assinale a afirmativa correta.",
+      "alternativas": [
+        "Ambos os atos são inconstitucionais, pois a alteração de alíquotas da CIDE-Combustíveis depende de lei.",
+        "Os atos são válidos, e a exigência a partir de 1º de setembro de 2026 é regular, pois a CIDE-Combustíveis é exceção a ambas as anterioridades.",
+        "Os atos são válidos quanto à redução e ao restabelecimento, mas a exigência somente poderá ocorrer após noventa dias da publicação do ato de restabelecimento.",
+        "Os atos são válidos, mas a exigência somente poderá ocorrer a partir de 1º de janeiro de 2027, em razão da anterioridade do exercício financeiro.",
+        "O ato de restabelecimento é inconstitucional, pois o Poder Executivo pode apenas reduzir, nunca restabelecer, alíquotas de contribuição."
+      ],
+      "correta": 2,
+      "comentario": "O art. 177, §4º, I, 'b', autoriza o Executivo a reduzir e restabelecer a alíquota da CIDE-Combustíveis e afasta expressamente apenas o art. 150, III, 'b' — a anterioridade anual. A alínea 'c', da noventena, não foi afastada, de modo que o restabelecimento de 10 de agosto só produz efeitos cerca de noventa dias depois, e não em 1º de setembro. Essa é a quinta hipótese de legalidade mitigada, ao lado de II, IE, IPI e IOF, com a diferença de que restabelecer significa voltar ao patamar legal, jamais majorar acima dele. A receita é vinculada às destinações do art. 177, §4º, II, e vinte e nove por cento vão aos Estados e ao DF (art. 159, III).",
+      "fundamento": "CF/1988, arts. 150, III, 'b' e 'c', 159, III, e 177, §4º.",
+      "dificuldade": "media",
+      "tags": [
+        "cide-combustiveis",
+        "legalidade",
+        "anterioridade",
+        "receita-vinculada"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0129",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre as contribuições de interesse das categorias profissionais ou econômicas e figuras assemelhadas, assinale a afirmativa correta.",
+      "alternativas": [
+        "As anuidades devidas aos conselhos de fiscalização profissional, como o CREA e o CRM, não possuem natureza tributária, podendo ser livremente fixadas por resolução dos respectivos conselhos.",
+        "A contribuição sindical prevista na Consolidação das Leis do Trabalho permanece compulsória, mantendo natureza tributária após a Lei nº 13.467/2017.",
+        "A contribuição confederativa prevista no art. 8º, IV, da Constituição Federal é exigível de todos os integrantes da categoria, independentemente de filiação ao sindicato.",
+        "As contribuições para o Fundo de Garantia do Tempo de Serviço possuem natureza tributária, aplicando-se-lhes as normas do Código Tributário Nacional.",
+        "As contribuições de interesse das categorias profissionais ou econômicas são de competência exclusiva da União, nos termos do art. 149 da Constituição Federal."
+      ],
+      "correta": 4,
+      "comentario": "O art. 149 atribui exclusivamente à União a competência para contribuições sociais, CIDE e corporativas. As anuidades dos conselhos profissionais têm natureza tributária, por serem os conselhos autarquias federais, e por isso se submetem à legalidade, não podendo ser livremente fixadas por resolução — a OAB é exceção, pois o STF não reconhece natureza tributária à sua anuidade. A contribuição sindical tornou-se facultativa com a Lei nº 13.467/2017, conforme validado na ADI 5.794, perdendo a compulsoriedade e, com ela, a natureza tributária. A confederativa só é exigível dos filiados (Súmula Vinculante 40), e o FGTS não é tributo (Súmula 353 do STJ).",
+      "fundamento": "CF/1988, arts. 8º, IV, e 149; Lei nº 13.467/2017; STF, ADI 5.794 e Súmula Vinculante 40; STJ, Súmula 353.",
+      "dificuldade": "media",
+      "tags": [
+        "contribuicoes-corporativas",
+        "conselhos-profissionais",
+        "contribuicao-sindical",
+        "fgts"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0130",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Assinale a opção que indica contribuição que NÃO é de competência da União.",
+      "alternativas": [
+        "Contribuição para o custeio dos serviços de iluminação pública.",
+        "Contribuição de intervenção no domínio econômico relativa a combustíveis.",
+        "Contribuição Social sobre o Lucro Líquido.",
+        "Contribuição ao salário-educação.",
+        "Contribuição Social sobre Bens e Serviços."
+      ],
+      "correta": 0,
+      "comentario": "A COSIP é de competência dos Municípios e do Distrito Federal, nos termos do art. 149-A, incluído pela EC 39/2002, admitida a cobrança na fatura de energia elétrica, com constitucionalidade reconhecida pelo STF no RE 573.675. Todas as demais são federais: CIDE-Combustíveis (art. 177, §4º), CSLL (art. 195, I, 'c'), salário-educação (art. 212, §5º) e CBS (art. 195, V). Atenção máxima à numeração: art. 149 trata das contribuições da União; art. 149-A, da COSIP municipal e distrital; art. 149-B, das regras comuns a IBS e CBS; e art. 149-C, da destinação da arrecadação de IBS e CBS nas operações contratadas pela administração pública.",
+      "fundamento": "CF/1988, arts. 149, 149-A, 149-B, 149-C, 177, §4º, 195, I, 'c', e V, e 212, §5º; STF, RE 573.675.",
+      "dificuldade": "facil",
+      "tags": [
+        "contribuicoes",
+        "cosip",
+        "competencia",
+        "tributos-federais"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0131",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre a competência tributária relativa às taxas e à contribuição de melhoria, assinale a afirmativa correta.",
+      "alternativas": [
+        "São de competência privativa da União, que poderá delegá-la aos demais entes federativos.",
+        "São de competência comum, podendo ser instituídas por qualquer ente federativo no âmbito de suas respectivas atribuições.",
+        "São de competência comum, podendo qualquer ente instituir taxa relativa a serviço público prestado por outro ente, desde que haja convênio.",
+        "A contribuição de melhoria é de competência exclusiva dos Municípios, por se referir a obras de interesse local.",
+        "As taxas somente podem ser instituídas em razão da utilização efetiva de serviço público específico e divisível, não bastando a utilização potencial."
+      ],
+      "correta": 1,
+      "comentario": "O art. 145, II e III, estabelece competência comum, exercida por cada ente no âmbito das suas atribuições constitucionais — limitação material que impede sobreposições. Convênio não cria competência: o ente só pode cobrar taxa de serviço ou poder de polícia que ele próprio exerça. A contribuição de melhoria pode ser instituída por todos os entes em relação às obras que realizem, inclusive pela União, como na duplicação de rodovia federal que valorize imóveis lindeiros. Por fim, o texto constitucional admite expressamente a utilização efetiva ou potencial do serviço.",
+      "fundamento": "CF/1988, art. 145, II e III; CTN, arts. 77 e 81.",
+      "dificuldade": "facil",
+      "tags": [
+        "taxas",
+        "contribuicao-de-melhoria",
+        "competencia-comum",
+        "uniao"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0132",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Nos termos do art. 147 da Constituição Federal, assinale a afirmativa correta.",
+      "alternativas": [
+        "Competem aos Territórios Federais os impostos estaduais e municipais, por força de sua autonomia federativa.",
+        "Competem à União, em Território Federal, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais.",
+        "Ao Distrito Federal competem apenas os impostos estaduais, cabendo à União os impostos municipais em seu território.",
+        "Competem à União, em qualquer hipótese, os impostos municipais incidentes em Território Federal, ainda que este seja dividido em Municípios.",
+        "O dispositivo perdeu eficácia com a extinção dos Territórios Federais pela Constituição de 1988, não podendo ser aplicado."
+      ],
+      "correta": 1,
+      "comentario": "Literalidade do art. 147, com atenção à condição: os impostos municipais só cabem à União se o Território não for dividido em Municípios; havendo Municípios, os impostos municipais são deles. Território Federal não é ente federativo, não tem autonomia política nem competência tributária própria, pois integra a União. Ao Distrito Federal competem os impostos estaduais e os municipais, já que ele não pode ser dividido em Municípios (art. 32). O dispositivo permanece vigente e aplicável ao DF, e voltaria a incidir caso fosse criado um Território, possibilidade prevista no art. 18, §2º.",
+      "fundamento": "CF/1988, arts. 18, §2º, 32, §1º, e 147.",
+      "dificuldade": "media",
+      "tags": [
+        "competencia-cumulativa",
+        "territorios",
+        "distrito-federal",
+        "uniao"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0133",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "A União institui, por lei, a Taxa Nacional de Iluminação de Rodovias Federais, destinada a custear a iluminação de trechos de rodovias sob sua administração, tendo como contribuintes os proprietários de imóveis lindeiros.\n\nSobre a exação, assinale a afirmativa correta.",
+      "alternativas": [
+        "É constitucional, pois a União tem competência comum para instituir taxas e a iluminação constitui serviço público federal nesse caso.",
+        "É inconstitucional, pois o serviço de iluminação pública é indivisível e não pode ser remunerado mediante taxa.",
+        "É constitucional, desde que o valor da taxa seja proporcional ao valor dos imóveis beneficiados.",
+        "É inconstitucional, pois a competência para instituir tributo relacionado à iluminação pública é exclusiva dos Municípios e do Distrito Federal, por meio de taxa.",
+        "É constitucional, por configurar contribuição de melhoria decorrente de obra pública federal."
+      ],
+      "correta": 1,
+      "comentario": "Aplica-se a Súmula Vinculante 41: o serviço de iluminação pública não pode ser remunerado mediante taxa, pois lhe falta a divisibilidade exigida pelo art. 145, II. O vício é estrutural e não se corrige pela proporcionalidade ao valor do imóvel, que ainda aproximaria a taxa da base do IPTU, à luz da Súmula Vinculante 29. Municípios e DF também não podem cobrar taxa de iluminação: foi exatamente por isso que a EC 39/2002 criou a COSIP, que é contribuição (art. 149-A). Tampouco há contribuição de melhoria, pois falta obra pública geradora de valorização imobiliária.",
+      "fundamento": "CF/1988, arts. 145, II, e 149-A; STF, Súmulas Vinculantes 29 e 41.",
+      "dificuldade": "media",
+      "tags": [
+        "taxas",
+        "iluminacao-publica",
+        "cosip",
+        "sumula-vinculante-41"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0134",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Assinale a opção que indica tributo federal que constitui exceção tanto à anterioridade do exercício financeiro quanto à anterioridade nonagesimal.",
+      "alternativas": [
+        "Imposto sobre Produtos Industrializados.",
+        "Imposto Seletivo.",
+        "Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários.",
+        "Contribuição Social sobre Bens e Serviços.",
+        "Imposto sobre a Propriedade Territorial Rural."
+      ],
+      "correta": 2,
+      "comentario": "O IOF integra o grupo da cobrança imediata, exceção às duas anterioridades por força do art. 150, §1º, ao lado de II, IE, IEG e empréstimo compulsório do art. 148, I. O IPI é exceção apenas à anual e se submete à noventena. A CBS, como contribuição de seguridade, é exceção apenas à anual, aplicando-se a noventena do art. 195, §6º. O Imposto Seletivo não é exceção a nenhuma das duas, embora extrafiscal, pois a EC 132/2023 não o incluiu no art. 150, §1º. E o ITR respeita integralmente legalidade, anterioridade anual e noventena.",
+      "fundamento": "CF/1988, arts. 148, I, 150, §1º, 153, §6º, e 195, §6º.",
+      "dificuldade": "media",
+      "tags": [
+        "anterioridade",
+        "excecoes",
+        "iof",
+        "imposto-seletivo"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0135",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Em 10 de dezembro de 2026, foram publicados: (I) decreto majorando a alíquota do IPI sobre determinado produto; e (II) lei ordinária majorando a alíquota do Imposto de Renda. Ambos os atos preveem produção de efeitos a partir de 1º de janeiro de 2027.\n\nSobre a validade das previsões, assinale a afirmativa correta.",
+      "alternativas": [
+        "Ambas as previsões são válidas.",
+        "Ambas as previsões são inválidas.",
+        "É válida apenas a previsão relativa ao IPI, pois este é exceção à anterioridade do exercício financeiro.",
+        "É válida apenas a previsão relativa ao Imposto de Renda, pois este é exceção à anterioridade nonagesimal.",
+        "É válida apenas a previsão relativa ao IPI, desde que a majoração não exceda o limite fixado em lei."
+      ],
+      "correta": 3,
+      "comentario": "Os dois tributos são espelhados. O IR respeita a anterioridade anual e é exceção à noventena, de modo que a lei publicada em 10/12/2026 pode ser aplicada já em 1º/1/2027. O IPI é exceção à anual, mas respeita a noventena, e por isso o decreto da mesma data só produz efeitos por volta de 10/3/2027 — a previsão de eficácia em janeiro é inválida. Ser exceção à anterioridade anual não dispensa a noventena. Em questões assim, monte duas colunas e marque, para cada tributo, se incide a anual e se incide a noventena, calculando depois a data mais distante entre as aplicáveis.",
+      "fundamento": "CF/1988, art. 150, III, 'b' e 'c', e §1º.",
+      "dificuldade": "media",
+      "tags": [
+        "anterioridade",
+        "ipi",
+        "imposto-de-renda",
+        "noventena"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0136",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre o princípio da legalidade tributária e suas mitigações, assinale a afirmativa correta.",
+      "alternativas": [
+        "A atualização monetária da base de cálculo de tributo por índice oficial constitui majoração e depende de lei.",
+        "O Poder Executivo pode, por decreto, reduzir e restabelecer a alíquota da contribuição de intervenção no domínio econômico relativa a combustíveis, hipótese em que não se aplica a anterioridade do exercício financeiro, mas se aplica a anterioridade nonagesimal.",
+        "A alteração do prazo de recolhimento de tributo, por constituir agravamento da obrigação, submete-se à reserva legal e à anterioridade.",
+        "As alíquotas do Imposto Seletivo e da Contribuição Social sobre Bens e Serviços podem ser alteradas por ato do Poder Executivo, em razão da natureza extrafiscal de ambos.",
+        "A instituição de obrigações acessórias depende de lei em sentido formal, não podendo ser veiculada por instrução normativa."
+      ],
+      "correta": 1,
+      "comentario": "A alternativa correta descreve com precisão o art. 177, §4º, I, 'b': o Executivo pode reduzir e restabelecer a alíquota da CIDE-Combustíveis, afastando-se expressamente o art. 150, III, 'b', mas não a alínea 'c'. Quanto aos distratores: a atualização monetária por índice oficial não é majoração (CTN, art. 97, §2º), embora a correção acima dos índices oficiais exija lei (Súmula 160 do STJ); a alteração de prazo de recolhimento não se sujeita à anterioridade (Súmula Vinculante 50); as alíquotas do Imposto Seletivo são fixadas por lei ordinária e as da CBS também dependem de lei, pois nenhum deles integra o art. 153, §1º; e obrigações acessórias podem ser instituídas por atos infralegais.",
+      "fundamento": "CF/1988, arts. 153, §1º e §6º, VI, e 177, §4º, I, 'b'; CTN, arts. 97, §2º, e 113, §2º; STF, Súmula Vinculante 50; STJ, Súmula 160.",
+      "dificuldade": "dificil",
+      "tags": [
+        "legalidade",
+        "cide-combustiveis",
+        "imposto-seletivo",
+        "obrigacao-acessoria"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0137",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre a repartição das receitas dos tributos de competência da União, assinale a afirmativa correta.",
+      "alternativas": [
+        "Pertencem aos Municípios cinquenta por cento do produto da arrecadação do Imposto sobre a Propriedade Territorial Rural relativamente aos imóveis neles situados, cabendo-lhes a totalidade na hipótese de opção pela fiscalização e cobrança.",
+        "Pertencem aos Estados e ao Distrito Federal cinquenta por cento do produto da arrecadação dos impostos instituídos no exercício da competência residual da União.",
+        "A União entregará aos Estados e ao Distrito Federal vinte e nove por cento do produto da arrecadação do Imposto sobre Produtos Industrializados, proporcionalmente ao valor das respectivas exportações.",
+        "O produto da arrecadação do Imposto de Importação e do Imposto de Exportação é repartido com os Estados e os Municípios na proporção de dez por cento para cada um.",
+        "O produto da arrecadação do Imposto sobre Grandes Fortunas será integralmente destinado ao Fundo de Participação dos Municípios."
+      ],
+      "correta": 0,
+      "comentario": "O art. 158, II, destina cinquenta por cento do ITR ao Município onde se situa o imóvel e a totalidade quando houver a opção do art. 153, §4º, III. Os percentuais que a banca costuma embaralhar são estes: vinte por cento dos impostos residuais aos Estados e ao DF (art. 157, II); dez por cento do IPI e do Imposto Seletivo aos Estados e ao DF proporcionalmente às exportações (art. 159, II); vinte e nove por cento da CIDE-Combustíveis aos Estados e ao DF (art. 159, III); trinta e setenta por cento do IOF-Ouro ao Estado e ao Município de origem; e cinquenta por cento de IR, IPI e IS aos fundos do art. 159, I. Imposto de Importação e Imposto de Exportação não são repartidos, e o IGF sequer foi instituído.",
+      "fundamento": "CF/1988, arts. 153, §5º, 157, II, 158, II, e 159, I, II e III.",
+      "dificuldade": "media",
+      "tags": [
+        "reparticao-de-receitas",
+        "itr",
+        "percentuais",
+        "fundos"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0138",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "O Estado Alfa, pretendendo atrair investimentos industriais, edita lei estadual concedendo isenção do Imposto sobre a Renda da Pessoa Jurídica às empresas que se instalarem em determinada região de seu território, sob o argumento de que recebe parcela significativa da arrecadação desse imposto por meio do Fundo de Participação dos Estados.\n\nSobre a validade da lei, assinale a afirmativa correta.",
+      "alternativas": [
+        "É válida, pois o Estado é destinatário de parcela da arrecadação do imposto, podendo dispor sobre a parcela que lhe pertence.",
+        "É válida, desde que haja prévia autorização do Conselho Nacional de Política Fazendária.",
+        "É inválida, pois a competência para conceder isenção pertence exclusivamente ao ente titular da competência tributária, sendo irrelevante a participação na arrecadação.",
+        "É inválida, pois a concessão de isenção de tributo federal depende de lei complementar federal, podendo o Estado apenas propô-la.",
+        "É válida apenas em relação à parcela do imposto efetivamente transferida ao Estado por meio do Fundo de Participação dos Estados."
+      ],
+      "correta": 2,
+      "comentario": "Participar da receita não confere competência. A isenção é matéria reservada ao ente competente, e o art. 151, III, veda à União isentar tributos alheios, vedação que, por simetria, impede qualquer ente de dispor sobre tributo que não lhe pertença; quem pode isentar o IR é a União, por lei ordinária federal. A repartição incide sobre o produto já arrecadado e não autoriza lei estadual a tratar de elementos do imposto, como confirma o art. 6º, parágrafo único, do CTN. O Confaz, por fim, delibera sobre benefícios de ICMS (art. 155, §2º, XII, 'g'), sem qualquer atribuição quanto a tributos federais.",
+      "fundamento": "CF/1988, arts. 151, III, 155, §2º, XII, 'g', e 159, I; CTN, art. 6º, parágrafo único.",
+      "dificuldade": "media",
+      "tags": [
+        "isencao",
+        "competencia",
+        "reparticao-de-receitas",
+        "imposto-de-renda"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0139",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre as garantias e os limites da entrega de recursos aos entes federativos, nos termos dos arts. 159 e 160 da Constituição Federal, assinale a afirmativa correta.",
+      "alternativas": [
+        "É permitido à União reter os recursos destinados aos Estados e Municípios sempre que verificar irregularidades na aplicação de verbas federais anteriores.",
+        "É vedada a retenção ou qualquer restrição à entrega dos recursos, ressalvado o condicionamento ao pagamento de créditos do ente, inclusive de suas autarquias, e ao cumprimento dos limites mínimos de aplicação em ações e serviços públicos de saúde.",
+        "Na repartição proporcional às exportações de produtos industrializados, cada unidade federada poderá receber parcela de até cinquenta por cento do total.",
+        "Os Municípios entregarão aos Estados vinte e cinco por cento dos recursos recebidos a título de Fundo de Participação dos Municípios.",
+        "A entrega dos recursos previstos no art. 159 depende de convênio firmado anualmente entre a União e cada ente beneficiado."
+      ],
+      "correta": 1,
+      "comentario": "O art. 160 veda a retenção ou restrição à entrega dos recursos, com duas exceções no parágrafo único: o condicionamento ao pagamento de créditos do ente, inclusive de suas autarquias, e ao cumprimento do mínimo constitucional em ações e serviços públicos de saúde. O limite por unidade federada na repartição proporcional às exportações é de vinte por cento, e não cinquenta (art. 159, §2º). A repartição vai sempre do ente maior para o menor: o que existe é o repasse de vinte e cinco por cento feito pelos Estados aos Municípios quanto às parcelas do IPI e do Imposto Seletivo. E as transferências do art. 159 são constitucionais e obrigatórias, independentes de convênio, que caracteriza as transferências voluntárias.",
+      "fundamento": "CF/1988, arts. 159, §§2º e 3º, e 160.",
+      "dificuldade": "media",
+      "tags": [
+        "reparticao-de-receitas",
+        "vedacao-de-retencao",
+        "transferencias-obrigatorias"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0140",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre o modelo de tributação do consumo instituído pela Emenda Constitucional nº 132/2023, assinale a afirmativa correta.",
+      "alternativas": [
+        "Foi instituído um imposto sobre valor agregado único, de competência da União, com repartição obrigatória de receita com Estados e Municípios.",
+        "Foi adotado um modelo de imposto sobre valor agregado dual, composto pela Contribuição Social sobre Bens e Serviços, de competência da União, e pelo Imposto sobre Bens e Serviços, de competência compartilhada entre Estados, Distrito Federal e Municípios.",
+        "Foi instituído o Imposto sobre Bens e Serviços, de competência da União, cabendo aos Estados e Municípios apenas a fiscalização.",
+        "Foram mantidos o PIS, a Cofins, o ICMS e o ISS, acrescentando-se a eles a Contribuição Social sobre Bens e Serviços e o Imposto Seletivo.",
+        "A Contribuição Social sobre Bens e Serviços e o Imposto sobre Bens e Serviços observam regras materiais autônomas, definidas por cada ente competente."
+      ],
+      "correta": 1,
+      "comentario": "O Brasil adotou o IVA dual: CBS federal (art. 195, V), administrada pela Receita Federal do Brasil, e IBS de competência compartilhada entre Estados, DF e Municípios (art. 156-A), administrado pelo Comitê Gestor do IBS. Não há IVA único nem IBS federal. PIS e Cofins são extintos em 2027 e ICMS e ISS em 2033, de modo que não há acumulação permanente, e sim transição. E as regras materiais não são autônomas: o art. 149-B exige que CBS e IBS observem as mesmas regras quanto a fatos geradores, bases de cálculo, hipóteses de não incidência, sujeitos passivos, imunidades, regimes específicos e creditamento.",
+      "fundamento": "CF/1988, arts. 149-B, 156-A e 195, V (EC 132/2023); ADCT, arts. 125 a 129.",
+      "dificuldade": "media",
+      "tags": [
+        "reforma-tributaria",
+        "iva-dual",
+        "cbs",
+        "ibs"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0141",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Considerando o regime de transição previsto no Ato das Disposições Constitucionais Transitórias, com a redação dada pela Emenda Constitucional nº 132/2023, assinale a afirmativa correta.",
+      "alternativas": [
+        "Em 2026, a Contribuição Social sobre Bens e Serviços e o Imposto sobre Bens e Serviços são exigidos em alíquotas plenas, extinguindo-se de imediato o PIS e a Cofins.",
+        "A Contribuição para o PIS e a Cofins serão extintas a partir de 2033, juntamente com o ICMS e o ISS.",
+        "Em 2026, aplicam-se alíquotas de teste, sendo de 0,9% para a Contribuição Social sobre Bens e Serviços e de 0,1% para o Imposto sobre Bens e Serviços, com extinção do PIS e da Cofins a partir de 2027 e do ICMS e do ISS a partir de 2033.",
+        "O Imposto Seletivo passou a ser exigido desde 1º de janeiro de 2024, por ser instrumento de transição.",
+        "O ICMS e o ISS serão extintos em 2027, simultaneamente ao PIS e à Cofins."
+      ],
+      "correta": 2,
+      "comentario": "O cronograma dos arts. 125 a 129 do ADCT prevê alíquotas de teste em 2026 — 0,9% de CBS e 0,1% de IBS, compensáveis com PIS e Cofins e sem aumento de carga —, extinção de PIS e Cofins em 2027 e de ICMS e ISS em 2033, após redução progressiva entre 2029 e 2032. O Imposto Seletivo só passa a ser exigido em 2027, conforme o art. 126, I, 'b', do ADCT, sendo a LC nº 214/2025 de janeiro de 2025. Memorize por blocos: 2027 é o ano da União, com CBS plena, início do IS, fim de PIS e Cofins, IPI zerado salvo ZFM e fim do IOF-Seguro; 2033 é o ano dos Estados e Municípios, com IBS pleno e extinção de ICMS e ISS.",
+      "fundamento": "ADCT, arts. 125 a 129 (EC 132/2023); LC nº 214/2025.",
+      "dificuldade": "media",
+      "tags": [
+        "reforma-tributaria",
+        "transicao",
+        "adct",
+        "cronograma"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dtrib-0142",
+      "topico": "6.4.1",
+      "tipo": "multipla",
+      "enunciado": "Assinale a afirmativa correta a respeito dos efeitos da Emenda Constitucional nº 132/2023 sobre os tributos de competência da União.",
+      "alternativas": [
+        "A Contribuição Social sobre o Lucro Líquido e as contribuições previdenciárias incidentes sobre a folha de salários foram extintas e substituídas pela Contribuição Social sobre Bens e Serviços.",
+        "O Imposto sobre Operações Financeiras passou a incidir também sobre operações com bens e serviços prejudiciais à saúde.",
+        "A União passou a deter competência para instituir o Imposto Seletivo, nos termos de lei complementar, mantendo-se intactas as competências relativas ao Imposto de Renda, ao Imposto de Importação, ao Imposto de Exportação e ao Imposto sobre a Propriedade Territorial Rural.",
+        "O Imposto sobre Grandes Fortunas foi finalmente instituído pela Lei Complementar nº 214/2025, no âmbito da reforma tributária.",
+        "A competência para instituir contribuições de intervenção no domínio econômico foi transferida ao Comitê Gestor do Imposto sobre Bens e Serviços."
+      ],
+      "correta": 2,
+      "comentario": "A União ganhou a competência do Imposto Seletivo (art. 153, VIII, nos termos de lei complementar), e os impostos sobre renda, comércio exterior e propriedade rural não sofreram alteração estrutural, pois a reforma foi sobre o consumo. A CBS substitui apenas PIS e Cofins, permanecendo integralmente a CSLL e as contribuições sobre a folha. O IOF, longe de ganhar campo, perde o seguro em 2027. O IGF continua não instituído: a LC nº 214/2025 instituiu IBS, CBS e Imposto Seletivo. E a competência para CIDE segue exclusivamente da União, pois o Comitê Gestor do IBS é órgão de administração desse imposto e não é ente federativo, logo não detém competência tributária.",
+      "fundamento": "CF/1988, arts. 149, 153, VII e VIII, 156-A e 195, V; LC nº 214/2025.",
+      "dificuldade": "media",
+      "tags": [
+        "reforma-tributaria",
+        "imposto-seletivo",
+        "competencia",
+        "ec-132"
+      ],
+      "fonte": "inédita"
     }
   ]
 }
