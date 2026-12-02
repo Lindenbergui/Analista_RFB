@@ -1041,6 +1041,1119 @@
         "qualidade-de-dados"
       ],
       "fonte": "inédita"
+    },
+    {
+      "id": "dados-0046",
+      "topico": "3",
+      "tipo": "multipla",
+      "enunciado": "Um Analista da Receita Federal recebe uma base inédita com 2,3 milhões de registros e, antes de qualquer reunião, gera rapidamente dezenas de histogramas e diagramas de caixa apenas para si, com o objetivo de identificar valores atípicos e campos preenchidos de forma inconsistente. A respeito da finalidade da visualização empregada nessa etapa, assinale a opção correta.",
+      "alternativas": [
+        "Trata-se de visualização explicativa, pois o objetivo é comunicar uma conclusão já estabelecida a terceiros.",
+        "Trata-se de visualização exploratória, pois a finalidade é descobrir padrões, erros e anomalias nos dados.",
+        "Trata-se de visualização de monitoramento, pois os gráficos serão consultados de forma recorrente contra metas.",
+        "Trata-se de narrativa de dados (storytelling), pois há sequência deliberada de evidências para convencer.",
+        "Não se trata de visualização de dados, pois gráficos sem rótulos e sem título não constituem representação gráfica de informação."
+      ],
+      "correta": 1,
+      "comentario": "A etapa descrita — gráficos rápidos, descartáveis, feitos pelo próprio analista para descobrir o que há nos dados — é a visualização exploratória. Ela antecede qualquer conclusão. (A) é errada porque a visualização explicativa pressupõe conclusão já formada e público externo. (C) é errada porque monitoramento implica acompanhamento recorrente de indicadores contra meta, o que não ocorre em uma triagem inicial. (D) é errada porque storytelling exige sequência deliberada com mensagem única, voltada a convencer. (E) é errada porque ausência de acabamento visual não descaracteriza a visualização; apenas indica que a finalidade é exploratória.",
+      "fundamento": "Finalidades da visualização de dados (exploratória, explicativa e de monitoramento).",
+      "dificuldade": "facil",
+      "tags": [
+        "visualizacao-de-dados",
+        "analise-exploratoria",
+        "comunicacao"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0047",
+      "topico": "3",
+      "tipo": "multipla",
+      "enunciado": "Com base nos estudos de percepção gráfica consolidados por Cleveland e McGill, relativos à precisão com que o leitor decodifica diferentes canais visuais, assinale a opção que apresenta a ordenação correta, do mais preciso para o menos preciso.",
+      "alternativas": [
+        "Matiz (cor) → área → comprimento → posição em escala comum.",
+        "Área → posição em escala comum → matiz (cor) → comprimento.",
+        "Posição em escala comum → comprimento → área → matiz (cor).",
+        "Comprimento → matiz (cor) → posição em escala comum → área.",
+        "Posição em escala comum → matiz (cor) → área → comprimento."
+      ],
+      "correta": 2,
+      "comentario": "A hierarquia é: posição em escala comum (mais preciso), posição em escalas não alinhadas, comprimento, inclinação/ângulo, área, intensidade/saturação e, por último, matiz. A alternativa C é a única que respeita essa ordem. Guarde o princípio por trás da lista: matiz serve para distinguir categoria, não para expressar magnitude, e área é subestimada pelo olho (dobrar o valor não parece o dobro). Toda alternativa que coloca cor ou área à frente de posição e comprimento está errada.",
+      "fundamento": "Percepção gráfica — hierarquia de canais visuais (Cleveland e McGill).",
+      "dificuldade": "media",
+      "tags": [
+        "percepcao-grafica",
+        "canais-visuais",
+        "cleveland-mcgill"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0048",
+      "topico": "3",
+      "tipo": "multipla",
+      "enunciado": "Um conjunto de dados de fiscalização possui as variáveis: regiao_fiscal (texto, sem ordem natural), grau_de_risco (baixo, médio ou alto), temperatura_do_ambiente_em_celsius e valor_do_credito_tributario_em_reais. Considerando a classificação das escalas de medida, assinale a opção correta.",
+      "alternativas": [
+        "regiao_fiscal é ordinal e grau_de_risco é nominal.",
+        "temperatura_do_ambiente_em_celsius é de razão, pois admite a afirmação de que 30 °C é o dobro de 15 °C.",
+        "valor_do_credito_tributario_em_reais é intervalar, pois seu zero é arbitrário.",
+        "regiao_fiscal é nominal, grau_de_risco é ordinal, temperatura_do_ambiente_em_celsius é intervalar e valor_do_credito_tributario_em_reais é de razão.",
+        "Todas as quatro variáveis são quantitativas, pois podem ser convertidas em códigos numéricos para processamento."
+      ],
+      "correta": 3,
+      "comentario": "Região fiscal é nominal (categoria sem ordem); grau de risco é ordinal (há ordem, sem distância definida); temperatura em Celsius é intervalar (o zero é convencional, portanto razões não fazem sentido); valor em reais é de razão (tem zero absoluto, admite \"o dobro\"). (A) inverte as duas primeiras. (B) é o erro clássico da escala intervalar: 30 °C não é \"o dobro de calor\" de 15 °C. (C) inverte: valor monetário tem zero absoluto. (E) é errada porque codificar categoria como número não transforma a escala de medida — continua sendo impossível calcular \"média de região fiscal\".",
+      "fundamento": "Escalas de mensuração de Stevens aplicadas à escolha do gráfico.",
+      "dificuldade": "media",
+      "tags": [
+        "escalas",
+        "nominal",
+        "ordinal",
+        "intervalar",
+        "razao"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0049",
+      "topico": "3",
+      "tipo": "multipla",
+      "enunciado": "A chefia solicita a um Analista um gráfico que responda à pergunta: \"o valor do crédito tributário lançado guarda relação com o tempo de duração do procedimento fiscal?\". Considerando a adequação entre pergunta, tipo de dado e representação gráfica, o gráfico mais apropriado é o de:",
+      "alternativas": [
+        "setores (pizza), com uma fatia por faixa de duração.",
+        "barras empilhadas 100%, com o valor no eixo vertical.",
+        "linhas, com o valor no eixo vertical e a duração no eixo horizontal.",
+        "dispersão (scatter plot), com uma variável em cada eixo.",
+        "treemap, com área proporcional ao valor lançado."
+      ],
+      "correta": 3,
+      "comentario": "A pergunta é de relação entre duas variáveis quantitativas, e a representação canônica é o gráfico de dispersão, que permite ver correlação, agrupamentos e pontos fora do padrão. (A) e (B) respondem a composição (parte/todo). (C) é a pegadinha mais sedutora: o gráfico de linhas é adequado quando o eixo horizontal é uma sequência ordenada e contínua, tipicamente o tempo cronológico, ligando observações sucessivas de uma mesma série; aqui cada ponto é um procedimento fiscal distinto, e ligá-los por linha sugeriria uma continuidade que não existe. (E) serve para hierarquia e volume, não para relação.",
+      "fundamento": "Adequação entre pergunta analítica, tipo de dado e representação gráfica.",
+      "dificuldade": "facil",
+      "tags": [
+        "escolha-de-grafico",
+        "dispersao",
+        "relacao-entre-variaveis"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0050",
+      "topico": "3",
+      "tipo": "multipla",
+      "enunciado": "Sobre a gramática dos gráficos (Grammar of Graphics), proposta por Leland Wilkinson e difundida por Hadley Wickham, analise as afirmativas a seguir.\n\nI. A estética (aesthetics) é o componente que define o mapeamento entre variáveis dos dados e canais visuais, como eixos, cor e tamanho.\nII. A escolha do sistema de coordenadas é um componente do gráfico, de modo que um gráfico de setores pode ser descrito como um gráfico de barras empilhadas em coordenadas polares.\nIII. O tema (theme) controla elementos de aparência não vinculados aos dados, como fonte, grade e posição da legenda.\n\nEstá correto o que se afirma em:",
+      "alternativas": [
+        "I, apenas.",
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "I e III, apenas.",
+        "I, II e III."
+      ],
+      "correta": 4,
+      "comentario": "As três afirmativas descrevem corretamente componentes da gramática. A afirmativa II é a mais característica da teoria: na gramática dos gráficos não se \"escolhe um tipo de gráfico\" em um catálogo; compõem-se camadas, e a troca do sistema de coordenadas (cartesiano → polar) converte barras empilhadas em pizza. Para a prova, fixe os oito componentes: dados, estética, geometria, estatística, escala, coordenada, facetas e tema. E lembre-se de que essa gramática é a base do ggplot2 (R), do altair e do plotnine (Python) e do Vega-Lite (JavaScript) — o que amarra o tópico 3 aos subitens 3.1 e 3.2.",
+      "fundamento": "Gramática dos gráficos (Wilkinson; Wickham).",
+      "dificuldade": "media",
+      "tags": [
+        "gramatica-dos-graficos",
+        "ggplot2",
+        "vega-lite"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0051",
+      "topico": "3",
+      "tipo": "multipla",
+      "enunciado": "Um painel apresenta a variação de 2% na arrecadação de um tributo por meio de barras cujo eixo vertical se inicia em 95%, fazendo com que a diferença entre as categorias pareça muito superior à real. Na terminologia de Edward Tufte, o problema descrito corresponde, principalmente, a:",
+      "alternativas": [
+        "baixa razão dados-tinta, pois há excesso de elementos decorativos.",
+        "elevado fator de mentira (lie factor), pois o efeito mostrado é desproporcional ao efeito contido nos dados.",
+        "uso indevido de pequenos múltiplos, pois a comparação deveria ocorrer em painéis separados.",
+        "violação do princípio de proximidade da Gestalt, pois as barras estão agrupadas indevidamente.",
+        "aplicação incorreta de paleta divergente, pois não há ponto central definido."
+      ],
+      "correta": 1,
+      "comentario": "O fator de mentira é a razão entre o tamanho do efeito exibido no gráfico e o tamanho do efeito presente nos dados; o ideal é 1. Eixo truncado em gráfico de barras é a causa mais comum de fator de mentira elevado, porque o canal de leitura da barra é o comprimento, que exige origem em zero. (A) descreve chartjunk/razão dados-tinta, que é outro problema (excesso de tinta não informativa). (C), (D) e (E) tratam de conceitos corretos, mas alheios ao caso. Atenção à distinção que a FGV adora: em gráfico de linhas, truncar o eixo é admissível, porque a leitura é de inclinação/variação; em barras, não.",
+      "fundamento": "Princípios de Edward Tufte — fator de mentira (lie factor).",
+      "dificuldade": "media",
+      "tags": [
+        "tufte",
+        "lie-factor",
+        "eixo-truncado"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0052",
+      "topico": "3",
+      "tipo": "multipla",
+      "enunciado": "Considerando as diferenças conceituais entre relatório, painel (dashboard) e narrativa de dados, assinale a opção correta.",
+      "alternativas": [
+        "O painel se caracteriza pela análise aprofundada em múltiplas páginas, enquanto o relatório se restringe a uma única tela de indicadores.",
+        "A narrativa de dados dispensa a definição de uma mensagem central, pois seu objetivo é apresentar o maior número possível de indicadores.",
+        "O painel destina-se ao monitoramento recorrente de indicadores-chave, idealmente em uma única tela, enquanto o relatório se destina à investigação analítica, usualmente em múltiplas páginas.",
+        "Painel e relatório são sinônimos, já que ambos exibem visualizações construídas sobre o mesmo conjunto de dados.",
+        "Painéis estratégicos devem privilegiar o nível transacional e a atualização em minutos, pois a alta administração necessita do dado bruto."
+      ],
+      "correta": 2,
+      "comentario": "A distinção funcional é esta: painel = monitorar (síntese, uma tela, indicadores-chave acompanhados de forma recorrente); relatório = investigar (profundidade, múltiplas páginas, filtros, contexto); narrativa = convencer (sequência deliberada com mensagem única). (A) inverte as definições — é a pegadinha mais frequente do assunto. (B) contraria a essência do storytelling. (D) ignora que a finalidade, e não a fonte de dados, define o artefato. (E) descreve o painel operacional; o estratégico trabalha com indicadores agregados e tendências de longo prazo.",
+      "fundamento": "Relatório, painel (dashboard) e narrativa de dados (storytelling).",
+      "dificuldade": "facil",
+      "tags": [
+        "dashboard",
+        "relatorio",
+        "storytelling"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0053",
+      "topico": "3",
+      "tipo": "multipla",
+      "enunciado": "Um Analista precisa representar, em um mapa, a variação percentual da arrecadação de cada município em relação à meta estabelecida, de modo que seja imediatamente perceptível quem ficou acima e quem ficou abaixo do valor de referência. A paleta de cores tecnicamente adequada é a:",
+      "alternativas": [
+        "qualitativa, com um matiz distinto para cada município.",
+        "sequencial, com um único matiz variando do claro ao escuro.",
+        "divergente, com dois matizes e um tom neutro no ponto de referência.",
+        "monocromática em tons de cinza, para garantir acessibilidade.",
+        "aleatória, desde que o número de cores seja superior a doze."
+      ],
+      "correta": 2,
+      "comentario": "Há um ponto central relevante (a meta). Isso define a paleta divergente: dois matizes opostos com um neutro no meio, permitindo ler simultaneamente o sinal (acima/abaixo) e a intensidade do desvio. (A) é errada porque a variável é quantitativa, e paleta qualitativa serve para categorias nominais. (B) é o erro mais comum na prática: a escala sequencial não marca o ponto de referência, de modo que −40% e +2% podem receber tons semelhantes. (D) prejudica a leitura do sinal. (E) é incompatível com qualquer boa prática — acima de 5 a 7 categorias de cor, o leitor abandona a legenda.",
+      "fundamento": "Paletas de cores — qualitativa, sequencial e divergente.",
+      "dificuldade": "media",
+      "tags": [
+        "cores",
+        "paleta-divergente",
+        "acessibilidade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0054",
+      "topico": "3",
+      "tipo": "multipla",
+      "enunciado": "O mantra de Shneiderman, referência em projeto de interfaces de análise visual de informação, estabelece a seguinte sequência:",
+      "alternativas": [
+        "detalhes sob demanda, depois zoom e filtro, depois visão geral.",
+        "zoom e filtro, depois visão geral, depois detalhes sob demanda.",
+        "visão geral primeiro, depois zoom e filtro, depois detalhes sob demanda.",
+        "filtro primeiro, depois detalhes sob demanda, depois exportação dos dados.",
+        "visão geral primeiro, depois exportação, depois zoom."
+      ],
+      "correta": 2,
+      "comentario": "A formulação é \"overview first, zoom and filter, then details-on-demand\": visão geral primeiro, zoom e filtro, detalhes sob demanda. A ordem importa: o usuário precisa de contexto antes de restringir, e só depois mergulha no registro individual. Essa é a lógica que organiza a interatividade de qualquer painel moderno — segmentação, filtragem cruzada, drill-down, tooltip e drill-through são, na prática, as etapas desse mantra implementadas em ferramenta.",
+      "fundamento": "Mantra de Shneiderman para visualização de informação.",
+      "dificuldade": "facil",
+      "tags": [
+        "shneiderman",
+        "interatividade",
+        "visualizacao-de-dados"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0055",
+      "topico": "3",
+      "tipo": "multipla",
+      "enunciado": "Em um painel de acompanhamento da arrecadação, foi inserido um gráfico de setores em perspectiva tridimensional, com nove fatias, fundo em degradê e sombras sob cada fatia. Sobre as impropriedades técnicas desse visual, analise as afirmativas a seguir.\n\nI. O uso de perspectiva tridimensional distorce a percepção de área e de ângulo, favorecendo visualmente as fatias posicionadas à frente.\nII. O número elevado de fatias compromete a comparação, pois a decodificação de ângulos é menos precisa do que a de posição e de comprimento.\nIII. Degradês e sombras reduzem a razão dados-tinta, configurando o que Tufte denomina chartjunk.\n\nEstá correto o que se afirma em:",
+      "alternativas": [
+        "I, apenas.",
+        "II e III, apenas.",
+        "I e III, apenas.",
+        "I e II, apenas.",
+        "I, II e III."
+      ],
+      "correta": 4,
+      "comentario": "As três afirmativas estão corretas e, juntas, resumem o item 3.0.6 e o 3.0.7: o 3D distorce ângulo e área (e privilegia a fatia frontal); muitas fatias tornam a comparação de ângulos inviável; elementos decorativos reduzem a razão dados-tinta e constituem chartjunk. Substituição recomendada no caso concreto: barras horizontais ordenadas (se a pergunta é comparar categorias) ou barra empilhada 100% (se a pergunta é composição), em duas dimensões, sem sombra, com rótulos de dado e grade suave.",
+      "fundamento": "Princípios de Edward Tufte — razão dados-tinta e chartjunk.",
+      "dificuldade": "facil",
+      "tags": [
+        "tufte",
+        "chartjunk",
+        "grafico-de-setores"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0056",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Acerca do Microsoft Fabric, assinale a opção correta.",
+      "alternativas": [
+        "Trata-se de um serviço de infraestrutura (IaaS) no qual o cliente provisiona e administra os clusters de computação e as contas de armazenamento utilizadas pelas cargas analíticas.",
+        "Trata-se de uma plataforma analítica de ponta a ponta, entregue como SaaS, que unifica componentes do Power BI, do Azure Synapse Analytics e do Azure Data Factory sobre um repositório lógico único.",
+        "Trata-se de um substituto do Power BI, cuja camada de visualização foi descontinuada e migrada para relatórios paginados.",
+        "Trata-se exclusivamente de uma ferramenta de ETL, sem recursos nativos de modelagem semântica ou de visualização.",
+        "Trata-se de um banco de dados relacional distribuído, cuja única linguagem de consulta suportada é o T-SQL."
+      ],
+      "correta": 1,
+      "comentario": "O Fabric é plataforma SaaS de análise de ponta a ponta, resultante da unificação de Power BI, Azure Synapse Analytics e Azure Data Factory sobre o OneLake. (A) inverte o modelo: no SaaS não há infraestrutura a provisionar pelo cliente. (C) é falsa porque o Power BI é uma das cargas de trabalho do Fabric, e não um produto substituído. (D) ignora as demais cargas, inclusive a de visualização. (E) confunde a plataforma com um de seus itens — o Warehouse — e desconsidera Spark, KQL e DAX.",
+      "fundamento": "Microsoft Fabric — conceito e modelo SaaS.",
+      "dificuldade": "facil",
+      "tags": [
+        "microsoft-fabric",
+        "saas",
+        "power-bi"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0057",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre o OneLake, analise as afirmativas a seguir.\n\nI. Cada locatário do Microsoft Fabric possui um único OneLake, provisionado automaticamente, que não pode ser excluído nem duplicado.\nII. O OneLake é construído sobre o Azure Data Lake Storage Gen2 e armazena tabelas em formatos abertos, como Delta Parquet.\nIII. Para que as diferentes cargas de trabalho utilizem os mesmos dados, é necessário manter uma cópia dedicada do conjunto de dados para cada carga.\n\nEstá correto o que se afirma em:",
+      "alternativas": [
+        "I, apenas.",
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "I e III, apenas.",
+        "I, II e III."
+      ],
+      "correta": 1,
+      "comentario": "I e II reproduzem características centrais do OneLake: único por locatário, automático, não removível, sobre ADLS Gen2, em formatos abertos. III é exatamente o oposto da proposta do Fabric: a plataforma é lake-centric justamente para que uma única cópia dos dados sirva a todas as cargas (engenharia, armazém, ciência de dados, tempo real e Power BI). A ideia de uma cópia por carga descreve o modelo anterior, fragmentado, que o Fabric pretende eliminar.",
+      "fundamento": "OneLake — características e arquitetura centrada no lago de dados.",
+      "dificuldade": "facil",
+      "tags": [
+        "onelake",
+        "adls-gen2",
+        "delta-parquet"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0058",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Uma unidade da Receita Federal precisa disponibilizar, dentro de seu lakehouse no Fabric, dados que permanecem armazenados em um bucket do Amazon S3 mantido por outro órgão, sem duplicar o conteúdo e sem criar rotina de extração. O recurso adequado é:",
+      "alternativas": [
+        "o espelhamento (mirroring), que replica continuamente os dados para o OneLake.",
+        "o atalho (shortcut), que referencia os dados na origem e os expõe no OneLake sem copiá-los.",
+        "o Dataflow Gen2, que materializa os dados em uma tabela Delta do lakehouse.",
+        "o pipeline de dados com atividade de cópia, que grava os arquivos no OneLake.",
+        "o Activator, que monitora o bucket e dispara a ingestão automática."
+      ],
+      "correta": 1,
+      "comentario": "O enunciado traz as duas condições que definem o atalho: sem duplicar e sem rotina de extração. O atalho é um ponteiro, e aceita origens como o próprio OneLake, ADLS Gen2, Blob Storage, Amazon S3 e compatíveis, Google Cloud Storage e Dataverse. (A) é a alternativa mais perigosa: o espelhamento é de fato contínuo e de baixa latência, mas cria réplica no OneLake, violando a exigência de não duplicar. (C) e (D) materializam dados, isto é, copiam. (E) descreve função de alerta e ação, não de ingestão referenciada.",
+      "fundamento": "OneLake — atalhos (shortcuts) e virtualização sem cópia.",
+      "dificuldade": "media",
+      "tags": [
+        "onelake",
+        "atalho",
+        "shortcut"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0059",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Considere as seguintes necessidades de uma unidade de dados: (i) processar grandes volumes de arquivos com transformações em PySpark; (ii) manter um data mart relacional com escrita em T-SQL e transações entre tabelas; (iii) analisar fluxo contínuo de eventos com consultas em KQL. Os itens do Microsoft Fabric adequados a (i), (ii) e (iii) são, respectivamente,:",
+      "alternativas": [
+        "Warehouse, Lakehouse e Eventhouse.",
+        "Lakehouse, Eventhouse e Warehouse.",
+        "Lakehouse, Warehouse e Eventhouse.",
+        "Eventhouse, Warehouse e Lakehouse.",
+        "Dataflow Gen2, Pipeline e Activator."
+      ],
+      "correta": 2,
+      "comentario": "Lakehouse para Spark e grandes volumes de arquivos; Warehouse para T-SQL com leitura e escrita e transações entre tabelas; Eventhouse (banco de dados KQL) para eventos e séries temporais. Fixe o critério de desempate que a banca explora: o lakehouse também é consultável por T-SQL, mas o seu endpoint de análise SQL é somente leitura. Se o enunciado exige escrita em T-SQL, a resposta é Warehouse. (E) lista itens de integração e de ação, não de armazenamento.",
+      "fundamento": "Itens de armazenamento do Fabric — Lakehouse, Warehouse e Eventhouse.",
+      "dificuldade": "media",
+      "tags": [
+        "lakehouse",
+        "warehouse",
+        "eventhouse",
+        "kql"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0060",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "No contexto da organização de um locatário do Microsoft Fabric, o recurso utilizado para agrupar logicamente espaços de trabalho por área de negócio, com administração delegada e suporte a subdivisões, viabilizando uma abordagem de malha de dados (data mesh), é denominado:",
+      "alternativas": [
+        "capacidade (capacity).",
+        "domínio (domain).",
+        "item (artefato).",
+        "endpoint de análise SQL.",
+        "aplicativo (app)."
+      ],
+      "correta": 1,
+      "comentario": "Domínios agrupam workspaces por área de negócio, admitem subdomínios e administração própria — é o recurso associado à organização em malha de dados. (A) é o recurso de computação contratado, medido em unidades de capacidade. (C) é o objeto criado dentro do workspace. (D) é a porta de consulta T-SQL somente leitura do lakehouse. (E) é o mecanismo de distribuição de conteúdo do Power BI a consumidores finais.",
+      "fundamento": "Organização do locatário — domínios e malha de dados (data mesh).",
+      "dificuldade": "media",
+      "tags": [
+        "dominio",
+        "workspace",
+        "data-mesh"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0061",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Em uma arquitetura em medalhão implementada sobre o OneLake, a camada que deve ser consumida pelos relatórios e painéis destinados à alta administração é a:",
+      "alternativas": [
+        "bronze, por conter o dado bruto exatamente como recebido da origem, garantindo fidelidade.",
+        "prata, por conter o dado já limpo, ainda que não modelado para consumo analítico.",
+        "ouro, por conter o dado modelado, integrado e agregado para consumo analítico.",
+        "qualquer uma delas, pois o Direct Lake elimina a diferença entre as camadas.",
+        "bronze, desde que seja aplicado um filtro de qualidade no próprio relatório."
+      ],
+      "correta": 2,
+      "comentario": "A camada ouro é a destinada ao consumo: dado modelado (fatos e dimensões), integrado e agregado. É sobre ela que se constrói o modelo semântico do painel. (A) e (E) descrevem a prática que mais gera número errado em reunião: apontar relatório para dado bruto e tentar corrigir a qualidade dentro do visual. (B) descreve uma camada intermediária, adequada à análise exploratória e à construção da camada ouro, não ao painel executivo. (D) confunde modo de armazenamento (Direct Lake) com qualidade e modelagem do dado — são dimensões independentes.",
+      "fundamento": "Arquitetura em medalhão (bronze, prata e ouro).",
+      "dificuldade": "facil",
+      "tags": [
+        "medalhao",
+        "camadas-de-dados",
+        "modelagem"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0062",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Sobre o modo de armazenamento Direct Lake, disponível para tabelas de modelos semânticos no Microsoft Fabric, assinale a opção correta.",
+      "alternativas": [
+        "Os dados são importados e comprimidos na memória do modelo, exigindo atualização agendada completa a cada carga da origem.",
+        "Cada interação do usuário com o relatório gera uma consulta enviada ao sistema de origem, que é quem processa a agregação.",
+        "As tabelas Delta são lidas diretamente do OneLake e processadas pelo mesmo motor em memória utilizado pelo modo de importação, com carregamento de colunas sob demanda.",
+        "Trata-se de modo exclusivo de relatórios paginados, não se aplicando a relatórios interativos.",
+        "Trata-se de modo que impede a construção de modelos compostos, pois não admite convivência com tabelas em outros modos de armazenamento."
+      ],
+      "correta": 2,
+      "comentario": "O Direct Lake lê as tabelas Delta do OneLake e as processa no VertiPaq, o mesmo motor do Import, com carregamento de colunas sob demanda (transcoding). Daí o desempenho próximo ao do Import sem a cópia dos dados. (A) descreve o Import. (B) descreve o DirectQuery. (D) é falsa: o Direct Lake é modo de armazenamento de modelo semântico, consumido por relatórios interativos. (E) é falsa: modelos compostos com tabelas em Direct Lake e em Import são justamente a prática recomendada — fatos grandes em Direct Lake, dimensões pequenas em Import.",
+      "fundamento": "Modos de armazenamento do modelo semântico — Direct Lake.",
+      "dificuldade": "media",
+      "tags": [
+        "direct-lake",
+        "vertipaq",
+        "modelo-semantico"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0063",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Em um modelo semântico configurado em Direct Lake sobre endpoint de análise SQL, uma consulta DAX que exceda os limites da capacidade contratada ou utilize recurso não suportado poderá:",
+      "alternativas": [
+        "falhar imediatamente, exibindo erro ao usuário do relatório, sem alternativa de execução.",
+        "ser automaticamente convertida em modo de importação, com carga integral das tabelas na memória.",
+        "recorrer automaticamente ao modo DirectQuery (fallback), comportamento controlável pela propriedade DirectLakeBehavior.",
+        "ser redirecionada para um banco de dados KQL, que assume o processamento da consulta.",
+        "ser bloqueada pelo Activator, que impede a execução de consultas acima do limite."
+      ],
+      "correta": 2,
+      "comentario": "Esse é o fallback para DirectQuery: no Direct Lake sobre endpoint SQL, a consulta passa a ser processada em DirectQuery de forma transparente, para que o relatório siga funcionando. A propriedade DirectLakeBehavior admite Automatic (padrão, com fallback), DirectLakeOnly (sem fallback) e DirectQueryOnly. Complemento importante e frequentemente cobrado: o Direct Lake sobre OneLake opera somente em modo Direct Lake e não admite fallback. (B), (D) e (E) descrevem comportamentos inexistentes.",
+      "fundamento": "Direct Lake — recurso alternativo (fallback) para DirectQuery e propriedade DirectLakeBehavior.",
+      "dificuldade": "dificil",
+      "tags": [
+        "direct-lake",
+        "fallback",
+        "directquery"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0064",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Assinale a opção que apresenta, corretamente, uma distinção entre painel (dashboard) e relatório (report) no Power BI.",
+      "alternativas": [
+        "O painel pode conter várias páginas, ao passo que o relatório é limitado a uma única tela.",
+        "O painel pode ser criado no Power BI Desktop, enquanto o relatório só pode ser criado no Serviço do Power BI.",
+        "O painel é composto por blocos fixados a partir de relatórios e pode reunir visuais originados de diferentes modelos semânticos, ao passo que o relatório, em regra, apoia-se em um modelo semântico.",
+        "O relatório não admite filtros nem segmentações, recursos exclusivos do painel.",
+        "Painel e relatório são criados exclusivamente no Power BI Report Builder, em formato RDL."
+      ],
+      "correta": 2,
+      "comentario": "O painel é monopágina, nasce no Serviço pela fixação de blocos e pode reunir visuais de relatórios e modelos semânticos distintos. O relatório tem múltiplas páginas, é criado no Desktop (ou no Serviço) e se apoia, em regra, em um modelo semântico. (A) e (B) invertem as características — são as duas pegadinhas mais recorrentes do assunto. (D) é falsa: filtros, segmentações, detalhamento e realce cruzado são justamente a força do relatório. (E) confunde com o relatório paginado (RDL), voltado a layout fixo e impressão.",
+      "fundamento": "Power BI — distinção entre painel (dashboard) e relatório (report).",
+      "dificuldade": "facil",
+      "tags": [
+        "power-bi",
+        "dashboard",
+        "relatorio"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0065",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Um gestor deseja descobrir, de forma assistida, quais fatores mais contribuem para o aumento do indicador \"tempo médio de tramitação de processos\", a partir das dimensões disponíveis no modelo. O visual nativo do Power BI mais adequado é:",
+      "alternativas": [
+        "o medidor (gauge).",
+        "a narrativa inteligente (smart narrative).",
+        "o cartão de várias linhas.",
+        "os principais influenciadores (key influencers).",
+        "o mapa de formas (shape map)."
+      ],
+      "correta": 3,
+      "comentario": "Principais influenciadores é exatamente o visual que ordena, por relevância, os fatores que influenciam o aumento ou a diminuição de uma métrica. (B) é a distratora mais forte: a narrativa inteligente descreve em texto os números do visual, mas não realiza a análise de influência. (A) e (C) exibem valores contra meta ou lista de indicadores. (E) é geográfico. Fixe também a árvore hierárquica (decomposition tree), que é o visual de decomposição interativa da métrica por dimensões — vizinho conceitual dos principais influenciadores e distrator frequente.",
+      "fundamento": "Power BI — visuais de inteligência artificial.",
+      "dificuldade": "media",
+      "tags": [
+        "power-bi",
+        "key-influencers",
+        "visuais-de-ia"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0066",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Em um órgão que trata de informações protegidas por sigilo fiscal, exige-se que cada auditor visualize, nos relatórios, apenas os contribuintes de sua jurisdição. A solução tecnicamente correta no Power BI é:",
+      "alternativas": [
+        "aplicar filtro no nível de visual em cada gráfico do relatório.",
+        "criar um painel distinto para cada jurisdição, fixando apenas os blocos pertinentes.",
+        "configurar segurança em nível de linha (RLS) no modelo semântico, com funções e regras por usuário.",
+        "utilizar segmentações sincronizadas entre as páginas do relatório.",
+        "ocultar as páginas do relatório que contenham dados de outras jurisdições."
+      ],
+      "correta": 2,
+      "comentario": "RLS (segurança em nível de linha) é aplicada ao modelo semântico e restringe as linhas retornadas conforme a função atribuída ao usuário. É controle de segurança, não de apresentação. As demais alternativas são controles de interface: filtros, segmentações, páginas ocultas e painéis separados alteram o que é exibido, mas os dados continuam acessíveis ao modelo — e, portanto, potencialmente recuperáveis por quem exporte, personalize o visual ou use \"analisar no Excel\". Em contexto de sigilo, essa diferença é decisiva.",
+      "fundamento": "Power BI — segurança em nível de linha (RLS).",
+      "dificuldade": "media",
+      "tags": [
+        "rls",
+        "seguranca",
+        "sigilo-fiscal"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0067",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Uma unidade precisa acompanhar, com atualização a cada poucos segundos, o fluxo de eventos de autorização de documentos fiscais eletrônicos, com consultas escritas em KQL sobre um Eventhouse. O artefato adequado para essa visualização é:",
+      "alternativas": [
+        "o relatório paginado do Power BI, em formato RDL.",
+        "o Real-Time Dashboard, da carga de trabalho Real-Time Intelligence.",
+        "o scorecard de métricas do Power BI.",
+        "o Dataflow Gen2, com atualização incremental.",
+        "o aplicativo (app) do Power BI publicado a partir do workspace."
+      ],
+      "correta": 1,
+      "comentario": "O Real-Time Dashboard é o painel nativo da carga Real-Time Intelligence, construído sobre consultas KQL e com atualização automática em intervalos curtos — exatamente o cenário descrito. (A) é o oposto: layout fixo, voltado à impressão. (C) serve ao acompanhamento formal de metas, com responsável e prazo. (D) é item de transformação de dados, não de visualização. (E) é mecanismo de distribuição de conteúdo. Complemento: para disparar o aviso automático à equipe quando o limite for ultrapassado, o artefato seria o Activator.",
+      "fundamento": "Real-Time Intelligence — Real-Time Dashboard e Activator.",
+      "dificuldade": "media",
+      "tags": [
+        "real-time-intelligence",
+        "kql",
+        "activator"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0068",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Acerca das capacidades do Microsoft Fabric, assinale a opção correta.",
+      "alternativas": [
+        "A cobrança é feita por consulta executada, de modo que ambientes ociosos não geram custo algum, independentemente de configuração.",
+        "A capacidade é medida em unidades de capacidade (CU), identificada por SKUs da família F e pode ser pausada e retomada, interrompendo a cobrança da computação enquanto estiver pausada.",
+        "Cada item criado no Fabric possui capacidade dedicada e isolada, não havendo concorrência de recursos entre itens de um mesmo espaço de trabalho.",
+        "O espaço de trabalho independe de atribuição a uma capacidade, pois os itens do Fabric são executados na estação de trabalho do usuário.",
+        "O consumo excedente provoca o encerramento automático e definitivo da capacidade, sem possibilidade de suavização ou limitação temporária."
+      ],
+      "correta": 1,
+      "comentario": "A capacidade é medida em CU, vem em SKUs F e admite pausa e retomada, o que cessa a cobrança da computação — prática comum em ambientes de desenvolvimento. (A) descreve um modelo de cobrança por consumo de consulta, que não é o do Fabric. (C) é o oposto da realidade: os itens compartilham a capacidade, e é por isso que existe o aplicativo de métricas de capacidade e o fenômeno de limitação (throttling). (D) ignora que o workspace precisa estar atribuído a uma capacidade. (E) é falsa: há suavização do consumo e limitação temporária, não encerramento definitivo.",
+      "fundamento": "Capacidades do Fabric — unidades de capacidade, SKUs e limitação (throttling).",
+      "dificuldade": "media",
+      "tags": [
+        "capacidade",
+        "sku",
+        "throttling"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0069",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Em um modelo semântico, deseja-se impedir que determinado grupo de usuários sequer visualize a existência da coluna \"CPF do responsável\", removendo-a inclusive da lista de campos. O mecanismo adequado é:",
+      "alternativas": [
+        "a segurança em nível de linha (RLS).",
+        "a segurança em nível de objeto (OLS).",
+        "o endosso do conjunto de dados como certificado.",
+        "o rótulo de confidencialidade aplicado ao relatório.",
+        "a atribuição do papel de Visualizador no espaço de trabalho."
+      ],
+      "correta": 1,
+      "comentario": "OLS (segurança em nível de objeto) é o recurso que oculta tabelas e colunas de determinados usuários, inclusive da lista de campos. RLS restringe linhas, e não colunas — é essa a distinção cobrada. (C) é apenas um selo de curadoria: endosso não restringe acesso. (D) classifica e protege o arquivo quanto à sensibilidade, inclusive em exportações, mas não oculta coluna específica. (E) controla o que se pode fazer no workspace, não o que se vê dentro do modelo.",
+      "fundamento": "Segurança em nível de objeto (OLS) e sua distinção em relação ao RLS.",
+      "dificuldade": "media",
+      "tags": [
+        "ols",
+        "rls",
+        "seguranca"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0070",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Uma equipe precisa manter histórico de versões dos itens de seu espaço de trabalho e promover o conteúdo entre os ambientes de desenvolvimento, teste e produção, com parametrização das conexões em cada estágio. Os recursos do Fabric que atendem, respectivamente, a essas duas necessidades são:",
+      "alternativas": [
+        "a integração com Git e os pipelines de implantação.",
+        "os pipelines de dados e o Dataflow Gen2.",
+        "o endosso e a análise de impacto.",
+        "o catálogo do OneLake e os rótulos de confidencialidade.",
+        "o Activator e o Copilot."
+      ],
+      "correta": 0,
+      "comentario": "Integração com Git dá controle de versão (confirmações e histórico); pipelines de implantação promovem conteúdo entre estágios, com regras de implantação que reapontam as conexões conforme o ambiente. (B) trata de movimentação e transformação de dados, não de ciclo de vida do código. (C) são recursos de curadoria e de dependências. (D) são recursos de descoberta e de classificação. (E) são, respectivamente, alertas/ações e assistente de IA. Atenção à armadilha de vocabulário: \"pipeline de dados\" (ETL) é coisa distinta de \"pipeline de implantação\" (DevOps).",
+      "fundamento": "Ciclo de vida no Fabric — integração com Git e pipelines de implantação.",
+      "dificuldade": "media",
+      "tags": [
+        "git",
+        "pipeline-de-implantacao",
+        "devops"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0071",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Considerando as diferenças entre atalho (shortcut) e espelhamento (mirroring) no OneLake, assinale a opção correta.",
+      "alternativas": [
+        "Ambos criam réplica física dos dados no OneLake, diferindo apenas na frequência de sincronização.",
+        "O atalho referencia dados mantidos na origem, sem copiá-los, enquanto o espelhamento replica continuamente os dados para o OneLake.",
+        "O atalho só pode apontar para dados internos ao próprio OneLake, sendo vedado o apontamento para armazenamentos externos.",
+        "O espelhamento exige a construção manual de pipelines de extração pelo usuário.",
+        "Nenhum dos dois permite consulta por meio do endpoint de análise SQL."
+      ],
+      "correta": 1,
+      "comentario": "É a distinção central: atalho = ponteiro, sem cópia; espelhamento = réplica contínua, de baixa latência, dentro do OneLake. (A) é falsa quanto ao atalho. (C) é falsa: atalhos apontam também para ADLS Gen2, Blob Storage, Amazon S3 e compatíveis, Google Cloud Storage e Dataverse, entre outros. (D) contraria a própria razão de ser do espelhamento, que é dispensar a construção manual do processo de extração. (E) é falsa: dados referenciados por atalho em um lakehouse são consultáveis pelo endpoint de análise SQL e pelo Power BI.",
+      "fundamento": "OneLake — atalho (shortcut) e espelhamento (mirroring).",
+      "dificuldade": "media",
+      "tags": [
+        "atalho",
+        "espelhamento",
+        "onelake"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0072",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Acerca do Copilot no Microsoft Fabric, assinale a opção correta.",
+      "alternativas": [
+        "Está disponível por padrão em qualquer locatário, independentemente de capacidade contratada ou de configuração administrativa.",
+        "Substitui integralmente a necessidade de modelagem semântica, pois gera os relatórios diretamente a partir de arquivos brutos.",
+        "Depende de capacidade paga que atenda aos requisitos mínimos definidos pela Microsoft e de habilitação nas configurações do locatário.",
+        "É um recurso de segurança que classifica automaticamente dados sensíveis, substituindo os rótulos de confidencialidade.",
+        "Executa-se exclusivamente no Power BI Desktop, sem qualquer integração com o Serviço."
+      ],
+      "correta": 2,
+      "comentario": "O Copilot depende de capacidade paga compatível com os requisitos mínimos e de habilitação pelo administrador nas configurações do locatário. Não é um recurso universal e automático. (B) é falsa: o Copilot auxilia na criação de visuais, medidas DAX e código, mas a modelagem semântica continua sendo o alicerce da consistência das métricas. (D) confunde com Purview/rótulos. (A) e (E) contrariam os requisitos e o alcance do recurso.",
+      "fundamento": "Copilot no Microsoft Fabric — requisitos de capacidade e habilitação.",
+      "dificuldade": "media",
+      "tags": [
+        "copilot",
+        "capacidade",
+        "governanca"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0073",
+      "topico": "3.1",
+      "tipo": "multipla",
+      "enunciado": "Uma Superintendência pretende publicar um painel de arrecadação para cerca de 900 servidores que apenas consultarão o conteúdo, sem criar relatórios. Considerando o modelo de licenciamento associado ao Microsoft Fabric e ao Power BI, assinale a opção correta.",
+      "alternativas": [
+        "Todos os 900 servidores precisarão, obrigatoriamente, de licença Premium por usuário (PPU), independentemente do SKU da capacidade.",
+        "O consumo por usuários com licença gratuita é viável quando o conteúdo está publicado em capacidade de SKU suficiente, tradicionalmente F64 ou superior.",
+        "Licenças de usuário são dispensáveis em qualquer cenário, pois o Fabric cobra exclusivamente por capacidade.",
+        "A publicação de conteúdo para consumo exige que cada consumidor possua o Power BI Desktop instalado.",
+        "O número de consumidores é irrelevante, pois cada relatório admite no máximo cem acessos simultâneos."
+      ],
+      "correta": 1,
+      "comentario": "A regra prática é esta: criar e compartilhar conteúdo exige, em regra, licença Pro ou PPU; consumir conteúdo hospedado em capacidade de SKU suficiente (tradicionalmente F64 ou superior) é possível com licença gratuita. É exatamente o cenário de um painel institucional para grande público interno. (A) encarece sem necessidade. (C) é falsa: licença de usuário e capacidade são dimensões distintas e coexistem. (D) é falsa: o consumo se dá pelo navegador ou pelo aplicativo móvel. (E) inventa um limite inexistente.",
+      "fundamento": "Licenciamento do Power BI e capacidades do Fabric (Free, Pro, PPU e SKUs F).",
+      "dificuldade": "dificil",
+      "tags": [
+        "licenciamento",
+        "pro",
+        "ppu",
+        "capacidade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0074",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Acerca das bibliotecas de visualização de dados em Python, assinale a opção correta.",
+      "alternativas": [
+        "A biblioteca seaborn é independente e possui mecanismo próprio de renderização, não guardando relação com o matplotlib.",
+        "A biblioteca seaborn é construída sobre o matplotlib, oferecendo gráficos estatísticos de alto nível e integração nativa com DataFrames do pandas.",
+        "A biblioteca matplotlib gera, por padrão, gráficos interativos renderizados por JavaScript no navegador.",
+        "O método .plot() do pandas utiliza, por padrão, a biblioteca plotly como mecanismo de desenho.",
+        "A biblioteca networkx é voltada à construção de mapas geográficos interativos a partir de arquivos vetoriais."
+      ],
+      "correta": 1,
+      "comentario": "O seaborn é construído sobre o matplotlib, com funções estatísticas de alto nível e integração nativa com o pandas. Por isso é possível ajustar um gráfico do seaborn com comandos do matplotlib. (A) é a negação do fato central. (C) é falsa: o matplotlib é estático por padrão e exporta imagens. (D) inverte: o backend padrão do .plot() do pandas é o matplotlib (o backend pode ser alterado por configuração). (E) confunde o networkx (análise de grafos e redes) com bibliotecas geoespaciais como geopandas e folium.",
+      "fundamento": "Bibliotecas de visualização em Python — relações de dependência.",
+      "dificuldade": "facil",
+      "tags": [
+        "python",
+        "seaborn",
+        "matplotlib"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0075",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Um Analista precisa publicar, em uma página web interna, um mapa navegável — com zoom, arrasto e marcadores clicáveis — dos municípios com maior divergência declarada, usando Python. A biblioteca mais adequada e a tecnologia subjacente são, respectivamente,:",
+      "alternativas": [
+        "matplotlib e renderização em SVG estático.",
+        "seaborn e renderização pelo motor do matplotlib.",
+        "folium e a biblioteca JavaScript Leaflet.",
+        "networkx e a biblioteca JavaScript D3.",
+        "geopandas e renderização interativa nativa em WebGL."
+      ],
+      "correta": 2,
+      "comentario": "O folium é a biblioteca Python para mapas interativos, e ela funciona como empacotador do Leaflet.js, produzindo uma página HTML. (A) e (B) produzem saída estática. (D) troca o domínio: networkx é de redes. (E) é a distratora refinada: o geopandas é excelente para dados geoespaciais (geometrias, projeções, operações espaciais), mas sua plotagem padrão é estática via matplotlib; para interatividade recorre-se a folium, pydeck ou similares.",
+      "fundamento": "Mapas interativos em Python — folium como interface para o Leaflet.js.",
+      "dificuldade": "media",
+      "tags": [
+        "python",
+        "folium",
+        "leaflet"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0076",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Sobre a biblioteca altair, analise as afirmativas a seguir.\n\nI. Adota abordagem declarativa, inspirada na gramática dos gráficos.\nII. Converte a especificação do gráfico para o formato Vega-Lite, que é renderizado no navegador.\nIII. Permite declarar interações, como seleções que filtram outros gráficos vinculados.\n\nEstá correto o que se afirma em:",
+      "alternativas": [
+        "I, apenas.",
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "I e III, apenas.",
+        "I, II e III."
+      ],
+      "correta": 4,
+      "comentario": "As três afirmativas descrevem corretamente o altair: declarativa, baseada na gramática dos gráficos, geradora de especificações Vega-Lite e com interatividade declarativa (seleções, vinculação entre gráficos). Para a prova, guarde a tríade: ggplot2 (R) — altair/plotnine (Python) — Vega-Lite (JavaScript) são as três faces da mesma gramática. E lembre-se do detalhe do limite padrão de linhas embutidas na especificação do altair, historicamente 5.000, ajustável por configuração.",
+      "fundamento": "Biblioteca altair e a especificação Vega-Lite.",
+      "dificuldade": "media",
+      "tags": [
+        "python",
+        "altair",
+        "vega-lite"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0077",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Considere as seguintes necessidades: (i) produzir figura estática de alta qualidade para publicação em relatório oficial; (ii) construir aplicação web interativa em Python puro, com filtros e callbacks; (iii) gerar gráficos interativos com uma única linha de código, apoiados em biblioteca JavaScript. As soluções adequadas são, respectivamente,:",
+      "alternativas": [
+        "Dash, matplotlib e seaborn.",
+        "matplotlib, Dash e Plotly Express.",
+        "Plotly Express, seaborn e matplotlib.",
+        "bokeh, matplotlib e networkx.",
+        "seaborn, pygal e Voilà."
+      ],
+      "correta": 1,
+      "comentario": "matplotlib para figura estática de publicação; Dash para aplicação web em Python puro, com callbacks; Plotly Express para gráficos interativos de alto nível apoiados no plotly.js. Note a lógica de eliminação: qualquer alternativa que coloque Dash ou Voilà como \"biblioteca de gráfico\" está errada — são frameworks de aplicação. E qualquer uma que coloque matplotlib ou seaborn como solução interativa web também está errada.",
+      "fundamento": "Bibliotecas de gráficos e frameworks de aplicação em Python.",
+      "dificuldade": "media",
+      "tags": [
+        "python",
+        "dash",
+        "plotly-express"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0078",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Na biblioteca matplotlib, a prática recomendada para a construção de gráficos é a utilização da interface orientada a objetos. Nesse contexto, assinale a opção que descreve corretamente os objetos envolvidos.",
+      "alternativas": [
+        "Figure representa cada eixo individual do gráfico, e Axes representa a janela inteira.",
+        "Figure é a área total da imagem, e Axes é cada área de plotagem (subgráfico) contida nela.",
+        "Figure e Axes são sinônimos, mantidos por compatibilidade com versões anteriores.",
+        "Axes é o objeto responsável por salvar o arquivo de saída, e Figure apenas armazena os dados.",
+        "A interface orientada a objetos foi descontinuada em favor exclusivo do módulo pyplot."
+      ],
+      "correta": 1,
+      "comentario": "Figure é a tela/imagem como um todo; Axes é cada área de plotagem (subgráfico) dentro dela — e não \"o eixo\", que no matplotlib é o objeto Axis. Essa distinção terminológica é um clássico de prova. (A) inverte. (C) é falsa. (D) inverte papéis: quem salva é a Figure (fig.savefig). (E) é o oposto: a interface orientada a objetos é a recomendada; a pyplot, baseada em estado global, convive com ela e é usada principalmente para conveniência e para criar a figura.",
+      "fundamento": "matplotlib — interface orientada a objetos (Figure e Axes).",
+      "dificuldade": "media",
+      "tags": [
+        "python",
+        "matplotlib",
+        "figure-axes"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0079",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Uma equipe precisa de uma solução de visualização interativa em Python na qual o código Python permaneça em execução no servidor para recalcular resultados a cada interação do usuário e para receber dados em fluxo contínuo. A biblioteca cujo próprio projeto oferece um servidor com essa finalidade é:",
+      "alternativas": [
+        "o matplotlib.",
+        "o seaborn.",
+        "o bokeh.",
+        "o missingno.",
+        "o ydata-profiling."
+      ],
+      "correta": 2,
+      "comentario": "O servidor Bokeh é justamente o recurso que mantém o código Python ativo por trás da página, permitindo interações que exigem recálculo no servidor e atualização por streaming. (A) e (B) produzem saída estática. (D) é especializada em visualizar dados ausentes. (E) gera relatório exploratório automático de um conjunto de dados. Observação de desempate: o plotly também é interativo, mas a interatividade padrão ocorre no navegador; a aplicação com servidor, no ecossistema Plotly, é papel do Dash.",
+      "fundamento": "Biblioteca bokeh e o servidor Bokeh.",
+      "dificuldade": "media",
+      "tags": [
+        "python",
+        "bokeh",
+        "interatividade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0080",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Sobre as funções da biblioteca seaborn, assinale a opção correta.",
+      "alternativas": [
+        "Funções de nível de figura, como relplot, displot e catplot, criam a figura completa e facilitam a construção de facetas.",
+        "Funções de nível de eixo, como scatterplot e boxplot, criam sempre uma nova figura e não podem ser combinadas em subgráficos.",
+        "A biblioteca exige que os dados estejam em formato largo (wide), não aceitando DataFrames em formato longo.",
+        "A função heatmap destina-se à construção de mapas geográficos coropléticos.",
+        "A biblioteca não oferece recursos de ajuste de regressão sobre gráficos de dispersão."
+      ],
+      "correta": 0,
+      "comentario": "As funções de nível de figura (relplot, displot, catplot) criam a figura inteira e organizam facetas; as de nível de eixo desenham em um Axes existente, podendo compor subgráficos. (B) inverte exatamente essa distinção. (C) é falsa: o seaborn trabalha preferencialmente com o formato longo (tidy). (D) é falsa: heatmap desenha matriz de valores em cores (muito usada para correlação), não mapa geográfico. (E) é falsa: regplot e lmplot ajustam regressão sobre dispersão.",
+      "fundamento": "seaborn — funções de nível de figura e de nível de eixo.",
+      "dificuldade": "media",
+      "tags": [
+        "python",
+        "seaborn",
+        "facetas"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0081",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Sobre os sistemas gráficos da linguagem R, assinale a opção correta.",
+      "alternativas": [
+        "O pacote ggplot2 implementa o modelo \"caneta sobre papel\", no qual os elementos desenhados não podem ser removidos.",
+        "O pacote lattice caracteriza-se pela interface por fórmula e pelo condicionamento, gerando painéis segundo uma variável de agrupamento.",
+        "Os gráficos de base do pacote graphics implementam a gramática dos gráficos, com camadas somadas pelo operador +.",
+        "O pacote shiny é o sistema gráfico de baixo nível sobre o qual se apoiam o lattice e o ggplot2.",
+        "O ggplot2 e o lattice são construídos diretamente sobre o pacote graphics."
+      ],
+      "correta": 1,
+      "comentario": "O lattice implementa os gráficos de treliça (trellis), com interface por fórmula (y ~ x | g) e condicionamento automático em painéis. (A) e (C) estão trocadas: o modelo \"caneta sobre papel\" é o dos gráficos de base, e a gramática dos gráficos é do ggplot2. (D) é falsa: shiny é framework de aplicação web; o sistema de baixo nível é o grid. (E) é falsa pela mesma razão: lattice e ggplot2 se apoiam no grid.",
+      "fundamento": "Sistemas gráficos da linguagem R — base, lattice e ggplot2.",
+      "dificuldade": "media",
+      "tags": [
+        "r",
+        "lattice",
+        "ggplot2",
+        "grid"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0082",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Considere o seguinte trecho de código em R:\n\nggplot(dados, aes(x = mes, y = valor, colour = regiao)) + geom_line() + facet_wrap(~ tributo)\n\nSobre os componentes da gramática dos gráficos presentes nesse código, assinale a opção correta.",
+      "alternativas": [
+        "aes() define a geometria, geom_line() define a escala e facet_wrap() define o tema.",
+        "aes() define o mapeamento estético, geom_line() define a geometria e facet_wrap() define as facetas.",
+        "facet_wrap() define o sistema de coordenadas, convertendo o gráfico para coordenadas polares.",
+        "colour = regiao fixa a cor azul para todas as linhas, independentemente da variável região.",
+        "O código não produzirá gráfico algum, pois falta especificar a estatística com stat_()."
+      ],
+      "correta": 1,
+      "comentario": "aes() → mapeamento estético; geom_line() → geometria; facet_wrap() → facetas (pequenos múltiplos). (A) e (C) trocam os componentes. (D) é a pegadinha fina do ggplot2: o que está dentro de aes() é mapeamento de variável — a cor varia conforme a região; valor fixo iria fora do aes(). (E) é falsa: cada geometria possui estatística padrão (para geom_line, a identidade), de modo que stat_() é opcional.",
+      "fundamento": "ggplot2 — componentes da gramática dos gráficos em código.",
+      "dificuldade": "media",
+      "tags": [
+        "r",
+        "ggplot2",
+        "aes",
+        "facetas"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0083",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Um Analista construiu um gráfico em ggplot2 para um relatório e precisa publicá-lo também em uma página HTML, com dica de ferramenta ao passar o cursor e zoom. A solução mais direta, aproveitando o gráfico já existente, é:",
+      "alternativas": [
+        "reescrever o gráfico com os gráficos de base do pacote graphics.",
+        "aplicar a função ggplotly(), do pacote plotly, convertendo o gráfico em versão interativa.",
+        "exportar o gráfico em PNG de alta resolução e inseri-lo na página.",
+        "migrar o código para o pacote lattice, que gera interatividade nativa.",
+        "utilizar o pacote gridExtra, que adiciona interatividade a gráficos estáticos."
+      ],
+      "correta": 1,
+      "comentario": "ggplotly() converte o objeto do ggplot2 em um gráfico interativo do plotly (plotly.js), com dica de ferramenta, zoom e seleção — justamente o reaproveitamento pedido. (C) resolveria a publicação, mas sem interatividade, contrariando o requisito. (A) e (D) descartam o trabalho feito e não entregam interatividade (lattice é estático). (E) é falsa: gridExtra compõe gráficos lado a lado; não gera interatividade.",
+      "fundamento": "Interatividade em R — função ggplotly() do pacote plotly.",
+      "dificuldade": "media",
+      "tags": [
+        "r",
+        "ggplotly",
+        "plotly"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0084",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Assinale a opção que associa corretamente o pacote de R à biblioteca JavaScript que ele encapsula.",
+      "alternativas": [
+        "leaflet → D3.js; highcharter → Leaflet; DT → Vega-Lite.",
+        "leaflet → Leaflet; highcharter → Highcharts; DT → DataTables.",
+        "leaflet → Highcharts; DT → plotly.js; dygraphs → Leaflet.",
+        "shiny → Chart.js; patchwork → ECharts; esquisse → D3.js.",
+        "ggplot2 → plotly.js; lattice → BokehJS; grid → Three.js."
+      ],
+      "correta": 1,
+      "comentario": "As associações corretas são diretas: leaflet → Leaflet.js, highcharter → Highcharts, DT → DataTables. Todos são htmlwidgets, o framework que padroniza a ponte entre R e bibliotecas JavaScript. (D) e (E) são falsas em todos os pares: shiny é framework de aplicação, patchwork compõe gráficos, esquisse é interface de arrastar e soltar para ggplot2, ggplot2 e lattice são sistemas gráficos do próprio R e grid é o sistema de baixo nível. O ggplot2 só se torna plotly.js mediante conversão por ggplotly().",
+      "fundamento": "Pacotes de R como htmlwidgets e as bibliotecas JavaScript encapsuladas.",
+      "dificuldade": "media",
+      "tags": [
+        "r",
+        "htmlwidgets",
+        "leaflet",
+        "highcharter"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0085",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Uma equipe deseja disponibilizar, em R, uma aplicação web na qual o usuário selecione filtros e os gráficos sejam recalculados automaticamente a cada alteração, sem escrever JavaScript. A solução adequada é:",
+      "alternativas": [
+        "o pacote shiny, que implementa programação reativa com interface e servidor declarados em R.",
+        "o pacote lattice, por meio de sua interface por fórmula.",
+        "o pacote RColorBrewer, que gerencia a interação por paletas.",
+        "o pacote sf, que estrutura os dados para consumo interativo.",
+        "o pacote gganimate, que anima os gráficos conforme a seleção do usuário."
+      ],
+      "correta": 0,
+      "comentario": "shiny é o framework de aplicações web em R, com programação reativa: a saída se recalcula automaticamente quando a entrada muda, e tanto a interface quanto a lógica são escritas em R. (B) é sistema gráfico estático. (C) gerencia paletas de cores. (D) estrutura dados geoespaciais vetoriais. (E) produz animação (uma sequência de quadros), que não é o mesmo que interatividade comandada pelo usuário — distinção que a banca costuma explorar.",
+      "fundamento": "Pacote shiny — aplicações web com programação reativa em R.",
+      "dificuldade": "facil",
+      "tags": [
+        "r",
+        "shiny",
+        "reatividade"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0086",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Em ggplot2, para representar valores já agregados (por exemplo, o total arrecadado por região, previamente somado), a geometria adequada é:",
+      "alternativas": [
+        "geom_bar(), que, por padrão, utiliza os valores informados sem transformação.",
+        "geom_col(), pois geom_bar() aplica, por padrão, a estatística de contagem.",
+        "geom_histogram(), pois agrega automaticamente os valores em intervalos.",
+        "geom_point(), única geometria compatível com valores agregados.",
+        "geom_boxplot(), pois resume a distribuição dos valores agregados."
+      ],
+      "correta": 1,
+      "comentario": "geom_bar() tem, por padrão, stat = \"count\" — ele conta ocorrências. Para plotar um valor já somado, usa-se geom_col() (equivalente a geom_bar(stat = \"identity\")). (A) inverte o comportamento padrão. (C) é para distribuição de variável contínua, com binagem. (D) e (E) respondem a outras perguntas (relação e distribuição). Esse par geom_bar/geom_col é um dos detalhes mais cobrados em questões que trazem trecho de código.",
+      "fundamento": "ggplot2 — distinção entre geom_bar() e geom_col().",
+      "dificuldade": "media",
+      "tags": [
+        "r",
+        "ggplot2",
+        "geom-col",
+        "estatistica-padrao"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0087",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Sobre a biblioteca D3.js, assinale a opção correta.",
+      "alternativas": [
+        "Trata-se de biblioteca de alto nível, que disponibiliza gráficos prontos mediante simples configuração de parâmetros.",
+        "Trata-se de biblioteca de baixo nível, voltada à vinculação de dados a elementos do documento (DOM), com conceitos como seleções, escalas e junção de dados.",
+        "Trata-se de biblioteca voltada exclusivamente à renderização tridimensional acelerada por GPU.",
+        "Trata-se de especificação declarativa em JSON, equivalente ao Vega-Lite.",
+        "Trata-se de framework de aplicações web em Python, concorrente do Dash."
+      ],
+      "correta": 1,
+      "comentario": "O D3.js (Data-Driven Documents) é de baixo nível e imperativo: vincula dados a elementos do DOM (padrão enter/update/exit), oferecendo escalas, eixos, geradores de forma e seleções. Gera tipicamente SVG. (A) descreve bibliotecas como Chart.js, ECharts e Highcharts. (C) descreve o three.js (3D) ou o deck.gl (geoespacial em WebGL). (D) descreve Vega/Vega-Lite. (E) descreve framework de aplicação em Python, domínio distinto.",
+      "fundamento": "Biblioteca D3.js — natureza de baixo nível e vinculação de dados ao DOM.",
+      "dificuldade": "media",
+      "tags": [
+        "javascript",
+        "d3",
+        "dom"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0088",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Um portal público precisa exibir, em uma única página, uma série temporal com aproximadamente dois milhões de pontos geográficos sobre um mapa, com zoom fluido. Considerando as tecnologias de renderização disponíveis no navegador, a abordagem tecnicamente mais apropriada envolve:",
+      "alternativas": [
+        "SVG, pois cada ponto se torna um nó do DOM, o que garante desempenho em grandes volumes.",
+        "SVG com estilização por CSS, pois o navegador otimiza automaticamente acima de um milhão de elementos.",
+        "WebGL, por meio de bibliotecas como deck.gl ou MapLibre GL JS, que utilizam aceleração por GPU.",
+        "renderização no servidor em PDF, única forma de representar grandes volumes.",
+        "Chart.js, cuja renderização em Canvas é equivalente ao WebGL em desempenho."
+      ],
+      "correta": 2,
+      "comentario": "Para volumes dessa ordem, a resposta é WebGL (aceleração por GPU), com bibliotecas como deck.gl e MapLibre GL JS. (A) e (B) invertem a característica do SVG: como cada marca vira um nó do DOM, o desempenho degrada com dezenas de milhares de elementos — quanto mais nós, pior. (D) descarta a interatividade exigida. (E) é a distratora mais sofisticada: o Canvas é de fato muito mais rápido que o SVG, mas não equivale ao WebGL, que usa a GPU e opera em outra ordem de grandeza.",
+      "fundamento": "Tecnologias de renderização no navegador — SVG, Canvas e WebGL.",
+      "dificuldade": "dificil",
+      "tags": [
+        "javascript",
+        "webgl",
+        "canvas",
+        "svg"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0089",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Assinale a opção que caracteriza corretamente as bibliotecas Vega e Vega-Lite.",
+      "alternativas": [
+        "São bibliotecas imperativas de baixo nível, que exigem a manipulação direta de elementos do DOM.",
+        "São gramáticas declarativas nas quais a visualização é descrita por meio de especificações em JSON, sendo o Vega-Lite a camada de mais alto nível.",
+        "São bibliotecas exclusivas para renderização 3D com WebGL.",
+        "São pacotes da linguagem R, integrantes do tidyverse.",
+        "São motores de banco de dados colunar utilizados pelo Power BI."
+      ],
+      "correta": 1,
+      "comentario": "Vega e Vega-Lite são gramáticas declarativas: o gráfico é descrito em JSON, e o Vega-Lite é a camada de mais alto nível, mais concisa. Associação que fecha o raciocínio e costuma ser cobrada: o altair, em Python, gera especificações Vega-Lite; e há visual personalizado para Power BI (Deneb) que permite declarar gráficos em Vega/Vega-Lite dentro do relatório. (A) descreve o D3. (C), (D) e (E) trocam de domínio.",
+      "fundamento": "Vega e Vega-Lite — gramáticas declarativas em JSON.",
+      "dificuldade": "media",
+      "tags": [
+        "javascript",
+        "vega-lite",
+        "declarativo"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0090",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Uma equipe avalia bibliotecas JavaScript para um sistema a ser disponibilizado comercialmente. Nesse contexto, a característica que exige atenção específica quanto ao licenciamento é a de:",
+      "alternativas": [
+        "Apache ECharts, por ser mantida pela Apache Software Foundation.",
+        "Plotly.js, por ser o motor do plotly em Python e em R.",
+        "Highcharts, cujo uso comercial exige a aquisição de licença.",
+        "Chart.js, por renderizar em Canvas.",
+        "Leaflet, por depender de camadas de azulejos de terceiros."
+      ],
+      "correta": 2,
+      "comentario": "O Highcharts é a biblioteca cuja característica de licenciamento mais aparece em prova: uso comercial requer licença paga. (A) e (B) descrevem corretamente ECharts e Plotly.js, mas ambas são de código aberto — não é o ponto de atenção. (D) descreve uma característica técnica, não jurídica. (E) menciona um ponto real de operação (provedor de tiles), mas que não é questão de licença da biblioteca em si.",
+      "fundamento": "Licenciamento de bibliotecas JavaScript de visualização.",
+      "dificuldade": "media",
+      "tags": [
+        "javascript",
+        "highcharts",
+        "licenciamento"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0091",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Acerca da integração entre o Microsoft Fabric e as bibliotecas de visualização em Python, R e JavaScript, assinale a opção correta.",
+      "alternativas": [
+        "Os visuais de R e de Python no Power BI produzem gráficos interativos nativos, equivalentes aos visuais padrão da ferramenta.",
+        "Os notebooks do Fabric não admitem bibliotecas de visualização externas, limitando-se aos visuais nativos do Power BI.",
+        "Visuais personalizados para o Power BI são desenvolvidos com o SDK de visuais, tipicamente em TypeScript com uso de D3.js.",
+        "O Power BI impede o uso da gramática Vega-Lite em qualquer circunstância.",
+        "A utilização de scripts R ou Python no Power BI restringe-se à camada de visualização, sendo vedada na etapa de transformação de dados."
+      ],
+      "correta": 2,
+      "comentario": "Os visuais personalizados do Power BI são construídos com o SDK de visuais (pbiviz), em TypeScript, usualmente com D3.js. É aí que o item 3.2 encontra o item 3.1. (A) é falsa: os visuais de R e de Python são entregues como imagem estática, com limite aproximado de 150 mil linhas e necessidade de interpretador. (B) é falsa: os notebooks do Fabric executam Python e R com suas bibliotecas (matplotlib, seaborn, plotly e outras). (D) é falsa: há visual personalizado (Deneb) que usa Vega/Vega-Lite. (E) é falsa: R e Python também podem ser usados no Power Query, para transformação de dados.",
+      "fundamento": "Integração entre Microsoft Fabric, Power BI e bibliotecas de código.",
+      "dificuldade": "media",
+      "tags": [
+        "power-bi",
+        "visual-personalizado",
+        "d3"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0092",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Analise as afirmativas a seguir, relativas a bibliotecas de visualização de dados.\n\nI. O seaborn, em Python, e o ggplot2, em R, produzem, por padrão, gráficos estáticos.\nII. O folium, em Python, e o leaflet, em R, encapsulam a mesma biblioteca JavaScript.\nIII. O plotly, em Python e em R, apoia-se no plotly.js para renderização no navegador.\n\nEstá correto o que se afirma em:",
+      "alternativas": [
+        "I, apenas.",
+        "III, apenas.",
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "I, II e III."
+      ],
+      "correta": 4,
+      "comentario": "As três afirmativas estão corretas e resumem o critério de dependência, que é o mais cobrado do item 3.2: seaborn e ggplot2 são estáticos por padrão (o primeiro sobre matplotlib, o segundo sobre grid); folium e leaflet (R) encapsulam o Leaflet.js; plotly (Python e R) apoia-se no plotly.js. Para fixar, repita mentalmente a cadeia: altair → Vega-Lite, folium → Leaflet, highcharter → Highcharts, DT → DataTables, plotly → plotly.js, seaborn → matplotlib, pandas.plot → matplotlib, visual personalizado do Power BI → D3.js.",
+      "fundamento": "Dependências entre bibliotecas de visualização de Python, R e JavaScript.",
+      "dificuldade": "media",
+      "tags": [
+        "dependencias",
+        "plotly-js",
+        "leaflet"
+      ],
+      "fonte": "inédita"
+    },
+    {
+      "id": "dados-0093",
+      "topico": "3.2",
+      "tipo": "multipla",
+      "enunciado": "Um Analista precisa entregar, no mesmo projeto: (i) exploração estatística rápida de uma base de 3 milhões de registros; (ii) painel institucional com controle de acesso por jurisdição e auditoria; (iii) um componente visual inédito, inexistente em qualquer catálogo, a ser embutido nesse painel. As soluções adequadas a (i), (ii) e (iii) são, respectivamente,:",
+      "alternativas": [
+        "Power BI, D3.js e seaborn.",
+        "seaborn ou matplotlib, Power BI no Fabric com RLS, e visual personalizado desenvolvido com D3.js.",
+        "Chart.js, matplotlib e Dataflow Gen2.",
+        "Activator, Eventhouse e Chart.js.",
+        "ggplot2, Real-Time Dashboard e Vega-Lite por meio do Activator."
+      ],
+      "correta": 1,
+      "comentario": "(i) exploração estatística rápida em Python → seaborn/matplotlib; (ii) painel institucional com restrição por jurisdição e rastreabilidade → Power BI no Fabric com RLS, pelos requisitos de governança; (iii) componente inédito embutido no painel → visual personalizado em D3.js, via SDK de visuais. (A) troca os papéis de cada ferramenta. (C) e (D) misturam itens de transformação e de alerta com bibliotecas de gráfico. (E) atribui ao Activator uma função de renderização que ele não possui — ele dispara alertas e ações, não desenha gráficos.",
+      "fundamento": "Escolha de ferramentas de visualização conforme os requisitos do projeto.",
+      "dificuldade": "media",
+      "tags": [
+        "escolha-de-ferramenta",
+        "rls",
+        "d3"
+      ],
+      "fonte": "inédita"
     }
   ]
 }
