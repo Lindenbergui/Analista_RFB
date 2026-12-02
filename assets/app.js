@@ -7,7 +7,7 @@
 (function () {
   'use strict';
 
-  var VERSAO_APP = '2.0.0';
+  var VERSAO_APP = '3.0.0';
   var K = {
     prog: 'rfb:progresso:v1',
     ajustes: 'rfb:ajustes:v1',
@@ -413,7 +413,12 @@
 
     alvo.appendChild(el('h2', { texto: 'Por matéria' }));
     var lista = el('ul', { class: 'lista' });
+    var moduloAtual = '';
     estado.materias.forEach(function (m) {
+      if (m.modulo && m.modulo !== moduloAtual) {
+        moduloAtual = m.modulo;
+        lista.appendChild(el('div', { class: 'divisor-modulo', texto: 'Módulo ' + m.modulo }));
+      }
       var c = contagens(m.id);
       var pendente = c.vencidas + Math.min(c.novas, estado.ajustes.novasPorDia);
       var botao = el('button', { class: 'materia', estilo: '--rule:' + m.cor }, [
@@ -485,6 +490,24 @@
     (m.blocos || []).forEach(function (b) {
       var qsBloco = questoesEm(m, b.codigo);
       var vencBloco = qsBloco.filter(function (q) { return ehVencida(q, agora); }).length;
+
+      // Item do edital que não se subdivide: botão direto, sem sanfona.
+      if (!(b.topicos && b.topicos.length)) {
+        alvo.appendChild(el('button', {
+          class: 'topico bloco-folha', estilo: '--rule:' + (qsBloco.length ? m.cor : 'var(--linha)'),
+          onclick: function () {
+            if (!qsBloco.length) { aviso('Sem questões em ' + b.codigo + ' ainda.'); return; }
+            iniciar({ modo: 'srs', materias: [m.id], topicos: [b.codigo], titulo: b.codigo, forcarTudo: true });
+          }
+        }, [
+          el('span', { class: 'nome' }, [
+            document.createTextNode(b.codigo + ' ' + b.nome),
+            el('span', { class: 'meta', texto: qsBloco.length ? qsBloco.length + ' questões' : 'sem questões' })
+          ]),
+          el('span', { class: 'contador ' + (vencBloco ? 'due' : 'zero'), texto: String(vencBloco) })
+        ]));
+        return;
+      }
 
       var caixa = el('details', { class: 'bloco', estilo: '--rule:' + (qsBloco.length ? m.cor : 'var(--linha)') });
       if (qsBloco.length) caixa.open = true;
@@ -764,6 +787,12 @@
     if (f.materia) {
       var m = materiaDe(f.materia);
       (m.blocos || []).forEach(function (b) {
+        if (!(b.topicos && b.topicos.length)) {
+          selTopico.appendChild(el('option', {
+            value: b.codigo, texto: b.codigo + ' ' + b.nome, selected: f.topico === b.codigo
+          }));
+          return;
+        }
         var grupo = el('optgroup', { label: b.codigo + ' ' + b.nome });
         grupo.appendChild(el('option', { value: b.codigo, texto: 'Todo o bloco ' + b.codigo, selected: f.topico === b.codigo }));
         (b.topicos || []).forEach(function (t) {

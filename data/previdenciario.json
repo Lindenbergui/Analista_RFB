@@ -1,9 +1,14 @@
 {
-  "materia": "prev",
+  "materia": {
+    "id": "prev",
+    "numero": "7",
+    "nome": "Direito Previdenciário",
+    "modulo": "II"
+  },
   "questoes": [
     {
       "id": "prev-0001",
-      "topico": "7.1.1",
+      "topico": "2.2.2",
       "tipo": "multipla",
       "enunciado": "Nos termos do art. 194 da Constituição, a seguridade social compreende:",
       "alternativas": [
@@ -26,7 +31,7 @@
     },
     {
       "id": "prev-0002",
-      "topico": "7.1.1",
+      "topico": "2.2.2",
       "tipo": "multipla",
       "enunciado": "A seguridade social estrutura-se sobre três áreas, cada qual com lógica de acesso própria.\n\nAssinale a opção que as caracteriza corretamente.",
       "alternativas": [
@@ -50,7 +55,7 @@
     },
     {
       "id": "prev-0003",
-      "topico": "7.1.1",
+      "topico": "2.1",
       "tipo": "multipla",
       "enunciado": "Um trabalhador recém-filiado ao Regime Geral de Previdência Social questiona por que suas contribuições custeiam benefícios de pessoas que já estão aposentadas e com as quais não tem qualquer vínculo.\n\nA resposta encontra fundamento no princípio da:",
       "alternativas": [
@@ -72,7 +77,7 @@
     },
     {
       "id": "prev-0004",
-      "topico": "7.1.1",
+      "topico": "2.8.1",
       "tipo": "multipla",
       "enunciado": "Nos termos do art. 195 da Constituição, a seguridade social será financiada:",
       "alternativas": [
@@ -95,7 +100,7 @@
     },
     {
       "id": "prev-0005",
-      "topico": "7.1.1",
+      "topico": "2.8.1",
       "tipo": "multipla",
       "enunciado": "Projeto de lei pretende criar novo benefício previdenciário sem indicar a respectiva fonte de receita.\n\nÀ luz da Constituição, essa iniciativa esbarra na:",
       "alternativas": [
@@ -118,7 +123,7 @@
     },
     {
       "id": "prev-0006",
-      "topico": "7.1.1",
+      "topico": "2.1",
       "tipo": "multipla",
       "enunciado": "Assinale a opção que distingue corretamente seguro social e seguridade social.",
       "alternativas": [
@@ -142,7 +147,7 @@
     },
     {
       "id": "prev-0007",
-      "topico": "7.1.1",
+      "topico": "2.2.3",
       "tipo": "multipla",
       "enunciado": "Entre os objetivos da seguridade social elencados no parágrafo único do art. 194 da Constituição, a seletividade e a distributividade na prestação dos benefícios e serviços significam que:",
       "alternativas": [
@@ -165,7 +170,7 @@
     },
     {
       "id": "prev-0008",
-      "topico": "7.1.1",
+      "topico": "2.2.3",
       "tipo": "multipla",
       "enunciado": "O parágrafo único do art. 194 da Constituição prevê o caráter democrático e descentralizado da administração da seguridade social, mediante gestão quadripartite.\n\nParticipam dessa gestão, nos órgãos colegiados:",
       "alternativas": [
@@ -187,7 +192,7 @@
     },
     {
       "id": "prev-0009",
-      "topico": "7.1.1",
+      "topico": "2.2.3",
       "tipo": "multipla",
       "enunciado": "Lei estabeleceu alíquotas de contribuição previdenciária diferenciadas em razão da atividade econômica desenvolvida pela empresa, do porte do empreendimento e da utilização intensiva de mão de obra.\n\nEssa diferenciação encontra fundamento no objetivo da:",
       "alternativas": [
@@ -209,7 +214,7 @@
     },
     {
       "id": "prev-0010",
-      "topico": "7.1.1",
+      "topico": "2.2.3",
       "tipo": "multipla",
       "enunciado": "Sobre a diversidade da base de financiamento como objetivo da seguridade social, é correto afirmar que:",
       "alternativas": [
@@ -232,7 +237,7 @@
     },
     {
       "id": "prev-0011",
-      "topico": "7.1.1",
+      "topico": "2.2.3",
       "tipo": "multipla",
       "enunciado": "Sobre a competência legislativa em matéria de seguridade social, assinale a afirmativa correta.",
       "alternativas": [
@@ -255,7 +260,7 @@
     },
     {
       "id": "prev-0012",
-      "topico": "7.1.1",
+      "topico": "2.2.3",
       "tipo": "multipla",
       "enunciado": "O objetivo da irredutibilidade do valor dos benefícios, previsto no art. 194, parágrafo único, IV, da Constituição, segundo a interpretação consolidada:",
       "alternativas": [
@@ -278,7 +283,7 @@
     },
     {
       "id": "prev-0013",
-      "topico": "7.1.2",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Nos termos do art. 201 da Constituição, a previdência social será organizada sob a forma de Regime Geral de Previdência Social, de caráter:",
       "alternativas": [
@@ -302,7 +307,7 @@
     },
     {
       "id": "prev-0014",
-      "topico": "7.1.2",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Após a Emenda Constitucional nº 103/2019, o art. 201, I, da Constituição determina que a previdência social atenderá à cobertura dos eventos de:",
       "alternativas": [
@@ -325,7 +330,7 @@
     },
     {
       "id": "prev-0015",
-      "topico": "7.1.2",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Assinale a opção que NÃO corresponde a evento ou situação expressamente coberta pela previdência social, nos termos do art. 201 da Constituição.",
       "alternativas": [
@@ -348,7 +353,7 @@
     },
     {
       "id": "prev-0016",
-      "topico": "7.1.2",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Segurado do RGPS teve seu benefício de aposentadoria calculado em valor inferior ao salário mínimo vigente, por força da média de seus salários de contribuição.\n\nSobre essa situação, é correto afirmar que:",
       "alternativas": [
@@ -371,7 +376,7 @@
     },
     {
       "id": "prev-0017",
-      "topico": "7.1.2",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "O sistema previdenciário brasileiro estrutura-se em regimes distintos.\n\nAssinale a opção que os identifica corretamente.",
       "alternativas": [
@@ -395,7 +400,7 @@
     },
     {
       "id": "prev-0018",
-      "topico": "7.1.2",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Sobre o regime de previdência complementar previsto no art. 202 da Constituição, é correto afirmar que:",
       "alternativas": [
@@ -418,7 +423,7 @@
     },
     {
       "id": "prev-0019",
-      "topico": "7.1.2",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Lei estadual pretendeu computar, para fins de aposentadoria de servidores, período em que não houve efetiva contribuição nem prestação de serviço, a título de tempo ficto.\n\nÀ luz da Constituição, após a Emenda Constitucional nº 103/2019, essa previsão é:",
       "alternativas": [
@@ -441,7 +446,7 @@
     },
     {
       "id": "prev-0020",
-      "topico": "7.1.2",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "A Constituição prevê sistema especial de inclusão previdenciária, com alíquotas diferenciadas, destinado a:",
       "alternativas": [
@@ -463,7 +468,7 @@
     },
     {
       "id": "prev-0021",
-      "topico": "7.1.2",
+      "topico": "2.2.2",
       "tipo": "multipla",
       "enunciado": "Assinale a opção que distingue corretamente a previdência social da assistência social.",
       "alternativas": [
@@ -486,7 +491,7 @@
     },
     {
       "id": "prev-0022",
-      "topico": "7.1.2",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Sobre o Regime Próprio de Previdência Social dos servidores titulares de cargo efetivo, após a Emenda Constitucional nº 103/2019, é correto afirmar que:",
       "alternativas": [
@@ -510,7 +515,7 @@
     },
     {
       "id": "prev-0023",
-      "topico": "7.1.2",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Analise as afirmativas a seguir, relativas à previdência social.\n\nI. O Regime Geral de Previdência Social adota, como regra, o regime financeiro de repartição simples, fundado na solidariedade entre gerações.\nII. A filiação ao Regime Geral de Previdência Social decorre automaticamente do exercício de atividade remunerada que gere vinculação obrigatória, independentemente de inscrição formal.\nIII. O equilíbrio financeiro e atuarial é critério meramente programático, sem repercussão sobre a concessão de benefícios.\n\nEstá correto o que se afirma em:",
       "alternativas": [
@@ -534,7 +539,7 @@
     },
     {
       "id": "prev-0024",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "A doutrina majoritária identifica um diploma específico como marco inicial da previdência social no Brasil.\n\nAssinale a opção que o indica corretamente.",
       "alternativas": [
@@ -557,7 +562,7 @@
     },
     {
       "id": "prev-0025",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "A previdência social brasileira passou das Caixas de Aposentadoria e Pensões (CAPs) para os Institutos de Aposentadoria e Pensões (IAPs).\n\nAssinale a opção que distingue corretamente as duas estruturas.",
       "alternativas": [
@@ -580,7 +585,7 @@
     },
     {
       "id": "prev-0026",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "Sobre o tratamento da proteção social nas Constituições brasileiras, assinale a afirmativa correta.",
       "alternativas": [
@@ -603,7 +608,7 @@
     },
     {
       "id": "prev-0027",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "A Lei nº 3.807, de 1960, Lei Orgânica da Previdência Social (LOPS), representou importante etapa da evolução do sistema brasileiro, pois:",
       "alternativas": [
@@ -625,7 +630,7 @@
     },
     {
       "id": "prev-0028",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "Assinale a opção que indica corretamente o diploma que promoveu a unificação administrativa dos Institutos de Aposentadoria e Pensões em entidade única.",
       "alternativas": [
@@ -647,7 +652,7 @@
     },
     {
       "id": "prev-0029",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "A Lei nº 6.439, de 1977, instituiu o Sistema Nacional de Previdência e Assistência Social (SINPAS).\n\nSobre esse sistema, é correto afirmar que:",
       "alternativas": [
@@ -670,7 +675,7 @@
     },
     {
       "id": "prev-0030",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "A Constituição de 1988 representou mudança qualitativa na proteção social brasileira porque:",
       "alternativas": [
@@ -693,7 +698,7 @@
     },
     {
       "id": "prev-0031",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "Sobre a legislação infraconstitucional editada para implementar o modelo de seguridade social da Constituição de 1988, assinale a afirmativa correta.",
       "alternativas": [
@@ -717,7 +722,7 @@
     },
     {
       "id": "prev-0032",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "A Emenda Constitucional nº 20, de 1998, promoveu a primeira grande reforma previdenciária sob a Constituição de 1988.\n\nEntre as alterações por ela introduzidas, inclui-se:",
       "alternativas": [
@@ -740,7 +745,7 @@
     },
     {
       "id": "prev-0033",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "A Emenda Constitucional nº 41, de 2003, voltou-se principalmente ao regime dos servidores públicos.\n\nAssinale a opção que apresenta alteração por ela promovida.",
       "alternativas": [
@@ -764,7 +769,7 @@
     },
     {
       "id": "prev-0034",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "A Emenda Constitucional nº 103, de 2019, promoveu ampla reforma da previdência social.\n\nAssinale a opção que apresenta corretamente alteração por ela introduzida.",
       "alternativas": [
@@ -787,7 +792,7 @@
     },
     {
       "id": "prev-0035",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "Sobre os antecedentes históricos da seguridade social no direito estrangeiro, assinale a afirmativa correta.",
       "alternativas": [
@@ -810,7 +815,7 @@
     },
     {
       "id": "prev-0036",
-      "topico": "7.2.1",
+      "topico": "2.2.1",
       "tipo": "multipla",
       "enunciado": "Analise as afirmativas a seguir, sobre a evolução legislativa da proteção social no Brasil.\n\nI. A Lei nº 3.724, de 1919, disciplinou os acidentes do trabalho, adotando a teoria do risco profissional.\nII. O Instituto Nacional do Seguro Social (INSS) foi criado em 1990, pela fusão do IAPAS com o INPS.\nIII. A arrecadação e a fiscalização das contribuições previdenciárias permanecem, até hoje, a cargo do INSS.\n\nEstá correto o que se afirma em:",
       "alternativas": [
@@ -833,7 +838,7 @@
     },
     {
       "id": "prev-0037",
-      "topico": "7.2.2",
+      "topico": "2.2.2",
       "tipo": "multipla",
       "enunciado": "Nos termos do art. 1º da Lei nº 8.212/1991, a seguridade social compreende:",
       "alternativas": [
@@ -855,7 +860,7 @@
     },
     {
       "id": "prev-0038",
-      "topico": "7.2.2",
+      "topico": "2.2.2",
       "tipo": "multipla",
       "enunciado": "O conceito constitucional de seguridade social refere-se a ações de iniciativa dos Poderes Públicos e da sociedade.\n\nA menção à sociedade significa que:",
       "alternativas": [
@@ -877,7 +882,7 @@
     },
     {
       "id": "prev-0039",
-      "topico": "7.2.2",
+      "topico": "2.2.2",
       "tipo": "multipla",
       "enunciado": "A seguridade social estrutura-se a partir da ideia de proteção contra riscos sociais.\n\nSobre essa noção, é correto afirmar que:",
       "alternativas": [
@@ -900,7 +905,7 @@
     },
     {
       "id": "prev-0040",
-      "topico": "7.2.2",
+      "topico": "2.2.2",
       "tipo": "multipla",
       "enunciado": "Sobre a natureza jurídica do direito à seguridade social no ordenamento brasileiro, assinale a afirmativa correta.",
       "alternativas": [
@@ -923,7 +928,7 @@
     },
     {
       "id": "prev-0041",
-      "topico": "7.2.2",
+      "topico": "2.2.2",
       "tipo": "multipla",
       "enunciado": "A Constituição confere tratamento orçamentário próprio à seguridade social.\n\nSobre esse tratamento, é correto afirmar que:",
       "alternativas": [
@@ -946,7 +951,7 @@
     },
     {
       "id": "prev-0042",
-      "topico": "7.2.2",
+      "topico": "2.2.2",
       "tipo": "multipla",
       "enunciado": "O sistema brasileiro de seguridade social costuma ser classificado pela doutrina como híbrido ou misto.\n\nEssa classificação justifica-se porque:",
       "alternativas": [
@@ -969,7 +974,7 @@
     },
     {
       "id": "prev-0043",
-      "topico": "7.2.2",
+      "topico": "2.2.2",
       "tipo": "multipla",
       "enunciado": "O art. 195, §7º, da Constituição dispõe que são isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.\n\nSegundo a jurisprudência do Supremo Tribunal Federal, esse dispositivo:",
       "alternativas": [
@@ -992,7 +997,7 @@
     },
     {
       "id": "prev-0044",
-      "topico": "7.2.2",
+      "topico": "2.2.2",
       "tipo": "multipla",
       "enunciado": "Segurado aposentado pelo Regime Geral de Previdência Social retornou à atividade remunerada e questiona a exigência de novas contribuições, por já receber benefício.\n\nÀ luz do princípio da solidariedade, que fundamenta a seguridade social, é correto afirmar que:",
       "alternativas": [
@@ -1015,7 +1020,7 @@
     },
     {
       "id": "prev-0045",
-      "topico": "7.2.2",
+      "topico": "2.2.2",
       "tipo": "multipla",
       "enunciado": "Analise as afirmativas a seguir, sobre a conceituação de seguridade social.\n\nI. A seguridade social abrange a saúde, a previdência social e a assistência social, não compreendendo os demais direitos sociais previstos no art. 6º da Constituição, como educação e moradia.\nII. A expressão 'seguridade social' é mais ampla do que 'previdência social', que constitui apenas uma de suas áreas de atuação.\nIII. O acesso às ações e serviços de saúde depende de prévia contribuição do beneficiário ao sistema de seguridade social.\n\nEstá correto o que se afirma em:",
       "alternativas": [
@@ -1033,926 +1038,6 @@
         "conceituacao",
         "genero-e-especie",
         "universalidade-da-saude"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0046",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "A respeito do conceito constitucional de seguridade social, assinale a afirmativa correta.",
-      "alternativas": [
-        "A seguridade social compreende um conjunto integrado de ações de iniciativa exclusiva dos Poderes Públicos, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.",
-        "A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.",
-        "A seguridade social compreende um conjunto integrado de ações destinadas a assegurar os direitos relativos à saúde, à previdência, à assistência social e à educação básica.",
-        "A seguridade social compreende as ações de iniciativa da sociedade civil organizada, cabendo ao Poder Público apenas a fiscalização e o controle.",
-        "A seguridade social compreende um conjunto de ações autônomas e independentes entre si, de iniciativa dos Poderes Públicos, vedada a participação de entidades privadas."
-      ],
-      "correta": 1,
-      "comentario": "É a transcrição literal do art. 194, caput, da CF. (A) Errada por causa de uma única palavra: \"exclusiva\". A iniciativa é dos Poderes Públicos e da sociedade. Esse é o erro mais cobrado do artigo. (C) Errada: a educação é direito social (art. 6º), mas não integra a seguridade social, que é formada por apenas três áreas. (D) Invertida: o papel de organizar o sistema é do Poder Público (art. 194, parágrafo único), e não só de fiscalizar. (E) Dois erros: as ações são integradas (não autônomas e independentes) e a participação privada é expressamente admitida.",
-      "fundamento": "CF/1988, art. 194, caput.",
-      "dificuldade": "facil",
-      "tags": [
-        "conceito",
-        "seguridade-social",
-        "art-194",
-        "tripe"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0047",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Maria, cidadã brasileira que nunca exerceu atividade remunerada e nunca verteu qualquer contribuição, procura o Estado em três situações: (i) precisa de atendimento em um pronto-socorro público; (ii) requer o benefício de prestação continuada por ser pessoa com deficiência em situação de miserabilidade; (iii) requer aposentadoria por idade. Considerando o modelo constitucional de seguridade social, é correto afirmar que Maria",
-      "alternativas": [
-        "tem direito às três prestações, pois a seguridade social é universal e independe de contribuição.",
-        "não tem direito a nenhuma das três prestações, pois jamais contribuiu para o sistema.",
-        "tem direito ao atendimento de saúde e, em princípio, ao benefício assistencial, mas não à aposentadoria, cuja concessão depende do caráter contributivo da previdência social.",
-        "tem direito apenas ao atendimento de saúde, pois tanto a assistência social quanto a previdência social pressupõem filiação e contribuição.",
-        "tem direito à aposentadoria e ao benefício assistencial cumulativamente, por força do princípio da distributividade."
-      ],
-      "correta": 2,
-      "comentario": "Aplicação direta do mantra todos / quem precisa / quem pagou. Saúde: art. 196 — direito de todos e dever do Estado, com acesso universal e igualitário; não se exige contribuição. Assistência social: art. 203, caput — \"será prestada a quem dela necessitar, independentemente de contribuição à seguridade social\"; o BPC está no art. 203, V. Previdência: art. 201, caput — organizada sob a forma do RGPS, \"de caráter contributivo e de filiação obrigatória\". Sem contribuição, não há aposentadoria. (A) Confunde a universalidade da seguridade como um todo com a gratuidade de cada parte. (D) Erra ao exigir contribuição para a assistência. (E) Além de conceder aposentadoria indevida, ignora que o BPC não pode ser cumulado com outro benefício no âmbito da seguridade social (art. 20, § 4º, da Lei nº 8.742/1993).",
-      "fundamento": "CF/1988, arts. 196, 201 e 203.",
-      "dificuldade": "facil",
-      "tags": [
-        "saude",
-        "previdencia",
-        "assistencia",
-        "contributividade"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0048",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Assinale a opção que indica, corretamente, as áreas que compõem a seguridade social segundo a Constituição Federal de 1988.",
-      "alternativas": [
-        "Saúde, educação e previdência social.",
-        "Previdência social, assistência social e trabalho.",
-        "Saúde, previdência social e assistência social.",
-        "Saúde, assistência social, previdência social e previdência complementar fechada.",
-        "Saúde, previdência social, assistência social e seguro-desemprego."
-      ],
-      "correta": 2,
-      "comentario": "O tripé é literal no art. 194, caput. Atenção à pegadinha da letra (E): o seguro-desemprego é, sim, prestação de proteção social (art. 201, III, prevê a proteção ao trabalhador em situação de desemprego involuntário) e é custeado pelo FAT/PIS-PASEP, mas ele não é uma \"área\" da seguridade — é uma prestação dentro da área previdenciária em sentido amplo. A questão pergunta pelas áreas, e elas são três. A letra (D) erra porque a previdência complementar (art. 202) é facultativa e autônoma em relação ao RGPS; não é uma quarta área da seguridade.",
-      "fundamento": "CF/1988, art. 194, caput.",
-      "dificuldade": "facil",
-      "tags": [
-        "tripe",
-        "areas-da-seguridade"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0049",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Nos termos do art. 194, parágrafo único, da Constituição Federal, a competência para organizar a seguridade social",
-      "alternativas": [
-        "é do Poder Público, nos termos da lei, observados os objetivos constitucionais enumerados no mesmo dispositivo.",
-        "é dos Poderes Públicos e da sociedade, em regime de cogestão obrigatória, independentemente de lei.",
-        "é exclusiva do Poder Executivo federal, mediante decreto autônomo.",
-        "é do Conselho Nacional de Previdência Social, órgão de deliberação quadripartite.",
-        "é do Poder Público, que poderá organizá-la livremente, sem vinculação a objetivos predeterminados."
-      ],
-      "correta": 0,
-      "comentario": "O dispositivo diz: \"Compete ao Poder Público, nos termos da lei, organizar a seguridade social, com base nos seguintes objetivos\". (B) Troca indevidamente o caput (iniciativa das ações: Poder Público e sociedade) pelo parágrafo único (organização: só Poder Público), e ainda dispensa a lei. (C) Organizar depende de lei, e o decreto autônomo (art. 84, VI) não serve para isso. (D) O CNPS é órgão colegiado de caráter deliberativo e composição quadripartite, mas não é ele que organiza a seguridade social; ele participa da gestão (art. 194, parágrafo único, VII). (E) Nega a vinculação aos sete objetivos, que é justamente o ponto do dispositivo.",
-      "fundamento": "CF/1988, art. 194, parágrafo único, caput.",
-      "dificuldade": "facil",
-      "tags": [
-        "organizacao",
-        "competencia",
-        "art-194"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0050",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Sobre a repartição de competências legislativas em matéria de proteção social, assinale a afirmativa correta.",
-      "alternativas": [
-        "Compete concorrentemente à União, aos Estados e ao Distrito Federal legislar sobre seguridade social.",
-        "Compete privativamente à União legislar sobre seguridade social, e concorrentemente à União, aos Estados e ao Distrito Federal legislar sobre previdência social, proteção e defesa da saúde.",
-        "Compete privativamente à União legislar tanto sobre seguridade social quanto sobre proteção e defesa da saúde.",
-        "Compete aos Municípios legislar privativamente sobre previdência social dos seus servidores, por se tratar de assunto de interesse local.",
-        "Compete concorrentemente aos entes federativos instituir as contribuições sociais previstas no art. 195 da Constituição Federal."
-      ],
-      "correta": 1,
-      "comentario": "É exatamente a combinação do art. 22, XXIII (privativa — seguridade social) com o art. 24, XII (concorrente — previdência social, proteção e defesa da saúde). (A) e (C) invertem os dois dispositivos. (D) Municípios legislam sobre assuntos de interesse local (art. 30, I) e podem organizar o RPPS de seus servidores, mas a competência legislativa em previdência social é concorrente e não \"privativa municipal\" — os Municípios não estão no rol do art. 24, apenas suplementam no que couber (art. 30, II). (E) Erro grave: as contribuições do art. 195 são de competência exclusiva da União; a única contribuição previdenciária que Estados, DF e Municípios podem instituir é a de seus próprios servidores, para o custeio do respectivo RPPS (art. 149, § 1º).",
-      "fundamento": "CF/1988, arts. 22, XXIII, 24, XII, e 149, §1º.",
-      "dificuldade": "media",
-      "tags": [
-        "competencia-legislativa",
-        "art-22",
-        "art-24"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0051",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "A respeito da organização de cada uma das áreas da seguridade social, assinale a afirmativa INCORRETA.",
-      "alternativas": [
-        "As ações e serviços públicos de saúde integram rede regionalizada e hierarquizada e constituem sistema único, organizado com descentralização e direção única em cada esfera de governo.",
-        "A previdência social será organizada sob a forma do Regime Geral de Previdência Social, de caráter contributivo e de filiação obrigatória.",
-        "As ações governamentais na área de assistência social serão organizadas com base nas diretrizes da descentralização político-administrativa e da participação da população na formulação das políticas e no controle das ações.",
-        "O regime de previdência complementar integra obrigatoriamente o Regime Geral de Previdência Social, sendo dele dependente.",
-        "A organização da seguridade social compete ao Poder Público, nos termos da lei."
-      ],
-      "correta": 3,
-      "comentario": "O art. 202 da CF estabelece que o regime de previdência privada é de caráter complementar, organizado de forma autônoma em relação ao Regime Geral de Previdência Social, facultativo e baseado na constituição de reservas que garantam o benefício contratado. Portanto não é obrigatório nem dependente do RGPS. As demais alternativas reproduzem, respectivamente, os arts. 198, caput e I; 201, caput; 204, I e II; e 194, parágrafo único, caput.",
-      "fundamento": "CF/1988, arts. 194, parágrafo único, 198, 201, 202 e 204.",
-      "dificuldade": "media",
-      "tags": [
-        "organizacao",
-        "previdencia-complementar",
-        "sus",
-        "suas"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0052",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Considere que a sociedade empresária Beta S.A. ingresse em juízo alegando que não deve recolher a contribuição patronal sobre a folha de salários, porque nenhum de seus empregados preenche, atualmente, os requisitos para a obtenção de qualquer benefício previdenciário, de modo que o recolhimento não gera contrapartida alguma. À luz dos princípios constitucionais da seguridade social, a pretensão",
-      "alternativas": [
-        "deve ser acolhida, em razão do princípio da equidade na forma de participação no custeio.",
-        "deve ser acolhida, pois a contribuição previdenciária tem natureza sinalagmática, exigindo contraprestação individualizada.",
-        "deve ser rejeitada, pois o princípio da solidariedade afasta a necessidade de correspondência individual entre a contribuição vertida e o benefício recebido.",
-        "deve ser rejeitada, mas apenas se a empresa estiver em débito com o sistema da seguridade social.",
-        "deve ser acolhida, por aplicação do princípio da precedência da fonte de custeio."
-      ],
-      "correta": 2,
-      "comentario": "A seguridade social é financiada por toda a sociedade, de forma direta e indireta (art. 195, caput). A solidariedade rompe a lógica do seguro privado: não há sinalagma (troca) entre o que cada um paga e o que cada um recebe. (B) Inverte o conceito — a contribuição é tributo, não prêmio de seguro, justamente por não ser sinalagmática. (A) Equidade no custeio trata de graduar a contribuição conforme a capacidade econômica, e não de dispensá-la. (E) A precedência da fonte de custeio (art. 195, § 5º) é regra dirigida ao legislador que cria benefícios, nada tendo a ver com o caso. (D) Mistura o tema com o art. 195, § 3º (vedação de contratar com o Poder Público), que é irrelevante aqui.",
-      "fundamento": "CF/1988, art. 195, caput; princípio da solidariedade.",
-      "dificuldade": "media",
-      "tags": [
-        "solidariedade",
-        "custeio",
-        "natureza-tributaria"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0053",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Relacione cada inciso do parágrafo único do art. 194 da Constituição Federal ao respectivo objetivo e assinale a opção correta.",
-      "alternativas": [
-        "I – seletividade e distributividade; III – universalidade da cobertura e do atendimento.",
-        "II – irredutibilidade do valor dos benefícios; IV – uniformidade e equivalência urbano-rural.",
-        "V – equidade na forma de participação no custeio; VI – diversidade da base de financiamento.",
-        "V – diversidade da base de financiamento; VII – equidade na forma de participação no custeio.",
-        "VI – caráter democrático e descentralizado da administração; VII – diversidade da base de financiamento."
-      ],
-      "correta": 2,
-      "comentario": "Use o macete U-U-S-I-E-D-C: I – Universalidade; II – Uniformidade; III – Seletividade; IV – Irredutibilidade; V – Equidade; VI – Diversidade; VII – Caráter democrático. Todas as demais alternativas apenas embaralham a ordem. Esse tipo de questão — aparentemente boba — aparece com frequência e é ponto garantido para quem decorou a sequência.",
-      "fundamento": "CF/1988, art. 194, parágrafo único, I a VII.",
-      "dificuldade": "facil",
-      "tags": [
-        "objetivos",
-        "art-194",
-        "memorizacao"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0054",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "O princípio da universalidade da cobertura e do atendimento, previsto no art. 194, parágrafo único, I, da CRFB/88, significa que",
-      "alternativas": [
-        "a cobertura diz respeito às pessoas protegidas e o atendimento diz respeito aos riscos sociais cobertos.",
-        "a cobertura diz respeito aos riscos e contingências sociais protegidos e o atendimento diz respeito às pessoas alcançadas pela proteção.",
-        "todos os residentes no país têm direito a todos os benefícios da seguridade social, independentemente de contribuição.",
-        "apenas os brasileiros natos e naturalizados são alcançados pela proteção social, excluídos os estrangeiros.",
-        "a cobertura e o atendimento são expressões sinônimas, referindo-se ambas à gratuidade das prestações."
-      ],
-      "correta": 1,
-      "comentario": "Cobertura = o quê (riscos/contingências, aspecto objetivo). Atendimento = quem (pessoas, aspecto subjetivo). (A) É a mesma definição, mas invertida — é a pegadinha mais repetida do tópico. (C) Exagera: a previdência exige contribuição (art. 201) e a assistência exige necessidade (art. 203). (D) Contraria frontalmente a universalidade do atendimento, que não distingue nacionalidade. (E) As expressões não são sinônimas e universalidade não é sinônimo de gratuidade.",
-      "fundamento": "CF/1988, art. 194, parágrafo único, I.",
-      "dificuldade": "facil",
-      "tags": [
-        "universalidade",
-        "cobertura",
-        "atendimento"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0055",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "João, trabalhador autônomo, deixou de recolher contribuições por três anos. Ao sofrer acidente, teve negado o pedido de benefício por incapacidade. Inconformado, alega violação ao princípio da universalidade da cobertura e do atendimento. Sobre o caso, assinale a afirmativa correta.",
-      "alternativas": [
-        "A alegação procede, pois a universalidade garante proteção previdenciária a todos, independentemente de contribuição.",
-        "A alegação procede, pois a universalidade do atendimento tem eficácia plena e imediata em todas as áreas da seguridade social.",
-        "A alegação não procede, pois a universalidade, no âmbito previdenciário, é compatibilizada com o caráter contributivo e a filiação obrigatória do RGPS.",
-        "A alegação não procede, pois o princípio da universalidade se aplica exclusivamente à assistência social.",
-        "A alegação procede parcialmente, devendo o benefício ser concedido em valor proporcional ao período contributivo, por força da universalidade."
-      ],
-      "correta": 2,
-      "comentario": "A universalidade é objetivo a ser alcançado de forma progressiva e, na previdência, convive com o art. 201, caput (caráter contributivo e filiação obrigatória) e com as regras de carência e de manutenção da qualidade de segurado (período de graça, art. 15 da Lei nº 8.213/1991). (A) e (B) tratam a universalidade como se fosse gratuidade universal. (D) Erra ao restringir o princípio a uma só área: ele é objetivo de toda a seguridade social. (E) Inventa um benefício proporcional que não existe no ordenamento para a hipótese.",
-      "fundamento": "CF/1988, arts. 194, parágrafo único, I, e 201, caput; Lei nº 8.213/1991, art. 15.",
-      "dificuldade": "media",
-      "tags": [
-        "universalidade",
-        "contributividade",
-        "qualidade-de-segurado"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0056",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Sobre o princípio da uniformidade e equivalência dos benefícios e serviços para as populações urbanas e rurais, assinale a afirmativa correta.",
-      "alternativas": [
-        "A uniformidade impõe a identidade absoluta de requisitos e de valores entre benefícios urbanos e rurais, sendo inconstitucional qualquer diferenciação.",
-        "A uniformidade refere-se às contingências cobertas e a equivalência ao aspecto pecuniário das prestações, admitindo-se diferenciações constitucionalmente autorizadas, como a redução da idade para aposentadoria do trabalhador rural.",
-        "A equivalência exige que o valor dos benefícios rurais seja sempre idêntico ao dos benefícios urbanos.",
-        "O princípio se aplica apenas à área da assistência social, por envolver população em situação de vulnerabilidade.",
-        "A uniformidade foi revogada pela Emenda Constitucional nº 103/2019, que unificou integralmente os regimes urbano e rural."
-      ],
-      "correta": 1,
-      "comentario": "Uniformidade = aspecto qualitativo (quais riscos são cobertos); equivalência = aspecto quantitativo (valor). E a Constituição ela mesma autoriza diferenças, como a idade reduzida do art. 201, § 7º, II. (A) e (C) confundem \"equivalência\" com \"identidade\" — o texto constitucional foi deliberadamente escrito com a palavra equivalência. (D) O princípio é objetivo de toda a seguridade. (E) Falsa: a EC nº 103/2019 alterou vários dispositivos (art. 194, parágrafo único, VI; art. 195, II e §§ 9º e 11; art. 201), mas o inciso II permanece intacto e a aposentadoria rural conservou idades reduzidas.",
-      "fundamento": "CF/1988, arts. 194, parágrafo único, II, e 201, §7º, II.",
-      "dificuldade": "media",
-      "tags": [
-        "uniformidade",
-        "equivalencia",
-        "trabalhador-rural"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0057",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Lei hipotética passa a prever que o auxílio-acidente somente será devido aos trabalhadores urbanos, ficando os trabalhadores rurais excluídos da cobertura dessa contingência. Essa previsão",
-      "alternativas": [
-        "é constitucional, por força do princípio da seletividade na prestação dos benefícios e serviços.",
-        "é constitucional, pois cabe ao legislador ordinário definir livremente o rol de beneficiários de cada prestação.",
-        "é inconstitucional, por violar a uniformidade dos benefícios e serviços para as populações urbanas e rurais.",
-        "é inconstitucional, por violar exclusivamente o princípio da irredutibilidade do valor dos benefícios.",
-        "é constitucional, desde que compensada pela redução da idade mínima de aposentadoria rural."
-      ],
-      "correta": 2,
-      "comentario": "Excluir o rural da cobertura de uma contingência (acidente) atinge o aspecto qualitativo da proteção: é exatamente o que o inciso II proíbe. (A) A seletividade permite escolher quais prestações o sistema oferecerá, e não discriminar quem será protegido pela mesma prestação em razão de ser do campo ou da cidade. (B) A liberdade do legislador é limitada pelos objetivos do art. 194. (D) Irredutibilidade trata de redução do valor de benefício já concedido — não é o caso. (E) Não existe lógica de \"compensação\" entre violação de um princípio e vantagem em outro ponto.",
-      "fundamento": "CF/1988, art. 194, parágrafo único, II.",
-      "dificuldade": "media",
-      "tags": [
-        "uniformidade",
-        "trabalhador-rural",
-        "auxilio-acidente"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0058",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "A concessão do salário-família e do auxílio-reclusão apenas aos dependentes dos segurados de baixa renda constitui aplicação direta do princípio da",
-      "alternativas": [
-        "universalidade da cobertura e do atendimento.",
-        "uniformidade e equivalência dos benefícios e serviços para as populações urbanas e rurais.",
-        "seletividade e distributividade na prestação dos benefícios e serviços.",
-        "irredutibilidade do valor dos benefícios.",
-        "equidade na forma de participação no custeio."
-      ],
-      "correta": 2,
-      "comentario": "O art. 201, IV, da CF é o exemplo que a doutrina e as bancas usam para ilustrar a seletividade e a distributividade: seleciona-se a prestação e distribui-se o recurso para o grupo mais necessitado (baixa renda). Atenção à armadilha da letra (E): a equidade também tem relação com capacidade econômica, mas ela atua no custeio (quem paga), não na prestação (quem recebe). Sempre que a questão falar de recebimento de benefício direcionado a quem tem menos, pense em seletividade/distributividade; quando falar de pagamento graduado, pense em equidade.",
-      "fundamento": "CF/1988, arts. 194, parágrafo único, III, e 201, IV.",
-      "dificuldade": "facil",
-      "tags": [
-        "seletividade",
-        "distributividade",
-        "baixa-renda"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0059",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Sobre a seletividade e a distributividade, assinale a afirmativa correta.",
-      "alternativas": [
-        "São princípios dirigidos ao aplicador da lei, vedando ao legislador qualquer escolha quanto às prestações a serem criadas.",
-        "Autorizam o legislador a escolher as contingências a serem cobertas e a direcionar as prestações de modo a reduzir desigualdades sociais, em compatibilização com a universalidade e com a limitação de recursos.",
-        "Impõem que todas as prestações da seguridade social sejam concedidas a todos os cidadãos em igual medida.",
-        "Têm por finalidade exclusiva assegurar a manutenção do valor real dos benefícios já concedidos.",
-        "Permitem a criação de benefícios sem a correspondente fonte de custeio total, desde que destinados à população de baixa renda."
-      ],
-      "correta": 1,
-      "comentario": "Esse é o conceito consolidado: a seletividade é instrumento de compatibilização entre o ideal da universalidade e a realidade orçamentária; a distributividade dá o critério de justiça para a escolha. (A) Inverte: o destinatário primeiro é justamente o legislador. (C) É o oposto da seletividade. (D) Confunde com a irredutibilidade (inciso IV). (E) Gravíssima: nenhuma finalidade social afasta a exigência do art. 195, § 5º (precedência da fonte de custeio total).",
-      "fundamento": "CF/1988, art. 194, parágrafo único, III.",
-      "dificuldade": "media",
-      "tags": [
-        "seletividade",
-        "distributividade",
-        "objetivos"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0060",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Sobre o princípio da irredutibilidade do valor dos benefícios, assinale a afirmativa correta.",
-      "alternativas": [
-        "O art. 194, parágrafo único, IV, da CRFB/88 assegura expressamente a irredutibilidade do valor real dos benefícios, vedando reajuste inferior à inflação acumulada.",
-        "O princípio veda a redução do valor nominal do benefício já concedido, cabendo à lei definir os critérios de reajustamento destinados a preservar o valor real dos benefícios previdenciários.",
-        "O princípio autoriza o beneficiário a exigir judicialmente o índice de reajuste que melhor recomponha seu poder de compra.",
-        "O princípio é violado pela incidência de imposto de renda sobre os proventos de aposentadoria.",
-        "O princípio garante a vinculação permanente dos benefícios ao número de salários mínimos existente na data da concessão."
-      ],
-      "correta": 1,
-      "comentario": "Combinação correta do art. 194, parágrafo único, IV (valor nominal, para toda a seguridade) com o art. 201, § 4º (valor real dos benefícios previdenciários, \"conforme critérios definidos em lei\"). (A) O texto do inciso IV não contém a palavra \"real\" — esse é o erro mais clássico do tópico. (C) O índice é definido por lei; o Judiciário não atua como legislador positivo para escolher outro. (D) Tributação não é redução de benefício. (E) O STF afastou a tese da vinculação ao número de salários mínimos da data da concessão (a chamada \"equivalência salarial\" só vigeu em período de transição, por disposição expressa do ADCT).",
-      "fundamento": "CF/1988, arts. 194, parágrafo único, IV, e 201, §4º.",
-      "dificuldade": "media",
-      "tags": [
-        "irredutibilidade",
-        "valor-nominal",
-        "valor-real"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0061",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Lei federal hipotética determina que todos os benefícios previdenciários em manutenção sofram redução de 8% em seu valor mensal, a fim de reequilibrar as contas da seguridade social, e, no mesmo ato, fixa o reajuste anual dos benefícios por índice inferior à inflação do período. À luz da Constituição Federal,",
-      "alternativas": [
-        "ambas as medidas são inconstitucionais, por violação à irredutibilidade do valor dos benefícios.",
-        "ambas as medidas são constitucionais, pois o equilíbrio financeiro e atuarial é critério constitucional expresso.",
-        "a redução de 8% é inconstitucional, por violar a irredutibilidade do valor dos benefícios, enquanto a fixação de índice de reajuste é matéria reservada à lei, nos termos do art. 201, § 4º.",
-        "a redução de 8% é constitucional se precedida de prévia e justa indenização aos beneficiários.",
-        "somente a fixação de índice inferior à inflação é inconstitucional, pois a redução nominal é admitida em situação de déficit."
-      ],
-      "correta": 2,
-      "comentario": "A redução nominal de benefício em manutenção é exatamente o que o inciso IV proíbe — e nem o argumento do equilíbrio financeiro e atuarial (art. 201, caput) a autoriza. Por outro lado, a definição do índice de reajuste é tarefa do legislador (art. 201, § 4º), de modo que um índice legal, ainda que não recomponha integralmente a inflação, não é por si inconstitucional. (A) Erra ao condenar também a segunda medida. (B) e (E) admitem redução nominal, o que é vedado. (D) Transplanta indevidamente a lógica da desapropriação para o direito previdenciário.",
-      "fundamento": "CF/1988, arts. 194, parágrafo único, IV, e 201, caput e §4º.",
-      "dificuldade": "media",
-      "tags": [
-        "irredutibilidade",
-        "reajustamento"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0062",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "A previsão de alíquotas de contribuição ao RAT variáveis em 1%, 2% ou 3%, conforme o grau de risco da atividade preponderante da empresa, bem como a adoção de alíquotas progressivas para a contribuição do segurado empregado, concretizam o princípio da",
-      "alternativas": [
-        "diversidade da base de financiamento.",
-        "equidade na forma de participação no custeio.",
-        "seletividade e distributividade na prestação dos benefícios e serviços.",
-        "universalidade da cobertura e do atendimento.",
-        "precedência da fonte de custeio."
-      ],
-      "correta": 1,
-      "comentario": "Graduar quanto cada um paga conforme risco e capacidade econômica é equidade na forma de participação no custeio (art. 194, parágrafo único, V). (A) Pegadinha principal: diversidade da base trata de pluralidade de fontes (folha, receita, lucro, importação, bens e serviços, concursos de prognósticos), e não da graduação da alíquota. Macete: diversidade = quantas fontes existem; equidade = quanto cada um paga. (C) Atua na prestação, não no custeio. (E) É o art. 195, § 5º, e trata de criação de benefícios.",
-      "fundamento": "CF/1988, arts. 194, parágrafo único, V, e 195, II e §9º.",
-      "dificuldade": "facil",
-      "tags": [
-        "equidade-no-custeio",
-        "rat",
-        "aliquotas-progressivas"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0063",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Nos termos do art. 195, § 9º, da CRFB/88, as contribuições sociais do empregador, da empresa e da entidade a ela equiparada",
-      "alternativas": [
-        "poderão ter alíquotas diferenciadas apenas em razão do porte da empresa, vedada qualquer outra diferenciação.",
-        "poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo autorizadas bases de cálculo diferenciadas apenas no caso da receita ou faturamento e do lucro.",
-        "poderão ter alíquotas e bases de cálculo diferenciadas em todas as hipóteses de incidência, inclusive quanto à folha de salários.",
-        "deverão ter alíquota única e uniforme, por força do princípio da equidade na forma de participação no custeio.",
-        "somente poderão ser diferenciadas mediante lei complementar."
-      ],
-      "correta": 1,
-      "comentario": "Reprodução do art. 195, § 9º, com a redação da EC nº 103/2019: alíquotas diferenciadas pelos quatro critérios; bases de cálculo diferenciadas apenas nas alíneas \"b\" (receita ou faturamento) e \"c\" (lucro) do inciso I. (A) Restringe indevidamente a um único critério. (C) É a inversão clássica: não se admite base diferenciada quanto à folha de salários. (D) Confunde equidade com igualdade aritmética — é justamente o contrário. (E) As contribuições do art. 195, I a V, são instituídas por lei ordinária; a lei complementar é exigida para a competência residual do § 4º (e, na forma do § 11, para remissão e anistia de certas contribuições).",
-      "fundamento": "CF/1988, art. 195, §9º (redação da EC 103/2019).",
-      "dificuldade": "dificil",
-      "tags": [
-        "equidade-no-custeio",
-        "aliquotas-diferenciadas",
-        "ec-103"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0064",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Assinale a opção que apresenta corretamente a diferença entre os princípios da equidade na forma de participação no custeio e da diversidade da base de financiamento.",
-      "alternativas": [
-        "O primeiro impõe pluralidade de fontes de receita; o segundo impõe graduação conforme a capacidade contributiva.",
-        "O primeiro determina a graduação da participação conforme a capacidade econômica e o risco da atividade; o segundo impõe a pluralidade de fontes e de sujeitos responsáveis pelo financiamento.",
-        "Ambos se dirigem exclusivamente aos segurados, não alcançando as empresas.",
-        "O primeiro se aplica somente à saúde; o segundo somente à previdência social.",
-        "Ambos foram revogados pela Emenda Constitucional nº 132/2023."
-      ],
-      "correta": 1,
-      "comentario": "Equidade = quanto cada um paga (graduação). Diversidade = de onde vem o dinheiro (pluralidade de fontes e de sujeitos). (A) Troca as definições. (C) Alcançam todos os contribuintes, inclusive empresas e importadores. (D) Os princípios são objetivos de toda a seguridade. (E) A EC nº 132/2023 alterou o art. 195 (incluindo o inciso V e, a partir de 2027, revogando o inciso I, \"b\", e o inciso IV), mas não revogou os objetivos do art. 194.",
-      "fundamento": "CF/1988, art. 194, parágrafo único, V e VI.",
-      "dificuldade": "media",
-      "tags": [
-        "equidade-no-custeio",
-        "diversidade-da-base"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0065",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Considerando a redação atual do art. 195 da CRFB/88, assinale a afirmativa correta.",
-      "alternativas": [
-        "A seguridade social é financiada exclusivamente pelas contribuições sociais das empresas e dos trabalhadores, sendo vedado o aporte de recursos orçamentários dos entes federativos.",
-        "A seguridade social será financiada por toda a sociedade, de forma direta e indireta, mediante recursos dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios e das contribuições sociais discriminadas no dispositivo.",
-        "As contribuições sociais incidem sobre a folha de salários, a receita ou o faturamento e o lucro, não havendo previsão constitucional de contribuição sobre bens e serviços.",
-        "Incide contribuição previdenciária sobre as aposentadorias e pensões concedidas pelo Regime Geral de Previdência Social, por força do princípio da solidariedade.",
-        "A receita de concursos de prognósticos não integra as fontes de financiamento da seguridade social."
-      ],
-      "correta": 1,
-      "comentario": "É o caput do art. 195, que evidencia tanto a solidariedade (\"toda a sociedade\") quanto a diversidade da base (orçamentos dos quatro entes + contribuições). (A) Exclui os orçamentos públicos, que estão expressos no caput. (C) Desatualizada: a EC nº 132/2023 incluiu o inciso V (bens e serviços). (D) Erro clássico: o art. 195, II, parte final, diz expressamente que não incide contribuição sobre aposentadoria e pensão do RGPS. (Cuidado: no RPPS, a contribuição de inativos é admitida sobre o valor que exceder o teto do RGPS — art. 40, § 18, e ADI 3.105 do STF.) (E) Contraria o inciso III.",
-      "fundamento": "CF/1988, art. 195, caput e incisos I a V (EC 132/2023).",
-      "dificuldade": "media",
-      "tags": [
-        "custeio",
-        "art-195",
-        "ec-132",
-        "cbs"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0066",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "A Emenda Constitucional nº 103/2019 deu nova redação ao art. 194, parágrafo único, VI, da CRFB/88. Segundo o dispositivo, a diversidade da base de financiamento deve observar",
-      "alternativas": [
-        "a identificação, em rubricas contábeis específicas para cada área, das receitas e despesas vinculadas a ações de saúde, previdência e assistência social, preservado o caráter contributivo da previdência social.",
-        "a unificação contábil das receitas e despesas das três áreas, de modo a permitir a livre alocação dos recursos.",
-        "a vinculação integral das contribuições sociais ao pagamento de benefícios do Regime Geral de Previdência Social, vedada qualquer outra destinação.",
-        "a transferência obrigatória de 30% das receitas de contribuições sociais aos Estados e Municípios.",
-        "a instituição de fonte única de financiamento, com vistas à simplificação do sistema."
-      ],
-      "correta": 0,
-      "comentario": "Texto literal do inciso VI após a EC nº 103/2019. A finalidade é dar transparência contábil e impedir que o caráter contributivo da previdência seja diluído no financiamento das áreas não contributivas. (B) É o oposto do que a Emenda quis. (C) Confunde com o art. 167, XI, que tem alcance mais restrito (veda usar as contribuições do art. 195, I, \"a\", e II para despesas distintas do pagamento de benefícios do RGPS). (D) Inventa repartição que não existe nessas contribuições. (E) Nega a própria diversidade.",
-      "fundamento": "CF/1988, art. 194, parágrafo único, VI (redação da EC 103/2019).",
-      "dificuldade": "dificil",
-      "tags": [
-        "diversidade-da-base",
-        "ec-103",
-        "segregacao-contabil"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0067",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Segundo o art. 194, parágrafo único, VII, da CRFB/88, a administração da seguridade social deve ter caráter democrático e descentralizado, mediante gestão quadripartite, com a participação, nos órgãos colegiados, dos",
-      "alternativas": [
-        "trabalhadores, dos empregadores, dos sindicatos e do Governo.",
-        "trabalhadores, dos empregadores, dos aposentados e do Governo.",
-        "trabalhadores, dos empregadores e do Governo, apenas.",
-        "trabalhadores, dos aposentados, das entidades beneficentes de assistência social e do Ministério Público.",
-        "empregadores, dos aposentados, dos pensionistas e dos Municípios."
-      ],
-      "correta": 1,
-      "comentario": "Texto literal. Os quatro são: trabalhadores, empregadores, aposentados e Governo. (A) Troca \"aposentados\" por \"sindicatos\" — os trabalhadores já são representados por suas entidades, mas o inciso não fala em sindicatos. (C) É o modelo tripartite, não adotado pela CF/88. (D) e (E) inserem atores que não constam do dispositivo. Observação importante: o inciso diz \"aposentados\"; a composição do CNPS, por lei (art. 3º da Lei nº 8.213/1991), fala em \"aposentados e pensionistas\" — mas, se a pergunta é sobre o texto constitucional, a resposta é \"aposentados\".",
-      "fundamento": "CF/1988, art. 194, parágrafo único, VII.",
-      "dificuldade": "facil",
-      "tags": [
-        "gestao-quadripartite",
-        "caracter-democratico"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0068",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Sobre o caráter democrático e descentralizado da administração da seguridade social, assinale a afirmativa correta.",
-      "alternativas": [
-        "A descentralização a que se refere o dispositivo é vedada na área da saúde, cuja direção deve ser única e federal.",
-        "O caráter democrático se esgota na realização de consultas públicas facultativas, sem assento permanente da sociedade em órgãos colegiados.",
-        "A gestão quadripartite concretiza-se em órgãos colegiados como o Conselho Nacional de Previdência Social, integrado por representantes do Governo, dos trabalhadores em atividade, dos empregadores e dos aposentados e pensionistas.",
-        "A participação da comunidade na área da saúde é incompatível com o princípio da descentralização.",
-        "A gestão quadripartite aplica-se apenas à assistência social, por envolver recursos não contributivos."
-      ],
-      "correta": 2,
-      "comentario": "O CNPS é o exemplo típico: 6 representantes do Governo Federal e 9 da sociedade civil (3 aposentados e pensionistas, 3 trabalhadores em atividade e 3 empregadores). (A) Inverte o art. 198, I: a diretriz é descentralização, com direção única em cada esfera de governo — ou seja, há direção única em cada ente, não direção única federal para todo o país. (B) O caráter democrático é estrutural e se concretiza em assento permanente nos colegiados. (D) Ao contrário: participação da comunidade (art. 198, III) e descentralização (art. 198, I) são diretrizes que convivem. (E) O inciso VII vale para toda a seguridade.",
-      "fundamento": "CF/1988, arts. 194, parágrafo único, VII, e 198, I e III; Lei nº 8.213/1991, art. 3º.",
-      "dificuldade": "media",
-      "tags": [
-        "gestao-quadripartite",
-        "cnps",
-        "descentralizacao"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0069",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Lei ordinária federal publicada em 12 de abril de determinado ano majora a alíquota de contribuição social destinada ao financiamento da seguridade social. A exigência da nova alíquota",
-      "alternativas": [
-        "poderá ocorrer imediatamente, pois as contribuições sociais não se submetem a qualquer regra de anterioridade.",
-        "somente poderá ocorrer a partir de 1º de janeiro do exercício seguinte, por força da anterioridade anual.",
-        "somente poderá ocorrer após decorridos noventa dias da publicação da lei, não se aplicando a anterioridade do exercício financeiro seguinte.",
-        "somente poderá ocorrer após decorridos noventa dias da publicação da lei e, cumulativamente, a partir do exercício financeiro seguinte.",
-        "dependerá de lei complementar, sendo a lei ordinária inconstitucional."
-      ],
-      "correta": 2,
-      "comentario": "Art. 195, § 6º: noventena, com exclusão expressa do art. 150, III, \"b\" (anterioridade anual). Logo, a cobrança pode se dar por volta de 11 de julho do mesmo ano. (A) Esquece a noventena. (B) e (D) aplicam a anterioridade anual, expressamente afastada. (E) As contribuições do art. 195, I a IV, são criadas e majoradas por lei ordinária; a lei complementar é exigida para as fontes residuais do § 4º (e, nos termos do § 11, para remissão e anistia de certas contribuições), bem como para a contribuição do inciso V.",
-      "fundamento": "CF/1988, art. 195, §6º.",
-      "dificuldade": "facil",
-      "tags": [
-        "noventena",
-        "anterioridade",
-        "custeio"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0070",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "A respeito do princípio da precedência da fonte de custeio, previsto no art. 195, § 5º, da CRFB/88, assinale a afirmativa correta.",
-      "alternativas": [
-        "Nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total.",
-        "A exigência de fonte de custeio aplica-se apenas à criação de novos benefícios, não à sua majoração ou extensão.",
-        "A fonte de custeio pode ser parcial, bastando que cubra metade do impacto financeiro estimado.",
-        "A exigência não se aplica aos benefícios de natureza assistencial, por serem custeados independentemente de contribuição.",
-        "A regra foi revogada pela Emenda Constitucional nº 103/2019, que passou a exigir apenas estudo atuarial prévio."
-      ],
-      "correta": 0,
-      "comentario": "Transcrição literal do § 5º. (B) Os três verbos estão no texto: criar, majorar e estender. (C) A Constituição exige fonte total. (D) A regra fala em \"benefício ou serviço da seguridade social\", abrangendo as três áreas — assistência inclusive; o fato de o beneficiário não contribuir não significa que a despesa não precise de fonte. (E) O § 5º continua em vigor com a redação original de 1988.",
-      "fundamento": "CF/1988, art. 195, §5º.",
-      "dificuldade": "facil",
-      "tags": [
-        "contrapartida",
-        "fonte-de-custeio"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0071",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Sobre o art. 195, § 7º, da CRFB/88, que trata das entidades beneficentes de assistência social, assinale a afirmativa correta.",
-      "alternativas": [
-        "Trata-se de isenção em sentido técnico, concedida por lei ordinária federal, podendo ser revogada a qualquer tempo pelo ente tributante.",
-        "Trata-se de imunidade tributária, apesar da literalidade do texto constitucional, exigindo-se lei complementar para a definição das contrapartidas e do modo beneficente de atuação, conforme entendimento do Supremo Tribunal Federal.",
-        "A desoneração alcança apenas as contribuições incidentes sobre o lucro, permanecendo exigível a contribuição sobre a folha de salários.",
-        "A entidade imune fica dispensada de reter e recolher as contribuições devidas pelos segurados a seu serviço, bem como de cumprir obrigações acessórias.",
-        "A imunidade independe do atendimento a quaisquer requisitos, bastando a ausência de finalidade lucrativa."
-      ],
-      "correta": 1,
-      "comentario": "É imunidade (limitação constitucional ao poder de tributar), e o STF, no RE 566.622 (Tema 32), fixou que a lei complementar é a via adequada para disciplinar o modo beneficente de atuação e as contrapartidas — hoje, a LC nº 187/2021 — podendo a lei ordinária tratar de constituição e funcionamento. (A) Se fosse isenção, poderia ser revogada por lei; por ser imunidade, não. (C) Inverte: a imunidade alcança as contribuições para a seguridade social, inclusive a patronal sobre a folha. (D) Erro muito cobrado: a imunidade atinge a entidade como contribuinte, não como responsável tributário; ela continua obrigada a descontar e recolher a contribuição dos segurados e a cumprir obrigações acessórias. (E) O próprio § 7º condiciona ao atendimento das exigências estabelecidas em lei.",
-      "fundamento": "CF/1988, art. 195, §7º; LC nº 187/2021; STF, RE 566.622 (Tema 32).",
-      "dificuldade": "dificil",
-      "tags": [
-        "imunidade",
-        "entidades-beneficentes",
-        "lc-187"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0072",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "A União pretende instituir nova contribuição social destinada à expansão da seguridade social, não prevista expressamente nos incisos do art. 195 da CRFB/88. Para tanto, deverá observar que a exação",
-      "alternativas": [
-        "poderá ser criada por lei ordinária, desde que não cumulativa.",
-        "deverá ser instituída por lei complementar, ser não cumulativa e não ter fato gerador ou base de cálculo próprios das contribuições já discriminadas na Constituição.",
-        "deverá ser instituída por lei complementar, admitindo-se a cumulatividade e a identidade de base de cálculo com contribuições existentes.",
-        "é vedada, pois o rol de fontes de custeio da seguridade social é taxativo.",
-        "poderá ser criada por medida provisória, dada a relevância e a urgência do financiamento da seguridade social."
-      ],
-      "correta": 1,
-      "comentario": "Art. 195, § 4º, com remissão ao art. 154, I: lei complementar, não cumulatividade e fato gerador/base de cálculo distintos dos já utilizados. (A) Esquece a lei complementar. (C) Dispensa requisitos expressos. (D) O rol não é taxativo — é exatamente isso que o § 4º permite superar. (E) Medida provisória não trata de matéria reservada a lei complementar (art. 62, § 1º, III).",
-      "fundamento": "CF/1988, arts. 195, §4º, e 154, I.",
-      "dificuldade": "media",
-      "tags": [
-        "competencia-residual",
-        "lei-complementar",
-        "custeio"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0073",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Assinale a afirmativa que está de acordo com as disposições do art. 195 da CRFB/88.",
-      "alternativas": [
-        "A pessoa jurídica em débito com o sistema da seguridade social poderá contratar com o Poder Público, vedado apenas o recebimento de incentivos fiscais.",
-        "As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social integrarão o orçamento da União.",
-        "São vedados a moratória e o parcelamento em prazo superior a sessenta meses e, na forma de lei complementar, a remissão e a anistia das contribuições sociais incidentes sobre a folha de salários e das contribuições dos trabalhadores.",
-        "A proposta de orçamento da seguridade social será elaborada separadamente por cada área, vedada a elaboração integrada.",
-        "O segurado especial contribui mediante alíquota incidente sobre o salário mínimo vigente, independentemente da comercialização de sua produção."
-      ],
-      "correta": 2,
-      "comentario": "É o art. 195, § 11, incluído pela EC nº 103/2019 — dispositivo novo e, por isso, muito visado em provas recentes. (A) Contraria o § 3º: a vedação abrange contratar com o Poder Público e receber benefícios ou incentivos fiscais ou creditícios. (B) O § 1º diz o oposto: constarão dos respectivos orçamentos, não integrando o da União. (D) O § 2º exige elaboração integrada, assegurada a cada área a gestão de seus recursos. (E) O § 8º prevê alíquota sobre o resultado da comercialização da produção.",
-      "fundamento": "CF/1988, art. 195, §§1º, 2º, 3º, 8º e 11.",
-      "dificuldade": "dificil",
-      "tags": [
-        "art-195",
-        "ec-103",
-        "moratoria-parcelamento"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0074",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Sobre o orçamento da seguridade social, assinale a afirmativa correta.",
-      "alternativas": [
-        "Integra o orçamento fiscal da União, não havendo previsão constitucional de orçamento próprio para a seguridade social.",
-        "É um dos orçamentos que compõem a lei orçamentária anual, abrangendo todas as entidades e órgãos vinculados à seguridade social, da administração direta ou indireta, bem como os fundos e fundações instituídos e mantidos pelo Poder Público.",
-        "É aprovado por lei complementar específica, distinta da lei orçamentária anual.",
-        "Compreende apenas as despesas com benefícios do Regime Geral de Previdência Social.",
-        "É elaborado exclusivamente pelo órgão responsável pela previdência social, a quem cabe distribuir os recursos às demais áreas."
-      ],
-      "correta": 1,
-      "comentario": "Art. 165, § 5º, III, da CF. (A) e (C) negam a estrutura do art. 165, § 5º: a LOA é uma só e contém três orçamentos, inclusive o da seguridade social. (D) O orçamento da seguridade abrange as três áreas. (E) O art. 195, § 2º, determina elaboração integrada pelos órgãos das três áreas, assegurada a cada área a gestão de seus recursos.",
-      "fundamento": "CF/1988, arts. 165, §5º, III, e 195, §2º.",
-      "dificuldade": "media",
-      "tags": [
-        "orcamento-da-seguridade",
-        "art-165"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0075",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Nos termos do art. 167, XI, da CRFB/88, os recursos provenientes das contribuições sociais do empregador incidentes sobre a folha de salários e das contribuições dos trabalhadores",
-      "alternativas": [
-        "podem ser livremente utilizados em qualquer despesa da seguridade social, inclusive em ações de saúde e assistência social.",
-        "somente podem ser utilizados para a realização do pagamento dos benefícios do Regime Geral de Previdência Social.",
-        "devem ser integralmente transferidos aos Estados e Municípios para o custeio do SUS.",
-        "podem ser utilizados para despesas de custeio da administração pública federal, desde que previstas na lei orçamentária anual.",
-        "estão integralmente sujeitos à desvinculação de receitas da União prevista no art. 76 do ADCT."
-      ],
-      "correta": 1,
-      "comentario": "O art. 167, XI, veda a utilização dessas duas contribuições para despesas distintas do pagamento dos benefícios do RGPS — é a blindagem do dinheiro previdenciário. (A) e (D) ignoram a vedação. (C) Inventa transferência obrigatória. (E) Falsa e importante: o § 4º do art. 76 do ADCT (EC nº 103/2019) excluiu justamente essas contribuições da DRU.",
-      "fundamento": "CF/1988, art. 167, XI; ADCT, art. 76, §4º.",
-      "dificuldade": "dificil",
-      "tags": [
-        "vinculacao-de-receitas",
-        "art-167",
-        "dru"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0076",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Sobre as diretrizes constitucionais do Sistema Único de Saúde, assinale a afirmativa correta.",
-      "alternativas": [
-        "Descentralização, com direção única em cada esfera de governo; atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais; e participação da comunidade.",
-        "Centralização administrativa na União; atendimento exclusivamente curativo; e participação facultativa da comunidade.",
-        "Descentralização, com direção colegiada compartilhada entre os três entes; atendimento integral; e gestão quadripartite obrigatória.",
-        "Universalidade do custeio; seletividade do atendimento; e participação da comunidade.",
-        "Direção única federal; prioridade das atividades assistenciais; e vedação à participação de entidades privadas."
-      ],
-      "correta": 0,
-      "comentario": "Reprodução do art. 198, I a III. (B) e (E) invertem praticamente tudo. (C) A direção é única em cada esfera, não colegiada; e a gestão quadripartite é exigência do art. 194, parágrafo único, VII, para os órgãos colegiados da seguridade, não uma das três diretrizes do art. 198. (D) Mistura princípios do art. 194 com as diretrizes do SUS.",
-      "fundamento": "CF/1988, art. 198, I a III.",
-      "dificuldade": "facil",
-      "tags": [
-        "sus",
-        "diretrizes",
-        "saude"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0077",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "A respeito da participação da iniciativa privada na saúde, assinale a afirmativa correta.",
-      "alternativas": [
-        "A assistência à saúde é atividade exclusiva do Estado, vedada a atuação da iniciativa privada.",
-        "A assistência à saúde é livre à iniciativa privada, que poderá participar de forma complementar do SUS, mediante contrato de direito público ou convênio, com preferência para as entidades filantrópicas e as sem fins lucrativos.",
-        "As instituições privadas participam do SUS em caráter principal, cabendo ao Poder Público atuação meramente subsidiária.",
-        "É permitida a destinação de recursos públicos, a título de subvenção, às instituições privadas com fins lucrativos que atuem na área da saúde.",
-        "A participação de capitais estrangeiros na assistência à saúde no País é plenamente livre, sem necessidade de previsão legal."
-      ],
-      "correta": 1,
-      "comentario": "Art. 199, caput e § 1º. (A) Contraria o caput. (C) Inverte: a participação privada é complementar. (D) Viola o § 2º (vedação de auxílios e subvenções a entidades com fins lucrativos). (E) O art. 199, § 3º, veda a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, salvo nos casos previstos em lei.",
-      "fundamento": "CF/1988, art. 199, caput e §§1º a 3º.",
-      "dificuldade": "media",
-      "tags": [
-        "saude",
-        "iniciativa-privada",
-        "sus"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0078",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "De acordo com o art. 201, caput, da CRFB/88, a previdência social será organizada sob a forma do Regime Geral de Previdência Social, de caráter",
-      "alternativas": [
-        "contributivo e de filiação facultativa, observados critérios que preservem o equilíbrio financeiro e atuarial.",
-        "contributivo e de filiação obrigatória, observados critérios que preservem o equilíbrio financeiro e atuarial.",
-        "não contributivo e de filiação obrigatória, observado o princípio da universalidade do atendimento.",
-        "contributivo e de filiação obrigatória, sendo vedada a adoção de critérios de equilíbrio financeiro e atuarial.",
-        "solidário e de filiação facultativa, observada a seletividade na prestação dos benefícios."
-      ],
-      "correta": 1,
-      "comentario": "Texto literal. Decore o trio: contributivo + filiação obrigatória + equilíbrio financeiro e atuarial. (A) e (E) trocam \"obrigatória\" por \"facultativa\" — facultativo é o regime complementar (art. 202). (C) Nega o caráter contributivo (que é da previdência) e mistura com a assistência social. (D) Inverte a exigência de equilíbrio, que é expressa.",
-      "fundamento": "CF/1988, art. 201, caput (redação da EC 103/2019).",
-      "dificuldade": "facil",
-      "tags": [
-        "rgps",
-        "contributivo",
-        "filiacao-obrigatoria",
-        "equilibrio"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0079",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Projeto de lei ordinária pretende instituir aposentadoria com idade reduzida para a categoria profissional dos vigilantes, independentemente de comprovação de exposição a agentes nocivos. À luz do art. 201, § 1º, da CRFB/88, com a redação da EC nº 103/2019, o projeto é",
-      "alternativas": [
-        "constitucional, pois a lei ordinária é o instrumento adequado para disciplinar requisitos diferenciados de aposentadoria.",
-        "constitucional, por concretizar o princípio da seletividade e distributividade.",
-        "inconstitucional, pois a adoção de requisitos diferenciados depende de lei complementar e, no caso de atividades de risco, exige efetiva exposição a agentes nocivos, vedada a caracterização por categoria profissional.",
-        "inconstitucional, pois é absolutamente vedada a previsão de requisitos diferenciados de aposentadoria, sem qualquer exceção.",
-        "constitucional, desde que a categoria comprove, em acordo coletivo, a periculosidade da atividade."
-      ],
-      "correta": 2,
-      "comentario": "O § 1º veda requisitos diferenciados como regra; as exceções exigem lei complementar e alcançam apenas pessoas com deficiência e segurados com efetiva exposição a agentes nocivos, sendo expressamente vedada a caracterização por categoria profissional ou ocupação. (A) Erra o instrumento normativo. (B) A seletividade não autoriza violar o § 1º. (D) Exagera: existem exceções expressas. (E) Acordo coletivo não cria regra previdenciária.",
-      "fundamento": "CF/1988, art. 201, §1º (redação da EC 103/2019).",
-      "dificuldade": "dificil",
-      "tags": [
-        "aposentadoria-especial",
-        "ec-103",
-        "lei-complementar"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0080",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Sobre o regime de previdência complementar previsto no art. 202 da CRFB/88, assinale a afirmativa correta.",
-      "alternativas": [
-        "É de caráter obrigatório para os segurados cuja remuneração supere o teto do Regime Geral de Previdência Social.",
-        "É de caráter complementar, organizado de forma autônoma em relação ao Regime Geral de Previdência Social, facultativo e baseado na constituição de reservas que garantam o benefício contratado.",
-        "Integra o Regime Geral de Previdência Social, sendo por ele custeado.",
-        "É regulado por lei ordinária federal e administrado exclusivamente pelo INSS.",
-        "Adota o regime de repartição simples, tal como o Regime Geral de Previdência Social."
-      ],
-      "correta": 1,
-      "comentario": "Art. 202, caput. Note as quatro características: complementar, autônomo, facultativo e de capitalização (constituição de reservas). (A) Nunca é obrigatório. (C) É autônomo em relação ao RGPS. (D) É regulado por lei complementar (LC nº 108/2001 e LC nº 109/2001) e administrado por entidades abertas e fechadas de previdência complementar, não pelo INSS. (E) O complementar é de capitalização; a repartição simples (solidária) é a lógica do RGPS.",
-      "fundamento": "CF/1988, art. 202, caput; LC nº 108/2001 e LC nº 109/2001.",
-      "dificuldade": "media",
-      "tags": [
-        "previdencia-complementar",
-        "capitalizacao",
-        "facultativo"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0081",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Nos termos do art. 203 da CRFB/88, a assistência social",
-      "alternativas": [
-        "será prestada aos segurados e seus dependentes, mediante contribuição mensal reduzida.",
-        "será prestada a quem dela necessitar, independentemente de contribuição à seguridade social.",
-        "será prestada a todos, independentemente de qualquer requisito, em razão do princípio da universalidade do atendimento.",
-        "será prestada mediante contribuição facultativa, observado o equilíbrio financeiro e atuarial.",
-        "tem natureza previdenciária, sujeitando-se à carência mínima de doze contribuições mensais."
-      ],
-      "correta": 1,
-      "comentario": "Literal. (A), (D) e (E) inserem exigência de contribuição e requisitos previdenciários (carência, equilíbrio atuarial) que não existem na assistência. (C) É a pegadinha mais sutil: a assistência não é para todos indistintamente — é para quem dela necessitar. O requisito é a necessidade comprovada.",
-      "fundamento": "CF/1988, art. 203, caput.",
-      "dificuldade": "facil",
-      "tags": [
-        "assistencia-social",
-        "nao-contributividade"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0082",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "São diretrizes constitucionais da organização das ações governamentais na área da assistência social:",
-      "alternativas": [
-        "centralização normativa e executiva na esfera federal e participação facultativa da população.",
-        "descentralização político-administrativa, cabendo a coordenação e as normas gerais à esfera federal e a coordenação e a execução dos programas às esferas estadual e municipal, e participação da população, por meio de organizações representativas, na formulação das políticas e no controle das ações em todos os níveis.",
-        "gestão quadripartite obrigatória e vedação à participação de entidades beneficentes na execução dos programas.",
-        "universalidade do atendimento e caráter contributivo, com filiação obrigatória.",
-        "custeio exclusivo por recursos do Tesouro Nacional, vedada a utilização de recursos do orçamento da seguridade social."
-      ],
-      "correta": 1,
-      "comentario": "Art. 204, I e II. (A) Inverte a descentralização e torna facultativa a participação popular. (C) O art. 204, I, admite expressamente a execução por entidades beneficentes e de assistência social. (D) Atribui à assistência características da previdência. (E) O caput do art. 204 diz exatamente o contrário: as ações são realizadas com recursos do orçamento da seguridade social previstos no art. 195, além de outras fontes.",
-      "fundamento": "CF/1988, art. 204, caput, I e II.",
-      "dificuldade": "media",
-      "tags": [
-        "assistencia-social",
-        "descentralizacao",
-        "participacao-popular"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0083",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "João, 40 anos, pessoa com deficiência, sem meios de prover à própria manutenção e cuja família vive em situação de extrema pobreza, requer benefício junto ao INSS. Nunca contribuiu para o RGPS. Sobre o caso, assinale a afirmativa correta.",
-      "alternativas": [
-        "Nada lhe é devido, pois não preenche o requisito do caráter contributivo da seguridade social.",
-        "É devida aposentadoria por incapacidade permanente, custeada pelo orçamento da seguridade social.",
-        "É devido benefício assistencial de um salário mínimo mensal, nos termos do art. 203, V, da CRFB/88, independentemente de contribuição.",
-        "É devido benefício assistencial em valor proporcional ao grau de deficiência, podendo ser inferior ao salário mínimo.",
-        "É devido benefício assistencial apenas se João tiver idade igual ou superior a 65 anos."
-      ],
-      "correta": 2,
-      "comentario": "O art. 203, V, garante um salário mínimo mensal à pessoa com deficiência ou ao idoso que comprovem não possuir meios de prover à própria manutenção nem de tê-la provida pela família. (A) Confunde previdência com assistência. (B) Aposentadoria é benefício previdenciário e exige qualidade de segurado. (D) O valor é de um salário mínimo, sem graduação. (E) O requisito de idade (65 anos) é alternativo e se aplica ao idoso; para a pessoa com deficiência não há idade mínima. O BPC é operacionalizado pelo INSS, mas sua natureza é assistencial — o fato de ser pago pelo INSS não o torna previdenciário.",
-      "fundamento": "CF/1988, art. 203, V; Lei nº 8.742/1993.",
-      "dificuldade": "facil",
-      "tags": [
-        "bpc",
-        "assistencia-social",
-        "deficiencia"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0084",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Relacionando as áreas da seguridade social às suas características constitucionais, assinale a afirmativa correta.",
-      "alternativas": [
-        "A saúde exige prévia contribuição; a previdência é universal e gratuita; a assistência é contributiva.",
-        "A saúde é direito de todos e dever do Estado; a previdência tem caráter contributivo e filiação obrigatória; a assistência é prestada a quem dela necessitar, independentemente de contribuição.",
-        "As três áreas são contributivas, variando apenas o valor das contribuições exigidas.",
-        "A saúde e a assistência social exigem filiação, enquanto a previdência social é de acesso universal.",
-        "A previdência social e a assistência social são prestadas independentemente de contribuição, ao contrário da saúde."
-      ],
-      "correta": 1,
-      "comentario": "É a síntese dos arts. 196, 201 e 203 — o mantra todos / quem pagou / quem precisa. As demais alternativas apenas embaralham as características. Essa é, de longe, a questão mais frequente do tópico em todas as bancas: se você souber apenas esta distinção, já garante pontos.",
-      "fundamento": "CF/1988, arts. 196, 201 e 203.",
-      "dificuldade": "facil",
-      "tags": [
-        "tripe",
-        "saude",
-        "previdencia",
-        "assistencia"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "prev-0085",
-      "topico": "7.2.3",
-      "tipo": "multipla",
-      "enunciado": "Considere as seguintes afirmativas sobre a organização e os princípios constitucionais da seguridade social:\n\nI. Compete ao Poder Público, nos termos da lei, organizar a seguridade social, observados os objetivos constitucionais.\nII. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, mediante recursos dos orçamentos dos entes federativos e das contribuições sociais.\nIII. Nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total.\nIV. As contribuições sociais destinadas à seguridade social submetem-se cumulativamente à anterioridade do exercício financeiro seguinte e ao prazo de noventa dias.\n\nEstá correto o que se afirma em:",
-      "alternativas": [
-        "I e II, apenas.",
-        "I, II e III, apenas.",
-        "II, III e IV, apenas.",
-        "I, III e IV, apenas.",
-        "I, II, III e IV."
-      ],
-      "correta": 1,
-      "comentario": "I. Correta — art. 194, parágrafo único, caput. II. Correta — art. 195, caput. III. Correta — art. 195, § 5º. IV. Incorreta — o art. 195, § 6º, afasta expressamente a anterioridade do exercício financeiro seguinte (art. 150, III, \"b\"), exigindo apenas os noventa dias. É a pegadinha que mais derruba candidato nesse tópico, porque a afirmativa parece tecnicamente sofisticada.",
-      "fundamento": "CF/1988, arts. 194, parágrafo único, 195, caput, §§5º e 6º.",
-      "dificuldade": "media",
-      "tags": [
-        "objetivos",
-        "custeio",
-        "noventena",
-        "contrapartida"
       ],
       "fonte": "inédita"
     }

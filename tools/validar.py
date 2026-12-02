@@ -36,9 +36,17 @@ def main():
 
     for materia in indice["materias"]:
         blocos = materia.get("blocos", [])
-        # códigos aceitos: o de cada tópico e o de cada bloco (questão transversal)
-        codigos_topico = [t["codigo"] for b in blocos for t in b.get("topicos", [])]
-        aceitos = set(codigos_topico) | {b["codigo"] for b in blocos}
+        # Alvo de estudo = cada tópico; um bloco sem subdivisão é alvo por si só.
+        alvos = {}
+        for b in blocos:
+            if b.get("topicos"):
+                for t in b["topicos"]:
+                    alvos[t["codigo"]] = t["nome"]
+            else:
+                alvos[b["codigo"]] = b["nome"]
+        # Códigos aceitos: todo alvo e todo bloco (questão transversal ao bloco).
+        aceitos = set(alvos) | {b["codigo"] for b in blocos}
+        codigos_topico = list(alvos)
         contagem = {c: 0 for c in codigos_topico}
 
         caminho = DADOS / materia["arquivo"]
@@ -52,9 +60,11 @@ def main():
                 erros.append(f'{materia["arquivo"]}: JSON inválido — {e}')
                 continue
             questoes = conteudo.get("questoes", [])
-            if conteudo.get("materia") != materia["id"]:
+            marca = conteudo.get("materia")
+            marca_id = marca.get("id") if isinstance(marca, dict) else marca
+            if marca_id != materia["id"]:
                 erros.append(
-                    f'{materia["arquivo"]}: campo "materia" deveria ser "{materia["id"]}".'
+                    f'{materia["arquivo"]}: campo "materia" deveria apontar para "{materia["id"]}".'
                 )
 
         for i, q in enumerate(questoes):
@@ -69,7 +79,9 @@ def main():
                 erros.append(f"{rotulo}: id duplicado (também em {vistos[qid]}).")
             elif qid:
                 vistos[qid] = materia["arquivo"]
-                if not qid.startswith(materia["id"] + "-"):
+                # Questão que mudou de matéria no edital mantém o id antigo
+                # de propósito: é por ele que o progresso no celular é guardado.
+                if not qid.startswith(materia["id"] + "-") and not q.get("materiaOrigem"):
                     avisos.append(f'{rotulo}: id não começa com "{materia["id"]}-".')
 
             tipo = q.get("tipo", "multipla")
@@ -114,18 +126,19 @@ def main():
         vazios = [c for c, v in contagem.items() if v == 0]
         cobertos = len(contagem) - len(vazios)
         print(
-            f'{materia["numero"]}. {materia["nome"]}: '
-            f"{n} questões · {cobertos}/{len(contagem)} tópicos cobertos"
+            f'{materia["numero"]}. {materia["nome"]} (Módulo {materia.get("modulo", "—")}): '
+            f"{n} questões · {cobertos}/{len(contagem)} itens cobertos"
         )
         if so_buracos and vazios and (not filtro_materia or filtro_materia == materia["numero"]):
+            nomes = {}
+            for b in materia["blocos"]:
+                if b.get("topicos"):
+                    for t in b["topicos"]:
+                        nomes[t["codigo"]] = t["nome"]
+                else:
+                    nomes[b["codigo"]] = b["nome"]
             for c in sorted(vazios, key=ordem):
-                nome = next(
-                    t["nome"]
-                    for b in materia["blocos"]
-                    for t in b["topicos"]
-                    if t["codigo"] == c
-                )
-                print(f"     {c}  {nome}")
+                print(f'     {c}  {nomes.get(c, "?")}')
 
     if avisos and not so_buracos:
         print(f"\n{len(avisos)} avisos:")

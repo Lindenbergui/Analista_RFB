@@ -9,8 +9,8 @@ Para saber o código e o nome exatos do tópico, abra `data/index.json` ou rode 
 Você é examinador da FGV elaborando questões para o cargo de **Analista-Tributário da Receita Federal do Brasil**.
 
 **Matéria:** [ex.: 5. Direito Administrativo]
-**Bloco:** [ex.: 5.2 Poderes Administrativos]
-**Tópico:** [ex.: 5.2.4 Poder de polícia]
+**Bloco:** [ex.: 2 Poderes administrativos]
+**Tópico:** [ex.: 2.4 Poder de polícia]
 **Subitens a cobrir:** [cole aqui o campo `detalhes` do tópico, se houver]
 **Quantidade:** [ex.: 15 questões]
 **Ids:** numere sequencialmente a partir de [ex.: dadm-0047]
@@ -35,7 +35,7 @@ Saída: **apenas** um array JSON válido, sem texto em volta, sem blocos de cód
 [
   {
     "id": "dadm-0047",
-    "topico": "5.2.4",
+    "topico": "2.4",
     "tipo": "multipla",
     "contexto": "",
     "enunciado": "…\n\nAssinale a opção correta.",
@@ -62,8 +62,8 @@ Saída: **apenas** um array JSON válido, sem texto em volta, sem blocos de cód
 
 ## Questões que atravessam o bloco inteiro
 
-Quando a questão compara vários tópicos de um mesmo bloco — por exemplo, uma que pede para identificar qual poder administrativo foi exercido em cada situação —, use o **código do bloco** no campo `topico` (`"5.2"` em vez de `"5.2.4"`). O app aceita isso e a questão aparece ao estudar qualquer parte do bloco.
+Quando a questão compara vários tópicos de um mesmo bloco — por exemplo, uma que pede para identificar qual poder administrativo foi exercido em cada situação —, use o **código do bloco** no campo `topico` (`"2"` em vez de `"2.4"`). O app aceita isso e a questão aparece ao estudar qualquer parte do bloco.
 
 ## Ordem sugerida de produção
 
-Comece pelo que mais cai e mais pesa: Legislação Tributária (8) e Direito Tributário (6), depois Aduaneira (9), Administrativo (5), Constitucional (4), Contabilidade (3), Previdenciário (7), Administração (1) e Fluência em Dados (2). Dentro de cada matéria, siga a ordem do edital — `tools/validar.py --buracos` mostra exatamente quais tópicos ainda estão zerados, e aceita o número da matéria para filtrar: `python3 tools/validar.py --buracos 6`.
+Comece pelo que mais cai e mais pesa: Legislação Tributária (8) e Direito Tributário (6), depois Aduaneira (9), Administrativo (2), Constitucional (1), Contabilidade (5), Previdenciário (7), Administração (3) e Fluência em Dados (4). Dentro de cada matéria, siga a ordem do edital. Lembre que **os códigos seguem a numeração do proprio edital e so sao unicos dentro da materia** — `tools/validar.py --buracos` mostra exatamente quais tópicos ainda estão zerados, e aceita o número da matéria para filtrar: `python3 tools/validar.py --buracos 6`.

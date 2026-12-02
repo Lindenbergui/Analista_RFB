@@ -1,9 +1,14 @@
 {
-  "materia": "dados",
+  "materia": {
+    "id": "dados",
+    "numero": "4",
+    "nome": "Fluência em Dados",
+    "modulo": "I"
+  },
   "questoes": [
     {
       "id": "dados-0001",
-      "topico": "2.1.1",
+      "topico": "1",
       "tipo": "multipla",
       "enunciado": "Um sistema registra, para cada atendimento, o número do protocolo, a data e o tempo de espera. Ao final do mês, um analista calcula o tempo médio de espera por unidade e conclui que uma delas precisa de reforço de equipe.\n\nConsiderando a cadeia dado–informação–conhecimento, é correto afirmar que:",
       "alternativas": [
@@ -27,7 +32,7 @@
     },
     {
       "id": "dados-0002",
-      "topico": "2.1.1",
+      "topico": "1",
       "tipo": "multipla",
       "enunciado": "Uma equipe recebeu três conjuntos de dados: uma tabela de um banco relacional, um conjunto de arquivos JSON com tags identificando os campos, e uma pasta com gravações de áudio de atendimentos.\n\nEsses conjuntos classificam-se, respectivamente, como dados:",
       "alternativas": [
@@ -50,7 +55,7 @@
     },
     {
       "id": "dados-0003",
-      "topico": "2.1.1",
+      "topico": "1",
       "tipo": "multipla",
       "enunciado": "Em um catálogo de dados, cada conjunto é acompanhado de informações sobre sua origem, a data da última atualização, o responsável pela manutenção e a descrição de cada campo.\n\nEssas informações são denominadas:",
       "alternativas": [
@@ -72,7 +77,7 @@
     },
     {
       "id": "dados-0004",
-      "topico": "2.1.2",
+      "topico": "1.1",
       "tipo": "multipla",
       "enunciado": "Em uma base de servidores, há um campo com a unidade de lotação (Norte, Sul, Sudeste) e outro com o nível de satisfação declarada (baixo, médio, alto).\n\nEsses atributos são classificados, respectivamente, como qualitativos:",
       "alternativas": [
@@ -96,7 +101,7 @@
     },
     {
       "id": "dados-0005",
-      "topico": "2.1.2",
+      "topico": "1.1",
       "tipo": "multipla",
       "enunciado": "Considere dois atributos de uma base de declarações: o número de dependentes informados e o valor total dos rendimentos tributáveis.\n\nEsses atributos são, respectivamente, quantitativos:",
       "alternativas": [
@@ -119,7 +124,7 @@
     },
     {
       "id": "dados-0006",
-      "topico": "2.1.2",
+      "topico": "1.1",
       "tipo": "multipla",
       "enunciado": "Na classificação das escalas de mensuração, a temperatura medida em graus Celsius é exemplo de escala:",
       "alternativas": [
@@ -142,7 +147,7 @@
     },
     {
       "id": "dados-0007",
-      "topico": "2.1.3",
+      "topico": "1.2",
       "tipo": "multipla",
       "enunciado": "Em uma unidade com dez servidores, nove recebem remunerações próximas a R$ 8.000 e um recebe R$ 90.000.\n\nSobre as medidas de tendência central nesse conjunto, é correto afirmar que:",
       "alternativas": [
@@ -165,7 +170,7 @@
     },
     {
       "id": "dados-0008",
-      "topico": "2.1.3",
+      "topico": "1.2",
       "tipo": "multipla",
       "enunciado": "Dois conjuntos de dados têm a mesma média, mas o primeiro apresenta desvio padrão de 2 e o segundo, de 12.\n\nÉ correto afirmar que:",
       "alternativas": [
@@ -188,7 +193,7 @@
     },
     {
       "id": "dados-0009",
-      "topico": "2.1.3",
+      "topico": "1.2",
       "tipo": "multipla",
       "enunciado": "Um analista precisa comparar a variabilidade relativa de duas variáveis expressas em unidades diferentes: o valor arrecadado por contribuinte, em reais, e o tempo de análise por processo, em dias.\n\nA medida adequada para essa comparação é:",
       "alternativas": [
@@ -210,7 +215,7 @@
     },
     {
       "id": "dados-0010",
-      "topico": "2.1.3",
+      "topico": "1.2",
       "tipo": "multipla",
       "enunciado": "Na construção de um boxplot, um analista identificou observações situadas acima do terceiro quartil somado a 1,5 vez a amplitude interquartil.\n\nEssas observações são classificadas como:",
       "alternativas": [
@@ -233,7 +238,7 @@
     },
     {
       "id": "dados-0011",
-      "topico": "2.1.3",
+      "topico": "1.2",
       "tipo": "multipla",
       "enunciado": "Em uma distribuição de valores de autuações fiscais, verificou-se que a média é superior à mediana, que por sua vez é superior à moda, com cauda alongada à direita.\n\nEssa distribuição é classificada como:",
       "alternativas": [
@@ -257,7 +262,7 @@
     },
     {
       "id": "dados-0012",
-      "topico": "2.1.3",
+      "topico": "1.2",
       "tipo": "multipla",
       "enunciado": "Ao auditar uma base cadastral, uma equipe constatou: 18% dos registros sem o campo de endereço preenchido; CPFs gravados em formatos diferentes conforme o sistema de origem; e endereços que não eram revistos havia oito anos.\n\nEsses problemas referem-se, respectivamente, às dimensões de qualidade de dados:",
       "alternativas": [
@@ -280,7 +285,7 @@
     },
     {
       "id": "dados-0013",
-      "topico": "2.1.3",
+      "topico": "1.2",
       "tipo": "multipla",
       "enunciado": "Sobre as diferenças entre métrica, indicador e KPI, assinale a afirmativa correta.",
       "alternativas": [
@@ -303,7 +308,7 @@
     },
     {
       "id": "dados-0014",
-      "topico": "2.1.4",
+      "topico": "1.3",
       "tipo": "multipla",
       "enunciado": "Uma organização adotava um fluxo em que os dados eram extraídos das fontes, transformados em um servidor intermediário e, só então, carregados no repositório analítico. Com a migração para a nuvem, passou a carregar os dados brutos diretamente no repositório e a transformá-los ali, aproveitando sua capacidade de processamento.\n\nEssa mudança corresponde à transição de:",
       "alternativas": [
@@ -326,7 +331,7 @@
     },
     {
       "id": "dados-0015",
-      "topico": "2.1.4",
+      "topico": "1.3",
       "tipo": "multipla",
       "enunciado": "Para preparar variáveis de escalas muito distintas para um algoritmo sensível à magnitude dos valores, um analista avalia duas técnicas.\n\nSobre elas, é correto afirmar que:",
       "alternativas": [
@@ -349,7 +354,7 @@
     },
     {
       "id": "dados-0016",
-      "topico": "2.1.4",
+      "topico": "1.3",
       "tipo": "multipla",
       "enunciado": "Uma base apresenta 12% de valores ausentes em uma variável numérica relevante para a análise.\n\nSobre o tratamento desses dados, é correto afirmar que:",
       "alternativas": [
@@ -372,7 +377,7 @@
     },
     {
       "id": "dados-0017",
-      "topico": "2.1.4",
+      "topico": "1.3",
       "tipo": "multipla",
       "enunciado": "Para utilizar a variável categórica \"região\" (Norte, Nordeste, Centro-Oeste, Sudeste e Sul) em um modelo que exige entradas numéricas, um analista criou cinco colunas binárias, cada uma indicando a presença ou ausência de uma região.\n\nEssa técnica é denominada:",
       "alternativas": [
@@ -395,7 +400,7 @@
     },
     {
       "id": "dados-0018",
-      "topico": "2.1.4",
+      "topico": "1.3",
       "tipo": "multipla",
       "enunciado": "Um analista converteu a variável contínua \"idade\" em faixas (até 25, de 26 a 40, de 41 a 60 e acima de 60) para facilitar a leitura de relatórios gerenciais.\n\nEssa operação é denominada:",
       "alternativas": [
@@ -418,7 +423,7 @@
     },
     {
       "id": "dados-0019",
-      "topico": "2.1.4",
+      "topico": "1.3",
       "tipo": "multipla",
       "enunciado": "Uma variável de valores monetários apresenta forte assimetria positiva, com poucos valores muito elevados concentrando a cauda da distribuição.\n\nUma transformação comumente empregada para reduzir essa assimetria e aproximar a distribuição da normalidade é:",
       "alternativas": [
@@ -440,7 +445,7 @@
     },
     {
       "id": "dados-0020",
-      "topico": "2.1.4",
+      "topico": "1.3",
       "tipo": "multipla",
       "enunciado": "Um órgão pretende divulgar uma base para pesquisa acadêmica. Em um cenário, remove definitivamente os identificadores de modo que o titular não possa ser identificado por meios técnicos razoáveis e disponíveis. Em outro, substitui os identificadores por códigos, mantendo em arquivo separado a chave que permite reverter a substituição.\n\nEsses procedimentos correspondem, respectivamente, a:",
       "alternativas": [
@@ -463,7 +468,7 @@
     },
     {
       "id": "dados-0021",
-      "topico": "2.1.4",
+      "topico": "1.3",
       "tipo": "multipla",
       "enunciado": "Diante de uma base com dezenas de variáveis fortemente correlacionadas entre si, uma equipe aplicou técnica que gera um número menor de novas variáveis não correlacionadas, capazes de reter a maior parte da variância original.\n\nEssa técnica é:",
       "alternativas": [
@@ -485,7 +490,7 @@
     },
     {
       "id": "dados-0022",
-      "topico": "2.2.1",
+      "topico": "2",
       "tipo": "multipla",
       "enunciado": "Antes de construir qualquer modelo, uma equipe examinou distribuições, calculou medidas-resumo, inspecionou valores atípicos e relações entre variáveis por meio de gráficos, sem partir de hipóteses previamente formuladas.\n\nEssa etapa é denominada:",
       "alternativas": [
@@ -508,7 +513,7 @@
     },
     {
       "id": "dados-0023",
-      "topico": "2.2.1",
+      "topico": "2",
       "tipo": "multipla",
       "enunciado": "Um estudo identificou forte associação estatística entre o número de autuações emitidas por determinada unidade e o volume de arrecadação do período.\n\nSobre essa constatação, é correto afirmar que:",
       "alternativas": [
@@ -531,7 +536,7 @@
     },
     {
       "id": "dados-0024",
-      "topico": "2.2.1",
+      "topico": "2",
       "tipo": "multipla",
       "enunciado": "O coeficiente de correlação linear de Pearson calculado entre duas variáveis quantitativas resultou em valor próximo de zero.\n\nSobre esse resultado, é correto afirmar que:",
       "alternativas": [
@@ -554,7 +559,7 @@
     },
     {
       "id": "dados-0025",
-      "topico": "2.2.1",
+      "topico": "2",
       "tipo": "multipla",
       "enunciado": "Uma pesquisa sobre satisfação com o atendimento foi respondida espontaneamente por usuários que acessaram um formulário disponível no portal do órgão. A equipe pretende generalizar os resultados para todos os usuários do serviço.\n\nO principal problema dessa generalização é:",
       "alternativas": [
@@ -577,7 +582,7 @@
     },
     {
       "id": "dados-0026",
-      "topico": "2.2.1",
+      "topico": "2",
       "tipo": "multipla",
       "enunciado": "Um analista examinou isoladamente a distribuição da variável renda; em seguida, a relação entre renda e escolaridade; e, por fim, construiu um modelo envolvendo renda, escolaridade, idade e região simultaneamente.\n\nEssas três etapas correspondem, respectivamente, a análises:",
       "alternativas": [
@@ -600,7 +605,7 @@
     },
     {
       "id": "dados-0027",
-      "topico": "2.2.2",
+      "topico": "2.2",
       "tipo": "multipla",
       "enunciado": "O algoritmo k-means é amplamente utilizado em tarefas de agrupamento.\n\nSobre esse algoritmo, é correto afirmar que:",
       "alternativas": [
@@ -623,7 +628,7 @@
     },
     {
       "id": "dados-0028",
-      "topico": "2.2.2",
+      "topico": "2.2",
       "tipo": "multipla",
       "enunciado": "Uma equipe executou um algoritmo de agrupamento que inicia tratando cada observação como um grupo isolado e, sucessivamente, funde os grupos mais próximos até restar um único grupo, permitindo representar o processo graficamente.\n\nEsse procedimento corresponde ao agrupamento:",
       "alternativas": [
@@ -646,7 +651,7 @@
     },
     {
       "id": "dados-0029",
-      "topico": "2.2.2",
+      "topico": "2.2",
       "tipo": "multipla",
       "enunciado": "Uma base de operações financeiras apresenta grupos de formatos irregulares e um conjunto de registros isolados, possivelmente fraudulentos, que não pertencem a nenhum agrupamento.\n\nO algoritmo mais adequado a esse cenário é:",
       "alternativas": [
@@ -670,7 +675,7 @@
     },
     {
       "id": "dados-0030",
-      "topico": "2.2.2",
+      "topico": "2.2",
       "tipo": "multipla",
       "enunciado": "Para apoiar a escolha do número de grupos em uma aplicação de k-means, um analista construiu um gráfico que relaciona a quantidade de grupos à soma dos quadrados das distâncias internas, procurando o ponto a partir do qual o ganho de ajuste se torna marginal.\n\nEssa técnica é conhecida como:",
       "alternativas": [
@@ -693,7 +698,7 @@
     },
     {
       "id": "dados-0031",
-      "topico": "2.2.2",
+      "topico": "2.2",
       "tipo": "multipla",
       "enunciado": "Antes de aplicar um algoritmo de agrupamento baseado em distância euclidiana a uma base com as variáveis renda mensal, em reais, e idade, em anos, um analista decidiu padronizar ambas.\n\nEssa decisão é:",
       "alternativas": [
@@ -716,7 +721,7 @@
     },
     {
       "id": "dados-0032",
-      "topico": "2.2.3",
+      "topico": "2.3",
       "tipo": "multipla",
       "enunciado": "A decomposição clássica de uma série temporal identifica componentes distintos.\n\nAssinale a opção que os apresenta corretamente.",
       "alternativas": [
@@ -739,7 +744,7 @@
     },
     {
       "id": "dados-0033",
-      "topico": "2.2.3",
+      "topico": "2.3",
       "tipo": "multipla",
       "enunciado": "A arrecadação de determinado tributo apresenta elevação sistemática em todos os meses de dezembro e queda em janeiro, repetindo-se o padrão ano após ano. Paralelamente, observa-se crescimento sustentado do patamar médio ao longo da última década.\n\nEsses dois comportamentos correspondem, respectivamente, a:",
       "alternativas": [
@@ -762,7 +767,7 @@
     },
     {
       "id": "dados-0034",
-      "topico": "2.2.3",
+      "topico": "2.3",
       "tipo": "multipla",
       "enunciado": "Para evidenciar a tendência de uma série mensal com forte oscilação, um analista substituiu cada observação pela média dos doze meses que a antecedem.\n\nSobre essa técnica, é correto afirmar que:",
       "alternativas": [
@@ -785,7 +790,7 @@
     },
     {
       "id": "dados-0035",
-      "topico": "2.2.3",
+      "topico": "2.3",
       "tipo": "multipla",
       "enunciado": "Uma técnica de suavização atribui pesos decrescentes às observações conforme elas se tornam mais antigas, de modo que os dados recentes influenciam mais o valor suavizado.\n\nEssa técnica é denominada:",
       "alternativas": [
@@ -808,7 +813,7 @@
     },
     {
       "id": "dados-0036",
-      "topico": "2.2.3",
+      "topico": "2.3",
       "tipo": "multipla",
       "enunciado": "Em um modelo de regressão linear simples ajustado a uma série temporal, em que a variável explicativa é o tempo medido em meses, o coeficiente angular estimado foi de 1.250.\n\nA interpretação correta desse coeficiente é que:",
       "alternativas": [
@@ -831,7 +836,7 @@
     },
     {
       "id": "dados-0037",
-      "topico": "2.2.4",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Um modelo foi ajustado com dados de contribuintes cuja renda anual variou entre R$ 30 mil e R$ 400 mil. A equipe pretende utilizá-lo para estimar o comportamento de contribuintes com renda de R$ 5 milhões.\n\nSobre essa utilização, é correto afirmar que:",
       "alternativas": [
@@ -854,7 +859,7 @@
     },
     {
       "id": "dados-0038",
-      "topico": "2.2.4",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Em um modelo de regressão, o coeficiente de determinação (R²) obtido foi de 0,85.\n\nA interpretação correta é que:",
       "alternativas": [
@@ -877,7 +882,7 @@
     },
     {
       "id": "dados-0039",
-      "topico": "2.2.4",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Um modelo de previsão apresentou desempenho excelente sobre os dados utilizados em seu ajuste, mas resultados muito ruins quando aplicado a dados novos.\n\nEsse comportamento caracteriza:",
       "alternativas": [
@@ -900,7 +905,7 @@
     },
     {
       "id": "dados-0040",
-      "topico": "2.2.4",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Ao validar um modelo de previsão construído sobre uma série temporal de arrecadação, a equipe sorteou aleatoriamente 30% das observações de todo o período para compor o conjunto de teste.\n\nSobre esse procedimento, é correto afirmar que:",
       "alternativas": [
@@ -923,7 +928,7 @@
     },
     {
       "id": "dados-0041",
-      "topico": "2.2.4",
+      "topico": "2.4",
       "tipo": "multipla",
       "enunciado": "Ao apresentar a projeção de arrecadação para o exercício seguinte, a equipe técnica informou não apenas o valor estimado, mas também um intervalo dentro do qual o resultado deve situar-se, com determinado nível de confiança.\n\nSobre essa prática, é correto afirmar que:",
       "alternativas": [
@@ -946,7 +951,7 @@
     },
     {
       "id": "dados-0042",
-      "topico": "2.2.5",
+      "topico": "2.1",
       "tipo": "multipla",
       "enunciado": "A literatura de Analytics classifica as análises em quatro tipos, conforme a pergunta que respondem.\n\nAssinale a opção que os associa corretamente.",
       "alternativas": [
@@ -970,7 +975,7 @@
     },
     {
       "id": "dados-0043",
-      "topico": "2.2.5",
+      "topico": "2.1",
       "tipo": "multipla",
       "enunciado": "Um órgão pretende evoluir de um ambiente em que os gestores recebem relatórios periódicos com indicadores históricos para outro em que modelos estimem o risco de inadimplência de cada contribuinte e recomendem a priorização das ações de cobrança.\n\nEssa evolução corresponde à transição de Analytics:",
       "alternativas": [
@@ -993,7 +998,7 @@
     },
     {
       "id": "dados-0044",
-      "topico": "2.2.5",
+      "topico": "2.1",
       "tipo": "multipla",
       "enunciado": "Sobre a relação entre Business Intelligence tradicional e Analytics avançado, é correto afirmar que:",
       "alternativas": [
@@ -1016,7 +1021,7 @@
     },
     {
       "id": "dados-0045",
-      "topico": "2.2.5",
+      "topico": "2.1",
       "tipo": "multipla",
       "enunciado": "Analise as afirmativas a seguir, sobre análise de dados e Analytics.\n\nI. A análise prescritiva recomenda cursos de ação, frequentemente apoiada em técnicas de otimização e simulação.\nII. A qualidade dos dados de entrada condiciona a confiabilidade de qualquer resultado analítico, por mais sofisticada que seja a técnica empregada.\nIII. A adoção de ferramentas de Analytics, por si só, assegura que a organização passe a tomar decisões baseadas em dados.\n\nEstá correto o que se afirma em:",
       "alternativas": [

@@ -1,5 +1,10 @@
 {
-  "materia": "adm",
+  "materia": {
+    "id": "adm",
+    "numero": "3",
+    "nome": "Administração Geral e Pública e Finanças Públicas",
+    "modulo": "I"
+  },
   "questoes": [
     {
       "id": "adm-0003",
@@ -141,7 +146,7 @@
     },
     {
       "id": "adm-0009",
-      "topico": "1.1.1",
+      "topico": "1.1.3",
       "tipo": "multipla",
       "enunciado": "A experiência de Hawthorne, conduzida na Western Electric sob a coordenação de Elton Mayo, deu origem à Escola de Relações Humanas.\n\nAssinale a opção que apresenta uma conclusão dessa experiência.",
       "alternativas": [
@@ -164,7 +169,7 @@
     },
     {
       "id": "adm-0010",
-      "topico": "1.1.1",
+      "topico": "1.1.3",
       "tipo": "multipla",
       "enunciado": "Assinale a opção que apresenta corretamente uma diferença entre a Teoria Clássica e a Teoria das Relações Humanas.",
       "alternativas": [
@@ -187,7 +192,7 @@
     },
     {
       "id": "adm-0011",
-      "topico": "1.1.1",
+      "topico": "1.1.2",
       "tipo": "multipla",
       "enunciado": "Max Weber descreveu a burocracia como a forma mais racional de organização para alcançar objetivos com eficiência.\n\nAssinale a opção que NÃO corresponde a uma característica do modelo burocrático weberiano.",
       "alternativas": [
@@ -210,7 +215,7 @@
     },
     {
       "id": "adm-0012",
-      "topico": "1.1.1",
+      "topico": "1.1.2",
       "tipo": "multipla",
       "enunciado": "Em determinado órgão, os servidores cumprem as determinações do diretor não em razão de suas qualidades pessoais ou da tradição, mas porque ele ocupa um cargo cujas atribuições estão definidas em normas legalmente estabelecidas. Se outra pessoa assumir o cargo, a obediência se transfere a ela.\n\nSegundo a tipologia de Weber, esse é um exemplo de dominação:",
       "alternativas": [
@@ -233,7 +238,7 @@
     },
     {
       "id": "adm-0013",
-      "topico": "1.1.1",
+      "topico": "1.1.2",
       "tipo": "multipla",
       "enunciado": "Um contribuinte teve seu pedido indeferido porque o formulário foi preenchido com caneta azul, e não preta, como exige a norma interna. O servidor reconheceu que a informação estava completa e correta, mas afirmou que \"a regra é a regra\".\n\nNa perspectiva de Robert Merton, a situação ilustra a disfunção burocrática denominada:",
       "alternativas": [
@@ -256,7 +261,7 @@
     },
     {
       "id": "adm-0014",
-      "topico": "1.1.1",
+      "topico": "1.1",
       "tipo": "multipla",
       "enunciado": "A Teoria Estruturalista buscou uma síntese entre a Teoria Clássica e a Teoria das Relações Humanas.\n\nSobre essa teoria, é correto afirmar que:",
       "alternativas": [
@@ -279,7 +284,7 @@
     },
     {
       "id": "adm-0015",
-      "topico": "1.1.1",
+      "topico": "1.1",
       "tipo": "multipla",
       "enunciado": "Amitai Etzioni classificou as organizações segundo o tipo de controle predominante sobre seus participantes.\n\nNessa tipologia, organizações como igrejas, universidades e associações voluntárias, que obtêm a adesão dos membros pelo compromisso com valores e crenças, são classificadas como:",
       "alternativas": [
@@ -302,7 +307,7 @@
     },
     {
       "id": "adm-0016",
-      "topico": "1.1.1",
+      "topico": "1.1",
       "tipo": "multipla",
       "enunciado": "Assinale a opção que apresenta características da Teoria Neoclássica da Administração.",
       "alternativas": [
@@ -325,7 +330,7 @@
     },
     {
       "id": "adm-0017",
-      "topico": "1.1.1",
+      "topico": "1.1",
       "tipo": "multipla",
       "enunciado": "Um programa de qualificação profissional reduziu em 30% o custo por aluno e cumpriu integralmente a meta de 5 mil concluintes. Contudo, avaliação posterior verificou que a taxa de empregabilidade dos egressos não se alterou em relação à de quem não participou.\n\nÀ luz dos conceitos de desempenho, o programa foi:",
       "alternativas": [
@@ -348,7 +353,7 @@
     },
     {
       "id": "adm-0018",
-      "topico": "1.1.1",
+      "topico": "1.4.1.2",
       "tipo": "multipla",
       "enunciado": "Um gestor acredita que seus subordinados evitam responsabilidades, preferem ser dirigidos e só trabalham sob controle rígido e ameaça de punição. Por isso, supervisiona de perto todas as atividades e não delega decisões.\n\nSegundo Douglas McGregor, esse gestor adota as premissas da:",
       "alternativas": [
@@ -371,7 +376,7 @@
     },
     {
       "id": "adm-0019",
-      "topico": "1.1.1",
+      "topico": "1.1",
       "tipo": "multipla",
       "enunciado": "Herbert Simon, um dos principais nomes da Teoria Comportamental, criticou o modelo de decisão perfeitamente racional.\n\nSegundo Simon, o tomador de decisão nas organizações:",
       "alternativas": [
@@ -394,7 +399,7 @@
     },
     {
       "id": "adm-0020",
-      "topico": "1.1.1",
+      "topico": "1.1.4",
       "tipo": "multipla",
       "enunciado": "Duas delegacias partiram de estruturas, equipes e recursos bastante diferentes, mas, ao final de dois anos, atingiram o mesmo patamar de desempenho na recuperação de créditos.\n\nNa Teoria Geral dos Sistemas, essa possibilidade corresponde ao conceito de:",
       "alternativas": [
@@ -417,7 +422,7 @@
     },
     {
       "id": "adm-0021",
-      "topico": "1.1.1",
+      "topico": "1.1.5",
       "tipo": "multipla",
       "enunciado": "Burns e Stalker compararam empresas inseridas em ambientes estáveis com empresas inseridas em ambientes dinâmicos e sujeitos a inovação constante.\n\nDe acordo com as conclusões desses autores, organizações que atuam em ambiente instável tendem a ser mais bem-sucedidas quando adotam estrutura:",
       "alternativas": [
@@ -440,7 +445,7 @@
     },
     {
       "id": "adm-0022",
-      "topico": "1.1.1",
+      "topico": "1.1.5",
       "tipo": "multipla",
       "enunciado": "A Teoria da Contingência reúne pesquisas que relacionam a estrutura organizacional a variáveis situacionais.\n\nAssinale a opção que associa corretamente o autor à sua contribuição.",
       "alternativas": [
@@ -464,7 +469,7 @@
     },
     {
       "id": "adm-0023",
-      "topico": "1.1.1",
+      "topico": "1.1",
       "tipo": "multipla",
       "enunciado": "Um órgão pretende implantar um novo modelo de trabalho. Antes de qualquer alteração, a direção promoveu debates para evidenciar a insuficiência das práticas atuais e reduzir a resistência dos servidores. Em seguida, implantou os novos procedimentos e, por fim, instituiu normas e incentivos para consolidá-los.\n\nNo modelo de mudança de Kurt Lewin, as etapas descritas correspondem, respectivamente, a:",
       "alternativas": [
@@ -487,7 +492,7 @@
     },
     {
       "id": "adm-0024",
-      "topico": "1.1.1",
+      "topico": "1.1.4",
       "tipo": "multipla",
       "enunciado": "Ao analisar o ambiente de uma empresa importadora, um consultor separou os elementos em dois níveis: de um lado, fatores amplos como inflação, mudanças demográficas e evolução tecnológica; de outro, fornecedores, clientes, concorrentes e órgãos reguladores com os quais a empresa interage diretamente.\n\nEsses dois níveis correspondem, respectivamente, ao:",
       "alternativas": [
@@ -510,7 +515,7 @@
     },
     {
       "id": "adm-0025",
-      "topico": "1.1.1",
+      "topico": "1.1",
       "tipo": "multipla",
       "enunciado": "Diversos municípios passaram a adotar o mesmo modelo de escritório de projetos sem avaliar sua adequação local, apenas porque ele havia sido implantado por prefeituras consideradas bem-sucedidas, em um contexto de grande incerteza sobre as melhores práticas de gestão.\n\nSegundo DiMaggio e Powell, trata-se de isomorfismo:",
       "alternativas": [
@@ -532,7 +537,7 @@
     },
     {
       "id": "adm-0026",
-      "topico": "1.1.2",
+      "topico": "1.2",
       "tipo": "multipla",
       "enunciado": "O processo administrativo, na visão neoclássica, é composto por um conjunto de funções interligadas.\n\nAssinale a opção que apresenta essas funções, na sequência usualmente adotada.",
       "alternativas": [
@@ -555,7 +560,7 @@
     },
     {
       "id": "adm-0027",
-      "topico": "1.1.2",
+      "topico": "1.2",
       "tipo": "multipla",
       "enunciado": "Sobre as características do processo administrativo, assinale a afirmativa correta.",
       "alternativas": [
@@ -578,7 +583,7 @@
     },
     {
       "id": "adm-0028",
-      "topico": "1.1.3",
+      "topico": "1.2.1",
       "tipo": "multipla",
       "enunciado": "Ao assumir a direção de uma unidade da Receita Federal, uma gestora definiu os objetivos a serem alcançados nos próximos três anos, analisou o cenário externo e interno e escolheu os cursos de ação necessários para chegar aos resultados pretendidos.\n\nA gestora exerceu a função administrativa de:",
       "alternativas": [
@@ -600,7 +605,7 @@
     },
     {
       "id": "adm-0029",
-      "topico": "1.1.3",
+      "topico": "1.2.1",
       "tipo": "multipla",
       "enunciado": "Sobre o planejamento como função administrativa, assinale a afirmativa correta.",
       "alternativas": [
@@ -623,7 +628,7 @@
     },
     {
       "id": "adm-0030",
-      "topico": "1.1.3",
+      "topico": "1.3",
       "tipo": "multipla",
       "enunciado": "O planejamento organizacional desdobra-se em níveis.\n\nAssinale a opção que associa corretamente o nível ao seu conteúdo.",
       "alternativas": [
@@ -647,7 +652,7 @@
     },
     {
       "id": "adm-0031",
-      "topico": "1.1.3",
+      "topico": "1.2.1",
       "tipo": "multipla",
       "enunciado": "Os planos podem ser classificados conforme sua finalidade.\n\nO plano que estabelece a sequência cronológica de atividades a serem executadas para a realização de um trabalho, orientando o \"como fazer\", é denominado:",
       "alternativas": [
@@ -670,7 +675,7 @@
     },
     {
       "id": "adm-0032",
-      "topico": "1.1.3",
+      "topico": "1.2.2",
       "tipo": "multipla",
       "enunciado": "Após definir os objetivos do próximo exercício, um órgão dividiu o trabalho a ser realizado, agrupou as atividades em unidades especializadas, designou os responsáveis por cada unidade e definiu as relações de autoridade e responsabilidade entre elas.\n\nEssas providências correspondem à função de:",
       "alternativas": [
@@ -692,7 +697,7 @@
     },
     {
       "id": "adm-0033",
-      "topico": "1.1.3",
+      "topico": "1.2.2",
       "tipo": "multipla",
       "enunciado": "A organização, como função administrativa, envolve a divisão do trabalho em dois sentidos.\n\nAssinale a opção que os distingue corretamente.",
       "alternativas": [
@@ -715,7 +720,7 @@
     },
     {
       "id": "adm-0034",
-      "topico": "1.1.3",
+      "topico": "1.2.2",
       "tipo": "multipla",
       "enunciado": "Um órgão decidiu ampliar significativamente o número de subordinados diretos de cada chefia, reduzindo o número de níveis hierárquicos.\n\nEssa decisão significa:",
       "alternativas": [
@@ -737,7 +742,7 @@
     },
     {
       "id": "adm-0035",
-      "topico": "1.1.3",
+      "topico": "1.2.2",
       "tipo": "multipla",
       "enunciado": "Sobre centralização e descentralização como decisões relativas à função de organização, assinale a afirmativa correta.",
       "alternativas": [
@@ -760,7 +765,7 @@
     },
     {
       "id": "adm-0036",
-      "topico": "1.1.3",
+      "topico": "1.2.3",
       "tipo": "multipla",
       "enunciado": "A função de direção é exercida em diferentes níveis da organização.\n\nAssinale a opção que associa corretamente o nível ao seu agente e abrangência.",
       "alternativas": [
@@ -783,7 +788,7 @@
     },
     {
       "id": "adm-0037",
-      "topico": "1.1.3",
+      "topico": "1.2.3",
       "tipo": "multipla",
       "enunciado": "Diante da queda de produtividade de sua equipe, um chefe passou a esclarecer expectativas, orientar tecnicamente os servidores, estimular o comprometimento e melhorar os canais de comunicação interna.\n\nEssas ações inserem-se na função administrativa de direção, cujos principais meios são:",
       "alternativas": [
@@ -807,7 +812,7 @@
     },
     {
       "id": "adm-0038",
-      "topico": "1.1.3",
+      "topico": "1.2.4",
       "tipo": "multipla",
       "enunciado": "A função de controle desenvolve-se em etapas sucessivas.\n\nAssinale a opção que apresenta essas etapas na ordem correta.",
       "alternativas": [
@@ -829,7 +834,7 @@
     },
     {
       "id": "adm-0039",
-      "topico": "1.1.3",
+      "topico": "1.2.4",
       "tipo": "multipla",
       "enunciado": "Antes de autorizar o início da produção, um órgão passou a inspecionar toda a matéria-prima recebida e a verificar a qualificação dos servidores designados para a atividade.\n\nQuanto ao momento de sua realização, trata-se de controle:",
       "alternativas": [
@@ -851,7 +856,7 @@
     },
     {
       "id": "adm-0040",
-      "topico": "1.1.3",
+      "topico": "1.2.4",
       "tipo": "multipla",
       "enunciado": "Ao final do exercício, uma secretaria avaliou os resultados alcançados pelos programas executados, comparou-os às metas fixadas e utilizou as conclusões para rever o planejamento do ano seguinte.\n\nEsse controle é classificado como:",
       "alternativas": [
@@ -874,7 +879,7 @@
     },
     {
       "id": "adm-0041",
-      "topico": "1.1.3",
+      "topico": "1.2.4",
       "tipo": "multipla",
       "enunciado": "Assim como o planejamento, o controle ocorre em três níveis organizacionais.\n\nAssinale a opção que caracteriza corretamente esses níveis.",
       "alternativas": [
@@ -896,7 +901,7 @@
     },
     {
       "id": "adm-0042",
-      "topico": "1.1.3",
+      "topico": "1.2.4",
       "tipo": "multipla",
       "enunciado": "Para que o controle seja possível, é necessário estabelecer padrões de desempenho.\n\nEsses padrões costumam ser classificados em quatro categorias:",
       "alternativas": [
@@ -918,7 +923,7 @@
     },
     {
       "id": "adm-0043",
-      "topico": "1.1.2",
+      "topico": "1.2",
       "tipo": "multipla",
       "enunciado": "O ciclo PDCA é frequentemente relacionado às funções do processo administrativo.\n\nAssinale a opção que apresenta corretamente essa relação.",
       "alternativas": [
@@ -941,7 +946,7 @@
     },
     {
       "id": "adm-0044",
-      "topico": "1.1.2",
+      "topico": "1.2",
       "tipo": "multipla",
       "enunciado": "Uma autarquia constatou, ao final do controle anual, que determinada meta era tecnicamente inatingível com os recursos disponíveis, e, por isso, revisou os objetivos fixados para o exercício seguinte.\n\nEssa situação evidencia que, no processo administrativo:",
       "alternativas": [
@@ -964,7 +969,7 @@
     },
     {
       "id": "adm-0045",
-      "topico": "1.1.3",
+      "topico": "1.2.2",
       "tipo": "multipla",
       "enunciado": "O termo \"organização\" comporta dois sentidos na Administração.\n\nAssinale a opção que os distingue corretamente.",
       "alternativas": [
@@ -985,325 +990,8 @@
       "fonte": "inédita"
     },
     {
-      "id": "adm-0046",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Robert Katz identificou três habilidades necessárias ao administrador.\n\nAssinale a opção que as conceitua corretamente.",
-      "alternativas": [
-        "Técnica: capacidade de compreender a organização como um todo; humana: domínio de métodos e equipamentos; conceitual: capacidade de negociar com fornecedores.",
-        "Técnica: capacidade de liderar equipes; humana: domínio de procedimentos; conceitual: execução de rotinas.",
-        "Técnica: uso de conhecimentos, métodos, técnicas e equipamentos na execução de tarefas; humana: capacidade de trabalhar com pessoas, comunicar-se, liderar e motivar; conceitual: capacidade de compreender a organização como um todo e lidar com ideias e situações complexas.",
-        "Técnica: capacidade de diagnosticar cenários futuros; humana: domínio de softwares de gestão; conceitual: supervisão direta de subordinados.",
-        "As três habilidades são sinônimas, variando apenas conforme o porte da organização."
-      ],
-      "correta": 2,
-      "comentario": "Para Katz, a habilidade técnica envolve o uso de conhecimentos especializados, métodos e equipamentos para realizar tarefas; a humana, a capacidade de trabalhar com e por meio de pessoas, incluindo comunicação, liderança e motivação; a conceitual, a visão sistêmica, que permite compreender a organização em sua totalidade e lidar com ideias abstratas e situações complexas.",
-      "fundamento": "Katz, Skills of an Effective Administrator (1955).",
-      "dificuldade": "facil",
-      "tags": [
-        "katz",
-        "habilidades"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0047",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Segundo Katz, a importância relativa das habilidades do administrador varia conforme o nível hierárquico ocupado.\n\nAssinale a afirmativa correta.",
-      "alternativas": [
-        "A habilidade conceitual é predominante no nível operacional, e a técnica, no institucional.",
-        "A habilidade humana perde importância à medida que se sobe na hierarquia.",
-        "As três habilidades têm exatamente o mesmo peso em todos os níveis.",
-        "A habilidade técnica é a mais relevante no nível institucional, por envolver decisões estratégicas.",
-        "À medida que se sobe na hierarquia, cresce a importância da habilidade conceitual e diminui a da técnica, permanecendo a habilidade humana relevante em todos os níveis."
-      ],
-      "correta": 4,
-      "comentario": "A habilidade técnica predomina na base, onde se executam e supervisionam tarefas concretas. A conceitual ganha peso no topo, onde se decide sobre estratégia, ambiente e futuro da organização. A habilidade humana é essencial em todos os níveis, pois administrar é sempre trabalhar com pessoas — por isso ela aparece com peso relativamente constante nos esquemas de Katz.",
-      "fundamento": "Katz, Skills of an Effective Administrator.",
-      "dificuldade": "facil",
-      "tags": [
-        "katz",
-        "habilidades",
-        "niveis-hierarquicos"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0048",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Recém-nomeado chefe de uma seção de conferência física de cargas, um servidor precisa dominar os procedimentos de verificação, o manuseio dos equipamentos de inspeção e os sistemas utilizados na operação, para orientar e corrigir sua equipe.\n\nA habilidade predominantemente exigida nessa situação é a:",
-      "alternativas": [
-        "técnica.",
-        "conceitual.",
-        "política.",
-        "estratégica.",
-        "institucional."
-      ],
-      "correta": 0,
-      "comentario": "A habilidade técnica envolve conhecimento especializado, métodos, procedimentos e equipamentos. É a mais demandada no nível operacional e de supervisão, em que o gestor precisa compreender concretamente o trabalho executado pela equipe para orientá-la e avaliá-la.",
-      "fundamento": "Katz, Skills of an Effective Administrator.",
-      "dificuldade": "facil",
-      "tags": [
-        "katz",
-        "habilidade-tecnica",
-        "supervisao"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0049",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Sobre a habilidade humana do administrador, é correto afirmar que:",
-      "alternativas": [
-        "é exigida apenas dos gestores de recursos humanos.",
-        "consiste na capacidade de trabalhar com pessoas, comunicar-se, liderar, motivar e resolver conflitos, sendo relevante em todos os níveis hierárquicos.",
-        "é exigida somente no nível institucional, onde se negocia com atores externos.",
-        "é dispensável em organizações que adotam estruturas altamente formalizadas.",
-        "equivale à habilidade conceitual, pois ambas envolvem compreensão do comportamento humano."
-      ],
-      "correta": 1,
-      "comentario": "A habilidade humana diz respeito à capacidade de trabalhar com e por meio de pessoas: comunicar-se, liderar, motivar, coordenar e administrar conflitos. É transversal a todos os níveis, pois nenhum gestor atinge resultados sozinho. Não se confunde com a conceitual, que trata da visão sistêmica da organização e do ambiente.",
-      "fundamento": "Katz, Skills of an Effective Administrator.",
-      "dificuldade": "facil",
-      "tags": [
-        "katz",
-        "habilidade-humana"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0050",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Henry Mintzberg, a partir da observação do trabalho real dos executivos, identificou dez papéis gerenciais agrupados em três categorias.\n\nEssas categorias são:",
-      "alternativas": [
-        "normativa, descritiva e prescritiva.",
-        "estratégica, tática e operacional.",
-        "técnica, humana e conceitual.",
-        "interpessoal, informacional e decisorial.",
-        "planejamento, organização e controle."
-      ],
-      "correta": 3,
-      "comentario": "Mintzberg agrupou os dez papéis em três categorias: interpessoais (figura de proa, líder e ligação), informacionais (monitor, disseminador e porta-voz) e decisoriais (empreendedor, solucionador de conflitos, alocador de recursos e negociador). Note que suas categorias não se confundem com as habilidades de Katz nem com as funções do processo administrativo.",
-      "fundamento": "Mintzberg, The Nature of Managerial Work (1973).",
-      "dificuldade": "facil",
-      "tags": [
-        "mintzberg",
-        "papeis-gerenciais"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0051",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "O superintendente de um órgão participou da solenidade de inauguração de uma nova unidade, assinou documentos oficiais de caráter protocolar e recebeu uma comitiva estrangeira em visita institucional.\n\nNessas situações, exerceu o papel de:",
-      "alternativas": [
-        "figura de proa, de natureza interpessoal.",
-        "porta-voz, de natureza informacional.",
-        "negociador, de natureza decisorial.",
-        "monitor, de natureza informacional.",
-        "empreendedor, de natureza decisorial."
-      ],
-      "correta": 0,
-      "comentario": "A figura de proa, ou representação, é o papel interpessoal em que o gestor atua como símbolo da organização em atividades de natureza cerimonial, protocolar e legal. Difere do porta-voz, papel informacional em que o gestor transmite informações da organização ao ambiente externo, como ao conceder entrevista sobre resultados.",
-      "fundamento": "Mintzberg, The Nature of Managerial Work.",
-      "dificuldade": "facil",
-      "tags": [
-        "mintzberg",
-        "figura-de-proa",
-        "papeis-interpessoais"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0052",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Um gestor mantém e cultiva uma ampla rede de contatos com dirigentes de outros órgãos, entidades de classe e parceiros externos, buscando favores, informações e apoio para sua unidade.\n\nEsse comportamento corresponde ao papel de:",
-      "alternativas": [
-        "líder.",
-        "disseminador.",
-        "ligação.",
-        "alocador de recursos.",
-        "solucionador de conflitos."
-      ],
-      "correta": 2,
-      "comentario": "O papel de ligação consiste em desenvolver e manter uma rede de contatos fora da cadeia hierárquica vertical, permitindo acesso a informações e favores. O papel de líder, também interpessoal, volta-se para dentro: motivar, orientar, treinar e integrar os subordinados. Ambos são interpessoais, mas distinguem-se pela direção da relação.",
-      "fundamento": "Mintzberg, The Nature of Managerial Work.",
-      "dificuldade": "media",
-      "tags": [
-        "mintzberg",
-        "ligacao",
-        "papeis-interpessoais"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0053",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Após a divulgação de dados sobre a atuação de sua unidade, o gestor concedeu entrevista coletiva à imprensa e apresentou os resultados em audiência pública no Congresso Nacional.\n\nNessas ocasiões, exerceu o papel de:",
-      "alternativas": [
-        "monitor.",
-        "disseminador.",
-        "empreendedor.",
-        "negociador.",
-        "porta-voz, de natureza informacional."
-      ],
-      "correta": 4,
-      "comentario": "O porta-voz transmite informações da organização para o ambiente externo: imprensa, órgãos de controle, sociedade e outras instituições. O monitor busca e recebe informações do ambiente; o disseminador repassa informações externas ou privilegiadas para dentro da organização. Os três compõem os papéis informacionais.",
-      "fundamento": "Mintzberg, The Nature of Managerial Work.",
-      "dificuldade": "facil",
-      "tags": [
-        "mintzberg",
-        "porta-voz",
-        "papeis-informacionais"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0054",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Ao retornar de um encontro nacional de dirigentes, uma gestora reuniu sua equipe e repassou as novas diretrizes, tendências e informações obtidas, que até então não eram de conhecimento dos servidores.\n\nEsse comportamento corresponde ao papel de:",
-      "alternativas": [
-        "monitor.",
-        "disseminador.",
-        "porta-voz.",
-        "figura de proa.",
-        "alocador de recursos."
-      ],
-      "correta": 1,
-      "comentario": "O disseminador transmite aos membros da organização informações recebidas de fontes externas ou de subordinados, inclusive as que não seriam acessíveis a eles de outro modo. O monitor é quem busca e recebe essas informações; o porta-voz as transmite para fora. A distinção entre os três depende do sentido do fluxo informacional.",
-      "fundamento": "Mintzberg, The Nature of Managerial Work.",
-      "dificuldade": "media",
-      "tags": [
-        "mintzberg",
-        "disseminador",
-        "papeis-informacionais"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0055",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Identificando uma oportunidade de melhoria, um gestor propôs e iniciou, por iniciativa própria, um projeto de redesenho dos processos de atendimento, com uso de nova tecnologia.\n\nEsse comportamento corresponde ao papel de:",
-      "alternativas": [
-        "solucionador de conflitos.",
-        "negociador.",
-        "monitor.",
-        "empreendedor, de natureza decisorial.",
-        "ligação."
-      ],
-      "correta": 3,
-      "comentario": "O empreendedor, na tipologia de Mintzberg, é o papel decisorial em que o gestor busca oportunidades e inicia, voluntariamente, projetos de mudança e melhoria. Distingue-se do solucionador de conflitos, que atua de forma reativa, diante de distúrbios e crises não previstos.",
-      "fundamento": "Mintzberg, The Nature of Managerial Work.",
-      "dificuldade": "facil",
-      "tags": [
-        "mintzberg",
-        "empreendedor",
-        "papeis-decisoriais"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0056",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Diante de uma paralisação inesperada de servidores terceirizados, que interrompeu o atendimento ao público, o gestor suspendeu sua agenda e passou a adotar medidas emergenciais para restabelecer a operação.\n\nEsse comportamento corresponde ao papel de:",
-      "alternativas": [
-        "solucionador de conflitos, ou administrador de distúrbios, de natureza decisorial.",
-        "empreendedor, pois promoveu mudanças.",
-        "monitor, pois acompanhou a situação.",
-        "figura de proa, pois representou a organização.",
-        "disseminador, pois comunicou a situação à equipe."
-      ],
-      "correta": 0,
-      "comentario": "O solucionador de conflitos, também chamado administrador de distúrbios ou gerenciador de turbulências, atua de forma reativa diante de crises e eventos imprevistos que exigem resposta imediata. A diferença em relação ao empreendedor está na origem da ação: ali, iniciativa voluntária de mudança; aqui, reação a um distúrbio imposto.",
-      "fundamento": "Mintzberg, The Nature of Managerial Work.",
-      "dificuldade": "facil",
-      "tags": [
-        "mintzberg",
-        "distúrbios",
-        "papeis-decisoriais"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0057",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Ao decidir como distribuir o orçamento entre as unidades, definir prioridades de investimento e aprovar a escala de pessoal, o gestor exerce o papel de:",
-      "alternativas": [
-        "figura de proa.",
-        "porta-voz.",
-        "alocador de recursos, de natureza decisorial.",
-        "monitor.",
-        "ligação."
-      ],
-      "correta": 2,
-      "comentario": "O alocador de recursos decide sobre a aplicação de recursos organizacionais — financeiros, humanos, materiais e, notadamente, o próprio tempo do gestor. Também é decisorial o papel de negociador, exercido quando o administrador representa a organização em negociações relevantes, como acordos com fornecedores ou com entidades sindicais.",
-      "fundamento": "Mintzberg, The Nature of Managerial Work.",
-      "dificuldade": "facil",
-      "tags": [
-        "mintzberg",
-        "alocador-de-recursos",
-        "papeis-decisoriais"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0058",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "As pesquisas de Mintzberg sobre o trabalho gerencial contrariaram a imagem clássica do administrador como planejador reflexivo e sistemático.\n\nSegundo suas conclusões, o trabalho do gestor caracteriza-se por:",
-      "alternativas": [
-        "atividades longas, contínuas e previamente programadas, com baixa interrupção.",
-        "predomínio absoluto de documentos formais sobre a comunicação oral.",
-        "isolamento do gestor em relação a contatos externos à cadeia hierárquica.",
-        "dedicação integral ao planejamento de longo prazo.",
-        "ritmo intenso, atividades breves, variadas e fragmentadas, com muitas interrupções e forte preferência pela comunicação verbal e por contatos diretos."
-      ],
-      "correta": 4,
-      "comentario": "Mintzberg observou que o trabalho gerencial real é marcado por brevidade, variedade e fragmentação, com interrupções constantes, e que os gestores preferem a comunicação oral — reuniões, telefonemas e conversas informais — aos documentos formais. Essa constatação derrubou o mito do administrador que passa o dia planejando de forma sistemática e isolada.",
-      "fundamento": "Mintzberg, The Nature of Managerial Work.",
-      "dificuldade": "media",
-      "tags": [
-        "mintzberg",
-        "trabalho-gerencial"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0059",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Assinale a opção que NÃO corresponde a um dos dez papéis gerenciais identificados por Mintzberg.",
-      "alternativas": [
-        "Monitor.",
-        "Auditor interno.",
-        "Negociador.",
-        "Líder.",
-        "Porta-voz."
-      ],
-      "correta": 1,
-      "comentario": "Os dez papéis são: figura de proa, líder e ligação (interpessoais); monitor, disseminador e porta-voz (informacionais); empreendedor, solucionador de conflitos, alocador de recursos e negociador (decisoriais). Auditor interno é função organizacional específica, e não um papel gerencial da tipologia.",
-      "fundamento": "Mintzberg, The Nature of Managerial Work.",
-      "dificuldade": "facil",
-      "tags": [
-        "mintzberg",
-        "papeis-gerenciais"
-      ],
-      "fonte": "inédita"
-    },
-    {
       "id": "adm-0060",
-      "topico": "1.1.4",
+      "topico": "1.4.2.2",
       "tipo": "multipla",
       "enunciado": "Para Chiavenato, o sucesso do administrador depende de competências duráveis, que vão além do simples acúmulo de informação.\n\nEssas competências são:",
       "alternativas": [
@@ -1326,7 +1014,7 @@
     },
     {
       "id": "adm-0061",
-      "topico": "1.1.4",
+      "topico": "1.1.1",
       "tipo": "multipla",
       "enunciado": "Ao tratar das qualidades necessárias ao administrador, Fayol enumerou um conjunto de atributos exigidos de quem exerce a função administrativa.\n\nAssinale a opção que apresenta corretamente esses atributos.",
       "alternativas": [
@@ -1347,30 +1035,8 @@
       "fonte": "inédita"
     },
     {
-      "id": "adm-0062",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "A atuação do administrador varia conforme o nível organizacional em que se encontra.\n\nAssinale a opção que caracteriza corretamente essa variação.",
-      "alternativas": [
-        "No nível institucional, o administrador lida com incerteza, ambiente externo e decisões de longo prazo; no intermediário, articula o institucional com o operacional, transformando estratégias em planos e programas; no operacional, supervisiona a execução das tarefas cotidianas.",
-        "No nível operacional, o administrador define a missão e a estratégia organizacional.",
-        "No nível institucional, predominam decisões rotineiras e programadas.",
-        "O nível intermediário não exerce função administrativa, apenas executa ordens.",
-        "Os três níveis atuam exclusivamente sobre o ambiente externo da organização."
-      ],
-      "correta": 0,
-      "comentario": "O nível institucional ou estratégico é o mais exposto à incerteza e ao ambiente externo, e nele predominam decisões não programadas e de longo prazo. O nível intermediário atua como elo, traduzindo diretrizes em planos departamentais e administrando recursos. O nível operacional cuida da execução, com decisões mais programadas e horizonte de curto prazo.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "niveis-organizacionais",
-        "papeis-do-administrador"
-      ],
-      "fonte": "inédita"
-    },
-    {
       "id": "adm-0063",
-      "topico": "1.1.4",
+      "topico": "1.4.1.3",
       "tipo": "multipla",
       "enunciado": "A literatura costuma distinguir as figuras do gerente e do líder.\n\nSegundo a formulação de John Kotter, é correto afirmar que:",
       "alternativas": [
@@ -1392,31 +1058,8 @@
       "fonte": "inédita"
     },
     {
-      "id": "adm-0064",
-      "topico": "1.1.4",
-      "tipo": "multipla",
-      "enunciado": "Estudo clássico de Fred Luthans distinguiu os gerentes bem-sucedidos, medidos pela velocidade de promoção na carreira, dos gerentes eficazes, medidos por desempenho da unidade e satisfação dos subordinados.\n\nSegundo esse estudo:",
-      "alternativas": [
-        "as duas categorias dedicavam exatamente o mesmo tempo a cada tipo de atividade.",
-        "os gerentes bem-sucedidos destacavam-se pela dedicação à gestão de recursos humanos.",
-        "os gerentes eficazes destacavam-se pela atividade de networking.",
-        "nenhuma das categorias dedicava tempo relevante à comunicação.",
-        "os gerentes bem-sucedidos dedicavam mais tempo a atividades de networking e articulação política, enquanto os eficazes dedicavam mais tempo à comunicação e à gestão de recursos humanos."
-      ],
-      "correta": 4,
-      "comentario": "Luthans classificou as atividades gerenciais em administração tradicional, comunicação, gestão de recursos humanos e networking. Encontrou que os gerentes que ascendiam mais rápido investiam fortemente em networking, enquanto os que produziam melhores resultados e equipes mais satisfeitas investiam em comunicação e em pessoas — constatação frequentemente citada para discutir os critérios de promoção nas organizações.",
-      "fundamento": "Luthans, Real Managers (1988).",
-      "dificuldade": "dificil",
-      "tags": [
-        "luthans",
-        "gerentes-eficazes",
-        "networking"
-      ],
-      "fonte": "inédita"
-    },
-    {
       "id": "adm-0065",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "O planejamento estratégico é o processo pelo qual a organização define sua direção de longo prazo.\n\nSobre esse processo, é correto afirmar que:",
       "alternativas": [
@@ -1439,7 +1082,7 @@
     },
     {
       "id": "adm-0066",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Djalma de Oliveira aponta princípios gerais do planejamento.\n\nO princípio segundo o qual o planejamento deve sempre visar aos maiores benefícios da organização como um todo, e não à otimização de uma unidade isolada em prejuízo das demais, é o princípio:",
       "alternativas": [
@@ -1461,7 +1104,7 @@
     },
     {
       "id": "adm-0067",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Assinale a opção que apresenta corretamente a definição de missão, visão e valores organizacionais.",
       "alternativas": [
@@ -1484,7 +1127,7 @@
     },
     {
       "id": "adm-0068",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Durante a elaboração do planejamento estratégico de um órgão, a equipe listou: a existência de uma carreira estruturada e de servidores qualificados; a defasagem dos sistemas de informação; a aprovação de uma nova lei que amplia suas competências; e a redução prevista no orçamento federal.\n\nNa matriz SWOT, esses quatro itens correspondem, respectivamente, a:",
       "alternativas": [
@@ -1506,7 +1149,7 @@
     },
     {
       "id": "adm-0069",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "A combinação dos quadrantes da matriz SWOT permite identificar posturas estratégicas.\n\nA situação em que a organização apresenta predominância de pontos fracos internos e enfrenta ambiente externo com predominância de ameaças recomenda a postura de:",
       "alternativas": [
@@ -1528,7 +1171,7 @@
     },
     {
       "id": "adm-0070",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Ao analisar o setor em que atua, uma organização avaliou o poder de negociação dos fornecedores, o poder de negociação dos clientes, a ameaça de novos entrantes, a ameaça de produtos substitutos e a rivalidade entre os concorrentes existentes.\n\nEssa análise corresponde ao modelo de:",
       "alternativas": [
@@ -1551,7 +1194,7 @@
     },
     {
       "id": "adm-0071",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Segundo Michael Porter, as estratégias competitivas genéricas são:",
       "alternativas": [
@@ -1573,7 +1216,7 @@
     },
     {
       "id": "adm-0072",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "A matriz de Ansoff relaciona produtos e mercados para orientar estratégias de crescimento.\n\nA estratégia que consiste em oferecer produtos já existentes a mercados novos é denominada:",
       "alternativas": [
@@ -1595,7 +1238,7 @@
     },
     {
       "id": "adm-0073",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Na matriz BCG, o produto que detém alta participação relativa em um mercado de baixo crescimento, gerando caixa com pequena necessidade de investimento, é classificado como:",
       "alternativas": [
@@ -1617,7 +1260,7 @@
     },
     {
       "id": "adm-0074",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Uma equipe precisa priorizar, entre dezenas de problemas levantados, aqueles que devem ser enfrentados primeiro. Para isso, classificou cada problema segundo sua gravidade, sua urgência e sua tendência de piorar caso nada seja feito.\n\nA ferramenta utilizada foi a matriz:",
       "alternativas": [
@@ -1640,7 +1283,7 @@
     },
     {
       "id": "adm-0075",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Ao analisar o ambiente externo, um órgão examinou sistematicamente fatores políticos, econômicos, sociais, tecnológicos, ecológicos e legais que podem afetar sua atuação.\n\nEssa ferramenta de análise do macroambiente é conhecida como:",
       "alternativas": [
@@ -1663,7 +1306,7 @@
     },
     {
       "id": "adm-0076",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Uma secretaria definiu como meta \"reduzir em 15% o tempo médio de análise dos processos de restituição, até 31 de dezembro do próximo ano, mediante redesenho do fluxo e capacitação da equipe\".\n\nEssa meta atende aos critérios SMART porque é:",
       "alternativas": [
@@ -1686,7 +1329,7 @@
     },
     {
       "id": "adm-0077",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Sobre a distinção entre objetivos, metas e indicadores no planejamento estratégico, é correto afirmar que:",
       "alternativas": [
@@ -1709,7 +1352,7 @@
     },
     {
       "id": "adm-0078",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Henry Mintzberg distingue a estratégia pretendida da estratégia efetivamente realizada.\n\nSegundo o autor, a estratégia emergente é aquela que:",
       "alternativas": [
@@ -1732,7 +1375,7 @@
     },
     {
       "id": "adm-0079",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Assinale a opção que apresenta, na ordem usual, as etapas do processo de planejamento estratégico.",
       "alternativas": [
@@ -1754,7 +1397,7 @@
     },
     {
       "id": "adm-0080",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Para desdobrar a estratégia em planos de ação, um órgão elaborou documento que responde, para cada iniciativa, às perguntas: o que será feito, por que, onde, quando, quem fará, como e quanto custará.\n\nEssa ferramenta é conhecida como:",
       "alternativas": [
@@ -1777,7 +1420,7 @@
     },
     {
       "id": "adm-0081",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Sobre o Balanced Scorecard como ferramenta de gestão estratégica, assinale a afirmativa correta.",
       "alternativas": [
@@ -1800,7 +1443,7 @@
     },
     {
       "id": "adm-0082",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Sobre a aplicação do planejamento estratégico na Administração Pública, é correto afirmar que:",
       "alternativas": [
@@ -1823,7 +1466,7 @@
     },
     {
       "id": "adm-0083",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Uma autarquia comparou seus processos de atendimento com os de organizações reconhecidas como referência na área, a fim de identificar práticas que pudessem ser adaptadas à sua realidade.\n\nEssa prática é denominada:",
       "alternativas": [
@@ -1845,7 +1488,7 @@
     },
     {
       "id": "adm-0084",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Um órgão construiu três descrições internamente consistentes de futuros possíveis para os próximos dez anos — um otimista, um tendencial e um de crise fiscal severa — e preparou respostas estratégicas para cada um.\n\nEssa técnica é conhecida como:",
       "alternativas": [
@@ -1867,7 +1510,7 @@
     },
     {
       "id": "adm-0085",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Assinale a opção que apresenta corretamente a distinção entre os níveis de planejamento quanto a horizonte temporal, amplitude e grau de detalhamento.",
       "alternativas": [
@@ -1891,7 +1534,7 @@
     },
     {
       "id": "adm-0086",
-      "topico": "1.2.1",
+      "topico": "1.3.1",
       "tipo": "multipla",
       "enunciado": "Analise as afirmativas a seguir, sobre planejamento estratégico.\n\nI. O planejamento estratégico elimina a incerteza quanto ao futuro, assegurando o alcance dos objetivos fixados.\nII. Forças e fraquezas referem-se ao ambiente interno da organização; oportunidades e ameaças, ao ambiente externo.\nIII. O mapa estratégico do Balanced Scorecard representa graficamente as relações de causa e efeito entre os objetivos estratégicos.\n\nEstá correto o que se afirma em:",
       "alternativas": [
@@ -1914,7 +1557,7 @@
     },
     {
       "id": "adm-0087",
-      "topico": "1.2.2",
+      "topico": "1.3.2",
       "tipo": "multipla",
       "enunciado": "A Coordenação-Geral de Gestão de Pessoas de um órgão elaborou, para os próximos dois anos, um plano de capacitação de sua força de trabalho, derivado do objetivo estratégico de fortalecer competências técnicas.\n\nEsse plano caracteriza-se como:",
       "alternativas": [
@@ -1937,7 +1580,7 @@
     },
     {
       "id": "adm-0088",
-      "topico": "1.2.2",
+      "topico": "1.3.2",
       "tipo": "multipla",
       "enunciado": "Sobre a função do planejamento tático na estrutura de planejamento organizacional, é correto afirmar que:",
       "alternativas": [
@@ -1960,7 +1603,7 @@
     },
     {
       "id": "adm-0089",
-      "topico": "1.2.2",
+      "topico": "1.3.2",
       "tipo": "multipla",
       "enunciado": "Assinale a opção que apresenta exemplos de planos tipicamente situados no nível tático de planejamento.",
       "alternativas": [
@@ -1982,7 +1625,7 @@
     },
     {
       "id": "adm-0090",
-      "topico": "1.2.2",
+      "topico": "1.3.2",
       "tipo": "multipla",
       "enunciado": "Quanto ao grau de incerteza enfrentado em cada nível de planejamento, é correto afirmar que:",
       "alternativas": [
@@ -2004,7 +1647,7 @@
     },
     {
       "id": "adm-0091",
-      "topico": "1.2.2",
+      "topico": "1.3.2",
       "tipo": "multipla",
       "enunciado": "Um plano tático elaborado por determinada diretoria mostrou-se incompatível com o plano tático de outra diretoria, gerando conflito na alocação de recursos.\n\nEssa situação revela falha na observância do princípio do planejamento:",
       "alternativas": [
@@ -2026,7 +1669,7 @@
     },
     {
       "id": "adm-0092",
-      "topico": "1.2.3",
+      "topico": "1.3.3",
       "tipo": "multipla",
       "enunciado": "Sobre as características do planejamento operacional, é correto afirmar que:",
       "alternativas": [
@@ -2048,7 +1691,7 @@
     },
     {
       "id": "adm-0093",
-      "topico": "1.2.3",
+      "topico": "1.3.3",
       "tipo": "multipla",
       "enunciado": "Os planos operacionais são classificados conforme o elemento a que se relacionam.\n\nO plano que correlaciona atividades a um cronograma, estabelecendo quando cada etapa deve ser realizada, relaciona-se ao elemento:",
       "alternativas": [
@@ -2071,7 +1714,7 @@
     },
     {
       "id": "adm-0094",
-      "topico": "1.2.3",
+      "topico": "1.3.3",
       "tipo": "multipla",
       "enunciado": "Uma unidade representou graficamente, por meio de símbolos padronizados, a sequência de etapas do processo de análise de requerimentos, indicando decisões, documentos e responsáveis em cada fase.\n\nEssa representação corresponde a:",
       "alternativas": [
@@ -2094,7 +1737,7 @@
     },
     {
       "id": "adm-0095",
-      "topico": "1.2.3",
+      "topico": "1.3.3",
       "tipo": "multipla",
       "enunciado": "Assinale a opção que associa corretamente o nível de planejamento ao produto que dele resulta.",
       "alternativas": [
@@ -2116,7 +1759,7 @@
     },
     {
       "id": "adm-0096",
-      "topico": "1.2.3",
+      "topico": "1.3.3",
       "tipo": "multipla",
       "enunciado": "Analise as afirmativas a seguir, sobre o planejamento operacional.\n\nI. É voltado ao curto prazo e tem caráter analítico e detalhado.\nII. Produz planos que orientam diretamente a execução das tarefas, com elevado grau de padronização.\nIII. Por tratar de rotinas, dispensa qualquer forma de controle sobre os resultados alcançados.\n\nEstá correto o que se afirma em:",
       "alternativas": [
@@ -2137,99 +1780,8 @@
       "fonte": "inédita"
     },
     {
-      "id": "adm-0097",
-      "topico": "1.2.4",
-      "tipo": "multipla",
-      "enunciado": "A Administração por Objetivos (APO) foi difundida a partir da obra de:",
-      "alternativas": [
-        "Frederick Taylor, em Princípios de Administração Científica.",
-        "Henri Fayol, em Administração Industrial e Geral.",
-        "Elton Mayo, a partir da experiência de Hawthorne.",
-        "Peter Drucker, em A Prática da Administração de Empresas, publicada em 1954, no contexto da Teoria Neoclássica.",
-        "Max Weber, em Economia e Sociedade."
-      ],
-      "correta": 3,
-      "comentario": "A APO surge com Peter Drucker, em 1954, e se consolida como desdobramento prático da Teoria Neoclássica, com seu deslocamento da ênfase nos meios para a ênfase nos resultados. Em vez de controlar como o trabalho é feito, a organização passa a pactuar o que deve ser alcançado e a avaliar o desempenho pelo cumprimento dos objetivos.",
-      "fundamento": "Drucker, The Practice of Management (1954); Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "apo",
-        "drucker",
-        "neoclassica"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0098",
-      "topico": "1.2.4",
-      "tipo": "multipla",
-      "enunciado": "Assinale a opção que NÃO corresponde a uma característica da Administração por Objetivos.",
-      "alternativas": [
-        "Fixação unilateral dos objetivos pela alta administração, cabendo aos subordinados apenas executá-los.",
-        "Estabelecimento conjunto de objetivos entre o gerente e seu superior.",
-        "Interligação entre os objetivos das diversas unidades e posições.",
-        "Ênfase na mensuração e no controle dos resultados alcançados.",
-        "Contínua avaliação, revisão e reciclagem dos planos."
-      ],
-      "correta": 0,
-      "comentario": "A fixação unilateral contraria a essência da APO, que se assenta na negociação dos objetivos entre gerente e subordinado. São características do modelo: estabelecimento conjunto de objetivos, definição de objetivos por departamento e por posição, interligação entre eles, ênfase na mensuração e no controle de resultados, avaliação e reciclagem contínuas, participação atuante das gerências e apoio intensivo do staff.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "apo",
-        "caracteristicas"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0099",
-      "topico": "1.2.4",
-      "tipo": "multipla",
-      "enunciado": "Em um órgão que adota a Administração por Objetivos, um coordenador e seu superior pactuaram metas para o exercício; ao final do período, o desempenho foi avaliado pelo grau de alcance dessas metas, e novas metas foram negociadas para o ciclo seguinte.\n\nEsse encadeamento corresponde:",
-      "alternativas": [
-        "à departamentalização por objetivos.",
-        "ao ciclo da APO, caracterizado pela fixação conjunta de objetivos, pelo acompanhamento do desempenho, pela avaliação dos resultados e pela reciclagem dos objetivos para o período seguinte.",
-        "ao ciclo PDCA aplicado à produção industrial.",
-        "à avaliação de desempenho por escalas gráficas.",
-        "ao processo de recrutamento interno por competências."
-      ],
-      "correta": 1,
-      "comentario": "A APO opera em ciclos: pactuam-se os objetivos, acompanha-se o desempenho ao longo do período, avaliam-se os resultados e, a partir deles, redefinem-se os objetivos do ciclo seguinte. É essa reciclagem que diferencia a APO de uma simples fixação anual de metas, dando ao modelo caráter contínuo e adaptativo.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "apo",
-        "ciclo",
-        "reciclagem"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0100",
-      "topico": "1.2.4",
-      "tipo": "multipla",
-      "enunciado": "A Administração por Objetivos recebeu críticas relevantes na literatura.\n\nAssinale a opção que apresenta crítica pertinente ao modelo.",
-      "alternativas": [
-        "Desprezo absoluto pelos resultados organizacionais, em favor dos processos internos.",
-        "Impossibilidade de aplicação em organizações privadas com fins lucrativos.",
-        "Incompatibilidade com a existência de hierarquia na organização.",
-        "Ausência de qualquer mecanismo de avaliação de desempenho.",
-        "Supervalorização de resultados facilmente quantificáveis, excesso de papelório e risco de transformar-se em administração por pressão, com cobrança desmedida sobre as pessoas."
-      ],
-      "correta": 4,
-      "comentario": "As críticas mais frequentes à APO apontam a ênfase excessiva em metas quantificáveis, em detrimento de resultados relevantes porém de difícil mensuração; a burocratização do processo, com proliferação de formulários e relatórios; e a degeneração em administração por pressão, quando a negociação de objetivos se converte em imposição e cobrança. Nenhuma dessas críticas nega a importância dos resultados, que é o mérito do modelo.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "media",
-      "tags": [
-        "apo",
-        "criticas",
-        "administracao-por-pressao"
-      ],
-      "fonte": "inédita"
-    },
-    {
       "id": "adm-0101",
-      "topico": "1.2.4",
+      "topico": "1.5.1.1",
       "tipo": "multipla",
       "enunciado": "Na hierarquia de objetivos apresentada pela Teoria Neoclássica, os objetivos organizacionais desdobram-se em instrumentos cada vez mais específicos.\n\nAssinale a opção que apresenta corretamente esse desdobramento.",
       "alternativas": [
@@ -2252,7 +1804,7 @@
     },
     {
       "id": "adm-0102",
-      "topico": "1.2.4",
+      "topico": "1.5.1",
       "tipo": "multipla",
       "enunciado": "A aplicação da lógica da Administração por Objetivos ao setor público encontra expressão constitucional no instrumento que amplia a autonomia gerencial, orçamentária e financeira de órgãos e entidades mediante a fixação de metas de desempenho.\n\nEsse instrumento é:",
       "alternativas": [
@@ -2275,7 +1827,7 @@
     },
     {
       "id": "adm-0103",
-      "topico": "1.2.5",
+      "topico": "1.2.1",
       "tipo": "multipla",
       "enunciado": "Djalma de Oliveira distingue o planejamento de noções que com ele costumam ser confundidas.\n\nA situação em que o futuro tende a ser diferente do passado, mas sobre cujo processo e desenvolvimento a organização não tem nenhum controle, corresponde a:",
       "alternativas": [
@@ -2299,7 +1851,7 @@
     },
     {
       "id": "adm-0104",
-      "topico": "1.2.5",
+      "topico": "1.2.1",
       "tipo": "multipla",
       "enunciado": "Russell Ackoff identifica filosofias que orientam o processo de planejamento.\n\nA filosofia da otimização caracteriza-se por:",
       "alternativas": [
@@ -2322,7 +1874,7 @@
     },
     {
       "id": "adm-0105",
-      "topico": "1.2.5",
+      "topico": "1.2.1",
       "tipo": "multipla",
       "enunciado": "Entre os princípios gerais do planejamento, o que enuncia que o planejamento pode provocar modificações nas características e atividades da empresa, alcançando pessoas, tecnologia e sistemas, é o princípio:",
       "alternativas": [
@@ -2344,7 +1896,7 @@
     },
     {
       "id": "adm-0106",
-      "topico": "1.2.5",
+      "topico": "1.2.1",
       "tipo": "multipla",
       "enunciado": "Assinale a opção que distingue corretamente planejamento e plano.",
       "alternativas": [
@@ -2367,7 +1919,7 @@
     },
     {
       "id": "adm-0107",
-      "topico": "1.2.5",
+      "topico": "1.2.1",
       "tipo": "multipla",
       "enunciado": "Koontz e O'Donnell apontam, entre os princípios do planejamento, o princípio da mudança de navegação.\n\nEsse princípio significa que:",
       "alternativas": [
@@ -2385,705 +1937,6 @@
         "mudanca-de-navegacao",
         "flexibilidade",
         "koontz"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0108",
-      "topico": "1.2.6",
-      "tipo": "multipla",
-      "enunciado": "Na análise de um projeto, costuma-se distinguir o aspecto econômico do aspecto financeiro.\n\nEssa distinção significa que:",
-      "alternativas": [
-        "ambos tratam da mesma questão, variando apenas a terminologia empregada.",
-        "o aspecto econômico cuida da existência de recursos em caixa, e o financeiro, da geração de benefícios à sociedade.",
-        "o aspecto econômico avalia se os benefícios gerados superam os custos incorridos, considerando o valor produzido e a melhor alocação dos recursos; o aspecto financeiro examina a disponibilidade, a origem e o fluxo dos recursos necessários à execução e à manutenção do projeto.",
-        "o aspecto econômico aplica-se apenas a projetos privados, e o financeiro, apenas a projetos públicos.",
-        "o aspecto financeiro é dispensável quando o projeto apresentar resultado econômico positivo."
-      ],
-      "correta": 2,
-      "comentario": "A distinção é essencial: o exame econômico pergunta se vale a pena — se os benefícios superam os custos e se os recursos estão sendo bem alocados. O exame financeiro pergunta se é possível pagar — de onde virão os recursos, em que momento e se o fluxo de caixa sustenta a execução e a operação posterior. Um projeto economicamente vantajoso pode ser financeiramente inviável, e vice-versa.",
-      "fundamento": "Doutrina de análise de projetos e planejamento governamental.",
-      "dificuldade": "media",
-      "tags": [
-        "aspecto-economico",
-        "aspecto-financeiro",
-        "analise-de-projetos"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0109",
-      "topico": "1.2.6",
-      "tipo": "multipla",
-      "enunciado": "Determinado projeto de modernização foi considerado tecnicamente viável e economicamente vantajoso, mas sua implantação foi inviabilizada porque o órgão não dispunha de quadro de pessoal qualificado nem de estrutura de governança capaz de conduzi-lo.\n\nA deficiência identificada situa-se no aspecto:",
-      "alternativas": [
-        "técnico.",
-        "econômico.",
-        "financeiro.",
-        "jurídico.",
-        "administrativo, relativo à capacidade institucional — estrutura, processos, competências e pessoal — necessária à execução e à sustentação do projeto."
-      ],
-      "correta": 4,
-      "comentario": "O aspecto administrativo trata da capacidade institucional de executar: estrutura organizacional, processos de trabalho, sistemas de gestão, competências e disponibilidade de pessoal. É exame frequentemente negligenciado no setor público, onde projetos bem concebidos do ponto de vista técnico e econômico fracassam por ausência de capacidade de implementação.",
-      "fundamento": "Doutrina de análise de projetos e planejamento governamental.",
-      "dificuldade": "media",
-      "tags": [
-        "aspecto-administrativo",
-        "capacidade-institucional"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0110",
-      "topico": "1.2.6",
-      "tipo": "multipla",
-      "enunciado": "No exame dos aspectos técnicos de um plano ou projeto, avalia-se principalmente:",
-      "alternativas": [
-        "a taxa interna de retorno e o valor presente líquido do investimento.",
-        "a adequação da solução proposta do ponto de vista tecnológico e operacional, incluindo especificações, métodos construtivos, tecnologia disponível, escala, localização e requisitos de engenharia.",
-        "a origem dos recursos orçamentários e o cronograma de desembolso.",
-        "a existência de amparo legal para a contratação pretendida.",
-        "o grau de aceitação do projeto pela população beneficiária."
-      ],
-      "correta": 1,
-      "comentario": "O exame técnico responde se a solução funciona: verifica tecnologia disponível, especificações, métodos, escala de produção, localização e requisitos de engenharia. Retorno e valor presente líquido pertencem ao exame econômico-financeiro; origem de recursos e desembolso, ao financeiro; amparo legal, ao jurídico; e aceitação social, à análise de viabilidade política e social.",
-      "fundamento": "Doutrina de análise de projetos e planejamento governamental.",
-      "dificuldade": "facil",
-      "tags": [
-        "aspecto-tecnico",
-        "viabilidade"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0111",
-      "topico": "1.2.6",
-      "tipo": "multipla",
-      "enunciado": "Analise as afirmativas a seguir, sobre os aspectos considerados no planejamento de projetos.\n\nI. Um projeto pode ser economicamente vantajoso e, ainda assim, financeiramente inviável, por insuficiência ou inadequação do fluxo de recursos no momento necessário.\nII. O aspecto administrativo diz respeito à capacidade institucional de executar e sustentar o projeto.\nIII. A viabilidade técnica, por si só, assegura o êxito do projeto, tornando dispensáveis os demais exames.\n\nEstá correto o que se afirma em:",
-      "alternativas": [
-        "I, apenas.",
-        "I e II, apenas.",
-        "II e III, apenas.",
-        "III, apenas.",
-        "I, II e III."
-      ],
-      "correta": 1,
-      "comentario": "I e II estão corretas. III está errada: os aspectos são complementares e cumulativos. Um projeto tecnicamente perfeito pode fracassar por falta de recursos no momento certo, por ausência de capacidade institucional para executá-lo ou por não gerar benefícios que justifiquem seus custos. A análise de viabilidade só é conclusiva quando integra todas essas dimensões.",
-      "fundamento": "Doutrina de análise de projetos e planejamento governamental.",
-      "dificuldade": "facil",
-      "tags": [
-        "aspectos",
-        "viabilidade",
-        "analise-integrada"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0112",
-      "topico": "1.3.1",
-      "tipo": "multipla",
-      "enunciado": "Na Delegacia da Receita Federal de um município, o servidor Carlos recebe, com frequência, determinações do chefe da Seção de Fiscalização e do chefe da Seção de Arrecadação. Como as orientações muitas vezes são conflitantes, Carlos não sabe qual priorizar, e suas tarefas atrasam.\n\nÀ luz dos princípios clássicos de organização, a situação descrita evidencia a violação, principalmente, do princípio da:",
-      "alternativas": [
-        "amplitude administrativa.",
-        "unidade de comando.",
-        "unidade de direção.",
-        "especialização.",
-        "equidade."
-      ],
-      "correta": 1,
-      "comentario": "A unidade de comando determina que cada subordinado receba ordens de um único chefe. Carlos tem dois chefes dando ordens — violação direta desse princípio. A) Errada. Amplitude administrativa trata de quantos subordinados um chefe consegue supervisionar, e não de quantos chefes um subordinado tem. C) Errada. É a pegadinha principal: a unidade de direção se refere a um conjunto de atividades com o mesmo objetivo, que deve ter um só plano e um só chefe. O foco do enunciado é a pessoa de Carlos. D) Errada. Especialização trata da divisão do trabalho em tarefas específicas. E) Errada. Equidade é tratar os empregados com justiça e benevolência.",
-      "fundamento": "Fayol, Administração Industrial e Geral; Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "media",
-      "tags": [
-        "fayol",
-        "unidade-de-comando",
-        "principios-de-organizacao"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0113",
-      "topico": "1.3.1",
-      "tipo": "multipla",
-      "enunciado": "Uma organização pública com 600 servidores decidiu aumentar a amplitude de controle de suas chefias, que passarão de 5 para 15 subordinados diretos por chefe, mantido o total de servidores.\n\nMantidos os demais fatores constantes, a tendência esperada dessa mudança é:",
-      "alternativas": [
-        "o aumento do número de níveis hierárquicos, tornando a estrutura mais alta.",
-        "a redução do número de níveis hierárquicos, tornando a estrutura mais achatada e conferindo maior autonomia aos subordinados.",
-        "a intensificação da supervisão direta sobre cada servidor.",
-        "o aumento dos custos administrativos com cargos de chefia.",
-        "a maior lentidão no fluxo de comunicação entre a cúpula e a base."
-      ],
-      "correta": 1,
-      "comentario": "Se cada chefe passa a coordenar mais pessoas e o total de servidores não muda, são necessárias menos chefias e menos níveis. A estrutura fica achatada, e cada subordinado recebe supervisão menos intensa, o que exige e favorece mais autonomia. A) Errada. Amplitude ampla reduz níveis; mais níveis decorrem de amplitude estreita. C) Errada. Com mais subordinados por chefe, a supervisão de cada um tende a ser menos intensa. D) Errada. Menos chefias significam redução de custos administrativos. E) Errada. Com menos níveis, a comunicação tende a ficar mais rápida.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "media",
-      "tags": [
-        "amplitude-de-controle",
-        "niveis-hierarquicos",
-        "estrutura-achatada"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0114",
-      "topico": "1.3.1",
-      "tipo": "multipla",
-      "enunciado": "O gestor de uma unidade de atendimento precisa definir a amplitude de controle adequada para as suas equipes.\n\nAssinale a situação que mais favorece a adoção de uma amplitude de controle ampla.",
-      "alternativas": [
-        "Equipe recém-contratada, com pouco treinamento e sem manuais de procedimentos.",
-        "Tarefas complexas, pouco padronizadas e muito diferentes entre si.",
-        "Subordinados geograficamente dispersos e sem sistemas de comunicação eficientes.",
-        "Tarefas rotineiras, padronizadas e semelhantes, executadas por servidores experientes.",
-        "Necessidade de coordenação intensa e constante entre os subordinados."
-      ],
-      "correta": 3,
-      "comentario": "Amplitude ampla funciona quando o chefe não precisa intervir muito: tarefas simples, repetitivas e parecidas, padronização e equipe experiente. As alternativas A, B, C e E descrevem fatores que exigem mais supervisão (pouca experiência, complexidade, dispersão sem comunicação e alta necessidade de coordenação), favorecendo amplitude estreita.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "amplitude-de-controle",
-        "principios-de-organizacao"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0115",
-      "topico": "1.3.1",
-      "tipo": "multipla",
-      "enunciado": "Analise as afirmativas a seguir, relativas a autoridade, responsabilidade e delegação.\n\nI. A autoridade é o direito formal de dar ordens e tomar decisões, sendo inerente ao cargo, e não à pessoa que o ocupa.\nII. Ao delegar uma tarefa, o superior transfere integralmente a responsabilidade ao subordinado, ficando isento de responder por eventuais falhas na sua execução.\nIII. Segundo a teoria clássica, a autoridade atribuída a um cargo deve ser compatível com a responsabilidade a ele exigida.\n\nEstá correto o que se afirma em:",
-      "alternativas": [
-        "I, apenas.",
-        "II, apenas.",
-        "I e III, apenas.",
-        "II e III, apenas.",
-        "I, II e III."
-      ],
-      "correta": 2,
-      "comentario": "I – Certa. Autoridade é formal e pertence ao cargo (quem assume o cargo, assume a autoridade). II – Errada. Na delegação transfere-se autoridade, mas a responsabilidade final permanece com quem delegou. O chefe continua respondendo por ter escolhido e supervisionado o delegado. III – Certa. É a ideia de paridade entre autoridade e responsabilidade.",
-      "fundamento": "Fayol; Urwick; Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "media",
-      "tags": [
-        "autoridade",
-        "responsabilidade",
-        "delegacao"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0116",
-      "topico": "1.3.1",
-      "tipo": "multipla",
-      "enunciado": "Para acelerar a solução de casos urgentes, os chefes das seções de Fiscalização e de Arrecadação de uma Delegacia, que ocupam o mesmo nível hierárquico, passaram a tratar diretamente entre si dos assuntos comuns, com o conhecimento e a concordância do Delegado, sem que cada demanda precisasse subir até ele.\n\nCom base na teoria de Fayol, essa prática:",
-      "alternativas": [
-        "viola o princípio da cadeia escalar e deve ser proibida.",
-        "corresponde à chamada \"ponte\" ou passarela de Fayol, admitida para agilizar a comunicação, desde que os superiores tenham conhecimento.",
-        "caracteriza a adoção de uma estrutura matricial.",
-        "viola o princípio da unidade de comando, pois os chefes passam a receber ordens um do outro.",
-        "é um exemplo de organização informal, por não estar prevista em nenhum documento."
-      ],
-      "correta": 1,
-      "comentario": "Fayol defendia a cadeia escalar, mas reconhecia que ela podia tornar a comunicação lenta. Por isso admitiu a ponte (passarela): comunicação lateral entre pessoas do mesmo nível, com autorização/conhecimento dos superiores. A) Errada. A ponte é justamente a exceção aceita pelo próprio Fayol. C) Errada. Matricial envolve dupla subordinação (funcional + projeto), o que não ocorre. D) Errada. Os chefes não dão ordens um ao outro; apenas se comunicam. E) Errada. A prática foi autorizada pelo Delegado, portanto tem respaldo formal.",
-      "fundamento": "Fayol, Administração Industrial e Geral; Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "media",
-      "tags": [
-        "fayol",
-        "cadeia-escalar",
-        "ponte-de-fayol"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0117",
-      "topico": "1.3.1",
-      "tipo": "multipla",
-      "enunciado": "Em uma Alfândega, servidores de diferentes setores costumam se reunir no intervalo para trocar informações sobre procedimentos. Com o tempo, um servidor experiente passou a ser procurado por todos para tirar dúvidas, embora não ocupe cargo de chefia.\n\nSobre o fenômeno descrito, assinale a afirmativa correta.",
-      "alternativas": [
-        "Trata-se da organização formal, pois envolve atividades relacionadas ao trabalho.",
-        "Trata-se da organização informal, que surge espontaneamente das relações entre as pessoas, não aparece no organograma e pode tanto apoiar quanto prejudicar os objetivos formais.",
-        "A organização informal deve ser eliminada pela chefia, pois sempre contraria a hierarquia.",
-        "O servidor procurado pelos colegas passa a deter autoridade formal sobre eles.",
-        "Esse tipo de relação só ocorre em organizações privadas."
-      ],
-      "correta": 1,
-      "comentario": "As relações espontâneas, as lideranças não oficiais e os grupos que não constam do organograma formam a organização informal. Ela pode ser uma aliada (agiliza a troca de conhecimento) ou um problema (boatos, resistência a mudanças). A) Errada. Falar de trabalho não torna a relação formal; formal é o que foi planejado e oficializado. C) Errada. A organização informal não pode ser eliminada e nem sempre é negativa. D) Errada. O servidor tem liderança informal (influência), não autoridade formal. E) Errada. Ocorre em qualquer organização, pública ou privada.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "organizacao-informal",
-        "organizacao-formal"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0118",
-      "topico": "1.3.2",
-      "tipo": "multipla",
-      "enunciado": "Em determinada organização, cada trabalhador recebe orientações de diversos supervisores especializados: um orienta sobre métodos de trabalho, outro sobre controle de qualidade e outro sobre prazos. Embora as decisões sejam tomadas por especialistas, os trabalhadores relatam dúvidas sobre a quem devem obedecer quando as orientações divergem.\n\nO tipo de estrutura descrito é a:",
-      "alternativas": [
-        "estrutura linear.",
-        "estrutura funcional.",
-        "estrutura linha-staff.",
-        "estrutura matricial.",
-        "estrutura divisional."
-      ],
-      "correta": 1,
-      "comentario": "A estrutura funcional (Taylor) divide a autoridade por especialidade. O trabalhador recebe ordens de vários especialistas, o que gera a principal desvantagem: perda da unidade de comando. A) Errada. Na linear há um único chefe por subordinado. C) Errada. Na linha-staff os especialistas (staff) apenas aconselham; não dão ordens aos executores. D) Errada. A matricial envolve dois chefes: o da área funcional e o do projeto/produto. O enunciado traz vários supervisores por especialidade de tarefa, sem projetos. E) Errada. A divisional cria divisões autônomas por produto, região ou cliente.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "estrutura-funcional",
-        "taylor",
-        "tipos-de-estrutura"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0119",
-      "topico": "1.3.2",
-      "tipo": "multipla",
-      "enunciado": "A respeito da estrutura linha-staff, assinale a afirmativa correta.",
-      "alternativas": [
-        "Os órgãos de staff possuem autoridade de comando sobre os órgãos de linha, em sua área de especialidade.",
-        "Os órgãos de staff prestam assessoria, consultoria e recomendações, sem autoridade linear sobre os órgãos de execução, o que preserva a unidade de comando.",
-        "Essa estrutura elimina os conflitos entre especialistas e executores, por separar claramente suas funções.",
-        "Trata-se de estrutura típica de organizações muito pequenas, pela sua simplicidade.",
-        "Os órgãos de staff são responsáveis pelas atividades-fim da organização."
-      ],
-      "correta": 1,
-      "comentario": "O staff aconselha; a linha decide e executa. Como o staff não dá ordens, cada executor continua com um único chefe (unidade de comando preservada). A) Errada. Dar autoridade de comando ao especialista seria a lógica da estrutura funcional. C) Errada. O conflito linha x staff é justamente a desvantagem mais citada dessa estrutura. D) Errada. É típica de organizações de médio e grande porte; para as pequenas, a linear basta. E) Errada. Atividades-fim são da linha; o staff atua em apoio.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "linha-staff",
-        "assessoria",
-        "tipos-de-estrutura"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0120",
-      "topico": "1.3.2",
-      "tipo": "multipla",
-      "enunciado": "Uma organização atua em ambiente marcado por mudanças tecnológicas rápidas e constante necessidade de inovação.\n\nSegundo os estudos de Burns e Stalker, a estrutura mais adequada a esse contexto apresenta:",
-      "alternativas": [
-        "alta formalização, hierarquia rígida e comunicação predominantemente vertical.",
-        "centralização das decisões na cúpula e tarefas fixas e altamente especializadas.",
-        "descentralização das decisões, baixa formalização e comunicação lateral, com tarefas redefinidas conforme a necessidade.",
-        "grande número de níveis hierárquicos e amplitude de controle reduzida.",
-        "padronização dos processos de trabalho como principal mecanismo de coordenação."
-      ],
-      "correta": 2,
-      "comentario": "Ambiente instável pede estrutura orgânica: flexível, descentralizada, com pouca formalização e comunicação horizontal. As alternativas A, B, D e E descrevem características da estrutura mecanicista, adequada a ambientes estáveis e previsíveis.",
-      "fundamento": "Burns e Stalker; Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "mecanicista",
-        "organica",
-        "burns-e-stalker"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0121",
-      "topico": "1.3.2",
-      "tipo": "multipla",
-      "enunciado": "Para implantar um novo sistema de controle aduaneiro, um órgão público montou uma equipe com servidores das áreas de tecnologia, fiscalização e arrecadação. Durante o projeto, cada servidor permanece vinculado ao chefe de sua área de origem e, ao mesmo tempo, responde ao gerente do projeto.\n\nA principal desvantagem associada ao tipo de estrutura descrito é:",
-      "alternativas": [
-        "a dificuldade de adaptação a mudanças no ambiente.",
-        "a ambiguidade de autoridade decorrente da dupla subordinação, que pode gerar conflitos.",
-        "o excesso de níveis hierárquicos, que torna a comunicação lenta.",
-        "a ausência de especialização técnica dos membros da equipe.",
-        "a impossibilidade de compartilhar especialistas entre diferentes projetos."
-      ],
-      "correta": 1,
-      "comentario": "O caso descreve a estrutura matricial: cada membro tem dois chefes (funcional e de projeto). A desvantagem típica é a dupla subordinação, que contraria a unidade de comando e gera disputas de poder. A) Errada. Flexibilidade é uma vantagem da matricial. C) Errada. A matricial não se caracteriza por excesso de níveis. D) Errada. Ela justamente reúne especialistas de várias áreas. E) Errada. O compartilhamento de especialistas é uma vantagem da matricial.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "estrutura-matricial",
-        "dupla-subordinacao"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0122",
-      "topico": "1.3.2",
-      "tipo": "multipla",
-      "enunciado": "Na abordagem de Vasconcellos e Hemsley, a estrutura organizacional é composta pelos sistemas de responsabilidade, de autoridade, de comunicação e de decisão.\n\nAs definições sobre amplitude de controle, número de níveis hierárquicos, delegação e grau de centralização integram o sistema de:",
-      "alternativas": [
-        "responsabilidade.",
-        "autoridade.",
-        "comunicação.",
-        "decisão.",
-        "objetivos."
-      ],
-      "correta": 1,
-      "comentario": "O sistema de autoridade trata da distribuição do poder: amplitude, níveis hierárquicos, delegação e centralização/descentralização. A) Errada. O sistema de responsabilidade trata da distribuição de atividades: departamentalização, linha e assessoria e especialização. C) Errada. O de comunicação trata dos fluxos de informação. D) Errada. O de decisão trata de quem decide com base nas informações. E) Errada. Não é um dos quatro sistemas dessa abordagem.",
-      "fundamento": "Vasconcellos e Hemsley, Estrutura das Organizações.",
-      "dificuldade": "media",
-      "tags": [
-        "vasconcellos-e-hemsley",
-        "sistema-de-autoridade",
-        "componentes-da-estrutura"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0123",
-      "topico": "1.3.2",
-      "tipo": "multipla",
-      "enunciado": "Um hospital universitário tem seu trabalho dominado por médicos e enfermeiros altamente qualificados, que possuem grande autonomia técnica. A coordenação entre eles ocorre principalmente porque todos foram formados segundo padrões profissionais semelhantes.\n\nDe acordo com Mintzberg, essa organização se enquadra na configuração denominada:",
-      "alternativas": [
-        "estrutura simples.",
-        "burocracia mecanizada.",
-        "burocracia profissional.",
-        "forma divisionalizada.",
-        "adhocracia."
-      ],
-      "correta": 2,
-      "comentario": "Na burocracia profissional, o núcleo operacional é formado por profissionais especializados, e a coordenação se dá pela padronização das habilidades (a formação deles). A) Errada. Estrutura simples usa supervisão direta. B) Errada. Burocracia mecanizada usa padronização dos processos de trabalho. D) Errada. Forma divisionalizada usa padronização dos resultados. E) Errada. Adhocracia usa ajustamento mútuo.",
-      "fundamento": "Mintzberg, Criando Organizações Eficazes.",
-      "dificuldade": "media",
-      "tags": [
-        "mintzberg",
-        "burocracia-profissional",
-        "configuracoes"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0124",
-      "topico": "1.3.2",
-      "tipo": "multipla",
-      "enunciado": "Uma organização pública alterou sua estratégia, passando a priorizar o atendimento digital ao cidadão. Em seguida, reformulou unidades, cargos e fluxos para viabilizar a nova orientação.\n\nA relação entre estratégia e estrutura descrita no caso está de acordo com a ideia de que:",
-      "alternativas": [
-        "a estratégia segue a estrutura, que deve permanecer estável.",
-        "a estrutura segue a estratégia, devendo ajustar-se a ela.",
-        "a estrutura independe da estratégia e do ambiente.",
-        "existe uma estrutura ideal, aplicável a qualquer organização.",
-        "a estrutura deve ser definida antes do planejamento estratégico."
-      ],
-      "correta": 1,
-      "comentario": "Alfred Chandler concluiu que a estrutura segue a estratégia: quando a estratégia muda, a estrutura deve ser adaptada para executá-la. A e E) Erradas. Invertem a relação. C e D) Erradas. Contrariam a abordagem contingencial: a estrutura depende da estratégia, do ambiente, da tecnologia e do tamanho; não há modelo único ideal.",
-      "fundamento": "Chandler, Strategy and Structure; Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "chandler",
-        "estrategia-e-estrutura",
-        "contingencia"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0125",
-      "topico": "1.3.3",
-      "tipo": "multipla",
-      "enunciado": "Um órgão de administração tributária reorganizou suas unidades locais: criou uma unidade exclusiva para acompanhar os contribuintes de maior capacidade econômica do país, uma unidade voltada ao atendimento de pessoas físicas e outra dedicada a microempresas.\n\nO critério de departamentalização adotado foi:",
-      "alternativas": [
-        "funcional.",
-        "por produto.",
-        "geográfico.",
-        "por clientela.",
-        "por processo."
-      ],
-      "correta": 3,
-      "comentario": "As unidades foram criadas segundo o tipo de público atendido (grandes contribuintes, pessoas físicas, microempresas) — critério de clientela. A) Errada. Funcional agruparia por área de conhecimento (fiscalização, arrecadação etc.). B) Errada. Produto agruparia pelo que é entregue (tipo de serviço ou tributo). C) Errada. Geográfico agruparia por região. E) Errada. Processo agruparia por etapas de uma sequência.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "departamentalizacao",
-        "clientela"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0126",
-      "topico": "1.3.3",
-      "tipo": "multipla",
-      "enunciado": "Uma central de tratamento de documentos foi estruturada nas seguintes seções: Recepção, Digitalização, Conferência e Arquivamento. Cada documento percorre essas seções, nessa ordem, até a conclusão do trabalho.\n\nEsse arranjo corresponde à departamentalização:",
-      "alternativas": [
-        "por projeto.",
-        "por processo.",
-        "por clientela.",
-        "matricial.",
-        "por quantidade."
-      ],
-      "correta": 1,
-      "comentario": "As seções correspondem a etapas sequenciais de um mesmo fluxo de trabalho: departamentalização por processo. A) Errada. Não há empreendimento temporário com prazo. C) Errada. As seções não se diferenciam pelo tipo de cliente. D) Errada. Não há dupla subordinação. E) Errada. Por quantidade seria agrupar um número fixo de pessoas sob um chefe.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "departamentalizacao",
-        "processo"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0127",
-      "topico": "1.3.3",
-      "tipo": "multipla",
-      "enunciado": "Sobre a departamentalização funcional, assinale a afirmativa correta.",
-      "alternativas": [
-        "É especialmente indicada para ambientes instáveis, que exigem rápida adaptação.",
-        "Favorece a especialização e a economia de escala, mas pode gerar visão limitada dos membros e dificuldade de coordenação entre departamentos.",
-        "Tem como principal desvantagem a duplicação de recursos entre as unidades.",
-        "Orienta toda a estrutura para as necessidades específicas de cada grupo de clientes.",
-        "É uma forma temporária de agrupamento, extinta ao fim do objetivo."
-      ],
-      "correta": 1,
-      "comentario": "Reunir especialistas da mesma área gera especialização e economia de escala, mas cada departamento tende a olhar só para sua função, dificultando a coordenação. A) Errada. A funcional é indicada para ambientes estáveis. C) Errada. Duplicação de recursos é desvantagem típica da departamentalização por produto (e também geográfica e por clientela). A funcional, ao contrário, concentra recursos. D) Errada. Essa é a lógica da departamentalização por clientela. E) Errada. Essa é a lógica da departamentalização por projeto.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "departamentalizacao",
-        "funcional"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0128",
-      "topico": "1.3.3",
-      "tipo": "multipla",
-      "enunciado": "Uma empresa estatal, organizada em diretorias funcionais (Produção, Comercial, Finanças), decidiu reorganizar-se em divisões por linha de serviço, cada uma com suas próprias equipes de produção, vendas e finanças.\n\nA tendência esperada dessa mudança é:",
-      "alternativas": [
-        "reduzir os custos pela eliminação de estruturas em duplicidade.",
-        "aumentar a duplicação de recursos, mas ampliar o foco nos resultados e a responsabilização por cada linha de serviço.",
-        "aumentar a especialização técnica, concentrando os especialistas em um único departamento.",
-        "tornar a organização mais adequada a ambientes estáveis e previsíveis.",
-        "reduzir a autonomia das unidades em relação à cúpula."
-      ],
-      "correta": 1,
-      "comentario": "Na departamentalização por produto/serviço, cada divisão tem suas próprias áreas de apoio, o que gera duplicação de recursos (desvantagem), mas também foco nos resultados e responsabilidade clara por linha de serviço (vantagem). A) Errada. A duplicação aumenta. C) Errada. Concentrar especialistas é característica da funcional; aqui eles serão espalhados pelas divisões. D) Errada. A estrutura por produto é mais adequada a ambientes instáveis. E) Errada. As divisões tendem a ganhar mais autonomia.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "media",
-      "tags": [
-        "departamentalizacao",
-        "produto",
-        "duplicacao-de-recursos"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0129",
-      "topico": "1.3.3",
-      "tipo": "multipla",
-      "enunciado": "Considere que um órgão federal divide o território nacional em regiões, cada uma com uma unidade regional responsável por coordenar as unidades locais nela situadas. Analise as afirmativas sobre esse arranjo.\n\nI. Trata-se de departamentalização geográfica.\nII. Uma vantagem é a possibilidade de adaptar a atuação às características de cada localidade.\nIII. Uma desvantagem é a dificuldade de manter procedimentos uniformes em todo o país.\nIV. Esse critério elimina a necessidade de unidades centrais de coordenação.\n\nEstá correto o que se afirma em:",
-      "alternativas": [
-        "I e II, apenas.",
-        "I, II e III, apenas.",
-        "I, III e IV, apenas.",
-        "II e IV, apenas.",
-        "I, II, III e IV."
-      ],
-      "correta": 1,
-      "comentario": "I – Certa. Agrupar por região/território é o critério geográfico. II – Certa. Proximidade e adaptação às condições locais são a principal vantagem. III – Certa. Cada região tende a desenvolver práticas próprias, o que ameaça a uniformidade. IV – Errada. Justamente pelo risco de falta de uniformidade, as unidades centrais continuam sendo necessárias para normatizar e coordenar.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "media",
-      "tags": [
-        "departamentalizacao",
-        "geografica"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0130",
-      "topico": "1.3.3",
-      "tipo": "multipla",
-      "enunciado": "Em uma grande organização pública, as unidades da sede são divididas por áreas de conhecimento; abaixo delas, há unidades regionais; e, dentro de algumas regionais, há setores específicos para determinados grupos de usuários.\n\nEsse arranjo caracteriza a departamentalização:",
-      "alternativas": [
-        "funcional pura.",
-        "matricial.",
-        "mista.",
-        "por projeto.",
-        "por processo."
-      ],
-      "correta": 2,
-      "comentario": "Quando a organização combina diferentes critérios em diferentes níveis (funcional na sede, geográfico nas regionais, clientela nos setores), a departamentalização é mista (híbrida) — a mais comum na prática. A) Errada. Há mais de um critério. B) Errada. Matricial exige sobreposição simultânea de dois critérios com dupla subordinação, não a combinação em níveis diferentes. D e E) Erradas. Não há projetos temporários nem etapas sequenciais descritos.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "departamentalizacao",
-        "mista"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0131",
-      "topico": "1.3.3",
-      "tipo": "multipla",
-      "enunciado": "Uma secretaria montou uma equipe exclusiva para organizar um grande evento internacional, com duração prevista de dez meses. Ao término do evento, a equipe será desmobilizada.\n\nEm relação ao critério de departamentalização adotado, é correto afirmar que uma de suas desvantagens típicas é:",
-      "alternativas": [
-        "a impossibilidade de concentrar recursos no objetivo.",
-        "a incerteza quanto ao destino dos membros da equipe após a conclusão do trabalho.",
-        "a rigidez decorrente da dependência de uma tecnologia específica.",
-        "a perda da adaptação às condições locais.",
-        "a ausência de prazo definido para a conclusão das atividades."
-      ],
-      "correta": 1,
-      "comentario": "A departamentalização é por projeto (temporária, com objetivo e prazo). Sua desvantagem típica é a incerteza/insegurança sobre o que acontecerá com a equipe quando o projeto terminar. A) Errada. Concentrar recursos no objetivo é uma vantagem do critério por projeto. C) Errada. Rigidez tecnológica é desvantagem da departamentalização por processo. D) Errada. Adaptação local é tema da geográfica. E) Errada. Projetos, por definição, têm prazo definido.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "departamentalizacao",
-        "projeto"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0132",
-      "topico": "1.3.4",
-      "tipo": "multipla",
-      "enunciado": "Um órgão federal possui unidades em todas as capitais e em centenas de municípios. Todas as decisões relevantes, inclusive sobre questões operacionais simples, são tomadas exclusivamente pela direção-geral, em Brasília.\n\nSobre essa organização, é correto afirmar que ela é:",
-      "alternativas": [
-        "descentralizada, pois está presente em todo o território nacional.",
-        "centralizada, pois o grau de descentralização refere-se à distribuição da autoridade decisória, e não à dispersão geográfica das unidades.",
-        "descentralizada, pois a dispersão geográfica implica, necessariamente, delegação de autoridade.",
-        "matricial, pois combina unidades centrais e locais.",
-        "descentralizada quanto às decisões e centralizada quanto à execução."
-      ],
-      "correta": 1,
-      "comentario": "Estar espalhado pelo território (dispersão geográfica) não torna a organização descentralizada. O que define a descentralização é onde as decisões são tomadas. Como tudo é decidido na sede, a organização é centralizada. A e C) Erradas. Caem exatamente na pegadinha de confundir presença territorial com distribuição de poder. D) Errada. Matricial envolve dupla subordinação; não é o caso. E) Errada. Inverte a situação: as decisões é que estão centralizadas; a execução é que ocorre de forma dispersa.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "media",
-      "tags": [
-        "centralizacao",
-        "descentralizacao",
-        "dispersao-geografica"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0133",
-      "topico": "1.3.4",
-      "tipo": "multipla",
-      "enunciado": "Uma organização pública precisa garantir que a interpretação de determinada legislação seja idêntica em todas as suas unidades, evitando que contribuintes em situações iguais recebam tratamentos diferentes.\n\nPara esse tipo de decisão, a alternativa mais coerente com a teoria administrativa é:",
-      "alternativas": [
-        "descentralizar a decisão às unidades locais, para ganhar rapidez.",
-        "centralizar a decisão, pois a centralização favorece a uniformidade de procedimentos e de entendimentos.",
-        "adotar a estrutura funcional, com múltiplas chefias especializadas.",
-        "delegar a decisão a cada servidor, conforme seu entendimento pessoal.",
-        "adotar a departamentalização por clientela para cada interpretação possível."
-      ],
-      "correta": 1,
-      "comentario": "A principal vantagem da centralização é a uniformidade: quando a mesma instância decide, o entendimento é o mesmo para todos. Por isso, decisões normativas e interpretativas costumam ser centralizadas na cúpula. A e D) Erradas. Descentralizar aumentaria o risco de entendimentos divergentes — a principal desvantagem da descentralização. C e E) Erradas. Não resolvem o problema da uniformidade e tratam de outros temas (tipo de estrutura e critério de departamentalização).",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "facil",
-      "tags": [
-        "centralizacao",
-        "uniformidade"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0134",
-      "topico": "1.3.4",
-      "tipo": "multipla",
-      "enunciado": "Analise os fatores a seguir.\n\nI. Ambiente dinâmico, que exige respostas rápidas aos problemas locais.\nII. Decisões de alto custo e elevado risco para a organização.\nIII. Existência de gestores capacitados e confiáveis nos níveis inferiores.\nIV. Grande porte e ampla dispersão geográfica da organização.\n\nFavorecem a descentralização os fatores:",
-      "alternativas": [
-        "I e II, apenas.",
-        "II e III, apenas.",
-        "I, III e IV, apenas.",
-        "II, III e IV, apenas.",
-        "I, II, III e IV."
-      ],
-      "correta": 2,
-      "comentario": "I – Favorece. Rapidez e proximidade dos fatos pedem decisões nas pontas. II – Não favorece. Decisões de alto custo e alto risco tendem a ser centralizadas na cúpula. III – Favorece. Só faz sentido distribuir poder a quem está preparado para usá-lo. IV – Favorece. Em organizações grandes e dispersas, centralizar tudo tornaria a cúpula um gargalo.",
-      "fundamento": "Chiavenato, Introdução à Teoria Geral da Administração.",
-      "dificuldade": "media",
-      "tags": [
-        "descentralizacao",
-        "fatores-condicionantes"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0135",
-      "topico": "1.3.4",
-      "tipo": "multipla",
-      "enunciado": "O titular de uma unidade administrativa federal pretende delegar algumas de suas competências a um servidor subordinado, com base na Lei nº 9.784/1999.\n\nEntre as competências a seguir, a única que pode ser objeto de delegação é a:",
-      "alternativas": [
-        "edição de atos de caráter normativo.",
-        "decisão de recursos administrativos.",
-        "matéria de competência exclusiva da autoridade.",
-        "assinatura de expedientes de rotina relacionados ao atendimento, inexistindo impedimento legal.",
-        "renúncia definitiva à competência atribuída ao órgão."
-      ],
-      "correta": 3,
-      "comentario": "Atos de rotina, sem impedimento legal, podem ser delegados (art. 12). A, B e C) Erradas. O art. 13 da Lei 9.784/1999 proíbe delegar: atos normativos, decisão de recursos administrativos e matérias de competência exclusiva (lembre: NoRE CE). E) Errada. Segundo o art. 11, a competência é irrenunciável; delegar não é renunciar.",
-      "fundamento": "Lei nº 9.784/1999, arts. 11 a 13.",
-      "dificuldade": "media",
-      "tags": [
-        "delegacao",
-        "lei-9784",
-        "competencia"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0136",
-      "topico": "1.3.4",
-      "tipo": "multipla",
-      "enunciado": "Sobre delegação e avocação de competência na Lei nº 9.784/1999, analise as afirmativas.\n\nI. O ato de delegação é revogável a qualquer tempo pela autoridade delegante.\nII. As decisões adotadas por delegação devem mencionar explicitamente essa qualidade e consideram-se editadas pelo delegado.\nIII. A avocação de competência de órgão hierarquicamente inferior é admitida em caráter permanente, a critério do superior.\nIV. A delegação somente pode ser feita a órgãos ou titulares hierarquicamente subordinados.\n\nEstá correto o que se afirma em:",
-      "alternativas": [
-        "I e II, apenas.",
-        "I e III, apenas.",
-        "II e IV, apenas.",
-        "I, II e III, apenas.",
-        "I, II, III e IV."
-      ],
-      "correta": 0,
-      "comentario": "I – Certa. Art. 14, § 2º. II – Certa. Art. 14, § 3º. III – Errada. A avocação é excepcional, temporária e depende de motivos relevantes devidamente justificados (art. 15). Nunca é permanente nem livre. IV – Errada. O art. 12 permite delegar a órgãos ou titulares ainda que não sejam hierarquicamente subordinados.",
-      "fundamento": "Lei nº 9.784/1999, arts. 12, 14 e 15.",
-      "dificuldade": "dificil",
-      "tags": [
-        "delegacao",
-        "avocacao",
-        "lei-9784"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0137",
-      "topico": "1.3.4",
-      "tipo": "multipla",
-      "enunciado": "A União decidiu ampliar a execução de determinada atividade federal por meio de convênio com estados que dispõem de estrutura adequada para realizá-la.\n\nConsiderando o Decreto-Lei nº 200/1967, essa medida corresponde à descentralização:",
-      "alternativas": [
-        "dentro dos quadros da Administração Federal, distinguindo-se o nível de direção do de execução.",
-        "da Administração Federal para a das unidades federadas, mediante convênio.",
-        "da Administração Federal para a órbita privada, mediante contratos ou concessões.",
-        "por avocação de competência.",
-        "vedada pelo Decreto-Lei, que impõe a centralização da execução."
-      ],
-      "correta": 1,
-      "comentario": "O art. 10, § 1º, \"b\", prevê a descentralização da Administração Federal para a das unidades federadas (estados, DF, municípios), quando devidamente aparelhadas e mediante convênio. A) Errada. Esse é o plano \"a\" (interno à Administração Federal). C) Errada. Esse é o plano \"c\" (para particulares, por contratos ou concessões). D) Errada. Avocação é o movimento inverso (o superior chama para si a competência). E) Errada. O art. 10 determina que a execução seja amplamente descentralizada.",
-      "fundamento": "Decreto-Lei nº 200/1967, art. 10, § 1º.",
-      "dificuldade": "media",
-      "tags": [
-        "descentralizacao",
-        "decreto-lei-200"
-      ],
-      "fonte": "inédita"
-    },
-    {
-      "id": "adm-0138",
-      "topico": "1.3.4",
-      "tipo": "multipla",
-      "enunciado": "No âmbito da organização administrativa, a União distribui competências entre seus Ministérios e, dentro destes, entre órgãos como a Secretaria Especial da Receita Federal do Brasil, que por sua vez se divide em unidades centrais, regionais e locais. Já a criação de uma autarquia federal para executar determinado serviço público transfere a atividade a uma nova pessoa jurídica.\n\nTecnicamente, essas duas situações correspondem, respectivamente, a:",
-      "alternativas": [
-        "descentralização e desconcentração.",
-        "desconcentração e descentralização.",
-        "delegação e avocação.",
-        "centralização e desconcentração.",
-        "descentralização e descentralização."
-      ],
-      "correta": 1,
-      "comentario": "Distribuir competências dentro da mesma pessoa jurídica (a União), criando órgãos com hierarquia, é desconcentração. Transferir a atividade para outra pessoa jurídica (a autarquia), sujeita a controle e não a hierarquia, é descentralização. A) Errada. Inverte os conceitos — é a pegadinha preferida. C) Errada. Delegação e avocação tratam de transferir ou chamar para si o exercício de competências, não da criação de órgãos ou entidades. D e E) Erradas. Não correspondem às duas situações descritas.",
-      "fundamento": "Decreto-Lei nº 200/1967; doutrina de Direito Administrativo.",
-      "dificuldade": "media",
-      "tags": [
-        "desconcentracao",
-        "descentralizacao",
-        "direito-administrativo"
       ],
       "fonte": "inédita"
     }
